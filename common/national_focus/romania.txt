@@ -967,7 +967,410 @@ focus_tree = {
 
 
 
+	############################
+	#### NEW ROMANIA STUFF #####
+	############################
 
+
+
+	focus = {
+		id = RJ_ROM_the_kingdom_under_carol
+		icon = GFX_focus_rom_preserve_romania
+		x = 15
+		y = 0
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_order_the_craiova_trial
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_kingdom_under_carol }
+		mutually_exclusive = { focus = RJ_ROM_protests_are_protests }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_protests_are_protests
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_kingdom_under_carol }
+		mutually_exclusive = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_enact_flexible_foreign_policy
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_protests_are_protests focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 0
+		y = 2
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_idea = ROM_flexible_foreign_policy
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_reinforce_the_polish_romanian_alliance
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_enact_flexible_foreign_policy }
+		relative_position_id = RJ_ROM_enact_flexible_foreign_policy
+		x = 1
+		y = 1
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_ensure_stable_governments
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_enact_flexible_foreign_policy }
+		relative_position_id = RJ_ROM_enact_flexible_foreign_policy
+		x = -1
+		y = 1
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ROM_flexible_foreign_policy
+				add_idea = ROM_flexible_foreign_policy_2
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_forming_a_new_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 5
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_forming_a_new_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 5
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_execute_the_captain
+		icon = GFX_focus_ROM_combat_the_iron_guard
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship  }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = 4
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			ROM_ion_antonescu = { #Making Antonescu into a Country leader and removing him from his other roles. 
+				add_country_leader_role = {
+					country_leader = {
+						expire = "1965.1.1"
+						ideology = fascism_ideology
+						traits = {
+							ROM_conductor
+							anti_communist
+						}
+					}
+					promote_leader = yes
+				}
+				remove_advisor_role = { slot = army_chief }
+				remove_unit_leader_role = yes
+			}
+			set_party_name = { 
+			    ideology = fascism
+			    long_name = ROM_fascism_party_long
+			    name = ROM_fascism_party
+			}
+			hidden_effect = { retire_character = ROM_corneliu_codreanu }
+			add_stability = 0.10
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}
+		}
+	}
+	
+	focus = {
+		id = RJ_ROM_the_goga_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_forming_a_new_government }
+		mutually_exclusive = { focus = RJ_ROM_the_bratianu_government }
+		relative_position_id = RJ_ROM_forming_a_new_government
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_the_bratianu_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_forming_a_new_government }
+		mutually_exclusive = { focus = RJ_ROM_the_goga_government }
+		relative_position_id = RJ_ROM_forming_a_new_government
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_ensuring_the_kings_satisfaction
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_bratianu_government focus = RJ_ROM_the_goga_government }
+		relative_position_id = RJ_ROM_the_goga_government
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_establish_a_royal_dictatorship
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_ensuring_the_kings_satisfaction }
+		relative_position_id = RJ_ROM_ensuring_the_kings_satisfaction
+		x = 0
+		y = 3
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 120
+			create_country_leader = {
+				name = "Carol II"
+				desc = "POLITICS_CAROL_II_DESC"
+				picture = GFX_Portrait_romania_Carol_II				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+					hedonist
+				}
+				id = 550
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			set_political_party = {
+				ideology = neutrality
+				popularity = 65
+			}
+			remove_ideas = neutrality_idea
+		}
+	}
 
 	############################
 	##### PRESERVE G ROM #######
@@ -978,7 +1381,7 @@ focus_tree = {
 		icon = GFX_focus_rom_preserve_romania
 		mutually_exclusive = { focus = ROM_balkans_dominance }
 		x = 3
-		y = 0
+		y = 20
 
 		cost = 5
 
@@ -1800,7 +2203,7 @@ focus_tree = {
 		icon = GFX_goal_demand_sudetenland
 		mutually_exclusive = { focus = ROM_preserve_greater_romania }
 		x = 15
-		y = 0
+		y = 20
 
 		cost = 5
 
@@ -2209,7 +2612,7 @@ focus_tree = {
 		id = ROM_institute_royal_dictatorship
 		icon = GFX_focus_rom_royal_dictatorship
 		x = 21
-		y = 0
+		y = 20
 
 		cost = 7.2
 
