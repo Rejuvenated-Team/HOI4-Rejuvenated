@@ -159,6 +159,10 @@ recruit_character = ROM_king_michael
 recruit_character = ROM_regency_council
 recruit_character = ROM_octavian_goga
 recruit_character = ROM_nicolae_malaxa
+recruit_character = ROM_horia_hulubei
+recruit_character = ROM_constantin_ghiulai
+recruit_character = ROM_henri_coanda
+recruit_character = ROM_peoples_defense_council_recovery
 
 if = {
 	limit = {

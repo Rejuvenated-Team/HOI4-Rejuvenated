@@ -1910,4 +1910,101 @@ characters={
 			}
 		}
 	}
+
+	ROM_peoples_defense_council_recovery = {
+		name = ROM_peoples_defense_council_recovery
+		portraits={
+			army = {
+				small = GFX_idea_SPR_anarchist_council
+			}
+		}
+		advisor={
+			cost = 50
+			slot = high_command
+			ledger = army
+			idea_token = ROM_peoples_defense_council_recovery
+			allowed = {
+				original_tag = ROM
+			}
+			visible = {
+				has_completed_focus = ROM_the_peoples_revolution
+			}
+			traits = {
+				council_recovery_1
+			}
+		}
+	}
+
+	### ==================================================== ###
+	###		SCIENTISTS                                       ###
+	### ==================================================== ###
+
+	ROM_elie_carafoli = {
+		name = ROM_elie_carafoli
+		portraits = {
+			army = {
+				large = GFX_portrait_ROM_elie_carafoli
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist scientist_trait_brilliant_theorist }
+			skills = {
+				specialization_air = 3
+			}
+		}
+	}
+
+	ROM_henri_coanda = {
+		name = ROM_henri_coanda
+		portraits = {
+			army = {
+				large = GFX_portrait_ROM_henri_coanda
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_jet_expert scientist_trait_gifted_engineer }
+			skills = {
+				specialization_air = 3
+			}
+			visible = {
+				owner = {
+					has_completed_focus = ROM_experiment_with_coandas_engines
+				}
+			}
+		}
+	}
+
+	ROM_constantin_ghiulai = {
+		name = ROM_constantin_ghiulai
+		portraits = {
+			army = {
+				large = GFX_portrait_ROM_constantin_ghiulai
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_armored_specialist }
+			skills = {
+				specialization_land = 2
+			}
+		}
+	}
+
+	ROM_horia_hulubei = {
+		name = ROM_horia_hulubei
+		portraits = {
+			army = {
+				large = GFX_portrait_ROM_horia_hulubei
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
 }
