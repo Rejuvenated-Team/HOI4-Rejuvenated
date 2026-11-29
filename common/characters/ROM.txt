@@ -46,7 +46,7 @@ characters={
 			id=-1
 		}
 		country_leader={
-			ideology=despotism
+			ideology = monarchy
 			expire="2017.1.1.1" #yeh
 			id=-1
 			traits = { ROM_dignified }
@@ -185,7 +185,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=despotism
+			ideology = monarchy
 			expire="1965.1.1.1"
 			id = 550	#legacy content support
 			traits = {
@@ -456,12 +456,6 @@ characters={
 					NOT = {
 						has_autonomy_state = autonomy_supervised_state
 					}
-					NOT = {
-						has_country_leader = {
-							character = ROM_iuliu_maniu
-							ruling_only = yes
-						}
-					}
 				}
 			}
 			traits = {
@@ -485,24 +479,57 @@ characters={
 	}
 
 	ROM_gheorghe_argeseanu={
-		name=ROM_gheorghe_argeseanu
-		portraits={
-			civilian={
-				small="GFX_idea_ROM_gheorghe_argeseanu"
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
 			}
-			army = {
-				large="GFX_portrait_ROM_gheorghe_argeseanu"
-				small="GFX_idea_portrait_ROM_gheorghe_argeseanu"
+			name=ROM_gheorghe_argeseanu
+			portraits={
+				civilian={
+					small="GFX_idea_ROM_gheorghe_argeseanu"
+				}
+				army = {
+					large="GFX_portrait_ROM_gheorghe_argeseanu"
+					small="GFX_idea_portrait_ROM_gheorghe_argeseanu"
+				}
+			}
+			corps_commander = {
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+				traits = {
+					cavalry_officer career_officer
+				}
+				visible = {
+					NOT = {
+						has_completed_focus = ROM_align_the_military
+					}
+				}
 			}
 		}
-		corps_commander = {
-			skill = 3
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 3
-			logistics_skill = 2
-			traits = {
-				cavalry_officer career_officer
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name=ROM_gheorghe_argeseanu
+			portraits={
+				civilian={
+					small="GFX_idea_ROM_gheorghe_argeseanu"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_gheorghe_argeseanu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					silent_workhorse 
+				}
 			}
 		}
 	}
@@ -839,68 +866,130 @@ characters={
 	}	
 
 	ROM_armand_calinescu={
-		name=ROM_armand_calinescu
-		portraits={
-			civilian={
-				large="GFX_Portrait_romania_armand_calinescu"
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
 			}
-			army={
-				small="GFX_idea_ROM_armand_calinescu"
-			}
-		}
-		advisor={
-			visible = {
-				NOT = {
-					has_country_flag = ROM_armand_calinescu_assassinated
+			name=ROM_armand_calinescu
+			portraits={
+				civilian={
+					large="GFX_Portrait_romania_armand_calinescu"
+				}
+				army={
+					small="GFX_idea_ROM_armand_calinescu"
 				}
 			}
-			slot = political_advisor
-			idea_token = ROM_armand_calinescu
-			allowed = {
-				original_tag = ROM
+			advisor={
+				can_be_fired = no
+				visible = {
+					has_completed_focus = ROM_constitutional_reform
+					NOT = {
+						has_country_flag = ROM_armand_calinescu_assassinated
+					}
+				}
+				slot = political_advisor
+				idea_token = ROM_armand_calinescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					ROM_prince_of_terror
+				}
 			}
-			traits = {
-				ROM_prince_of_terror
+	
+			country_leader={
+				ideology=centrism
+				expire="1965.1.1.1"
+				id=-1
 			}
 		}
-
-		country_leader={
-			ideology=centrism
-			expire="1965.1.1.1"
-			id=-1
+		instance = {
+			allowed = {
+				NOT = { has_dlc = "To The Bitter End" }
+			}
+			name=ROM_armand_calinescu
+			portraits={
+				civilian={
+					large="GFX_Portrait_romania_armand_calinescu"
+				}
+				army={
+					small="GFX_idea_ROM_armand_calinescu"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_armand_calinescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					prince_of_terror 
+				}
+			}
+	
+			country_leader={
+				ideology=centrism
+				expire="1965.1.1.1"
+				id=-1
+			}
 		}
 	}
 
 	ROM_octavian_goga={
-		name=ROM_octavian_goga
-		portraits={
-			civilian={
-				large="GFX_Portrait_romania_octavian_goga"
-			}
-			army={
-				small="GFX_idea_ROM_octavian_goga"
-			}
-		}
-		country_leader={
-			ideology=fascism_ideology
-			traits={ anti_democrat }
-			expire="1965.1.1.1"
-			id=-1
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = ROM_octavian_goga
+		instance = {
 			allowed = {
-				original_tag = ROM
+				has_dlc = "To The Bitter End"
 			}
-			#visible = {
-			#	has_completed_focus = ROM_the_general_election
-			#	NOT = {
-			#		has_completed_focus = ROM_constitutional_reform
-			#	}
-			#}
-			traits = {
-				conservative_nationalist #was ROM_incompetent_prime_minister
+			name=ROM_octavian_goga
+			portraits={
+				civilian={
+					large="GFX_portrait_ROM_octavian_goga"
+				}
+				army={
+					small="GFX_idea_ROM_octavian_goga"
+				}
+			}
+			country_leader={
+				ideology=fascism_ideology
+				traits={ anti_democrat }
+				expire="1965.1.1.1"
+				id=-1
+			}
+			advisor={
+				can_be_fired = no
+				slot = political_advisor
+				idea_token = ROM_octavian_goga
+				allowed = {
+					original_tag = ROM
+				}
+				visible = {
+					has_completed_focus = ROM_the_general_election
+					NOT = {
+						has_completed_focus = ROM_constitutional_reform
+					}
+				}
+				traits = {
+					ROM_incompetent_prime_minister
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name=ROM_octavian_goga
+			portraits={
+				civilian={
+					large="GFX_Portrait_romania_octavian_goga"
+				}
+			}
+			country_leader={
+				ideology=fascism_ideology
+				traits={ anti_democrat }
+				expire="1965.1.1.1"
+				id=-1
 			}
 		}
 	}
@@ -938,62 +1027,137 @@ characters={
 	}
 
 	ROM_gheorghe_gheorghiu_dej={
-		name=ROM_gheorghe_gheorghiu_dej
-		portraits={
-			army={
-				large="GFX_portrait_ROM_gheorghe_gheorghiu_dej"
-				#small="GFX_idea_ROM_gheorghe_gheorghiu_dej_imprisoned"
-				small="GFX_idea_ROM_gheorghe_gheorghiu_dej"
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name=ROM_gheorghe_gheorghiu_dej
+			portraits={
+				army={
+					small="GFX_idea_ROM_gheorghe_gheorghiu_dej"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_gheorghe_gheorghiu_dej
+				available = {
+					if = {
+						limit = {
+							has_dlc = "Death or Dishonor"
+						}
+						has_completed_focus = ROM_appoint_soviet_friendly_government 
+					}
+					if = {
+						limit = {
+							has_dlc = "Man the Guns"
+						}
+						NOT = {
+							has_autonomy_state = autonomy_supervised_state
+						}
+					}
+				}
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					communist_revolutionary 
+				}
 			}
 		}
-		advisor={
-			slot = political_advisor
-			idea_token = ROM_gheorghe_gheorghiu_dej
-			available = {
-				is_country_leader = no
-				#has_character_flag = CZE_released_from_prison
-			}
+		instance = {
 			allowed = {
-				original_tag = ROM
+				has_dlc = "To The Bitter End"
 			}
-			traits = {
-				ROM_staunch_stalinist 
+			name=ROM_gheorghe_gheorghiu_dej
+			portraits={
+				army={
+					large="GFX_portrait_ROM_gheorghe_gheorghiu_dej"
+					small="GFX_idea_ROM_gheorghe_gheorghiu_dej_imprisoned"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_gheorghe_gheorghiu_dej
+				available = {
+					is_country_leader = no
+					has_character_flag = CZE_released_from_prison
+				}
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					ROM_staunch_stalinist 
+				}
 			}
 		}
 	}
 
 	ROM_petru_groza={
-		name=ROM_petru_groza
-		portraits={
-			army={
-				large="GFX_portrait_ROM_petru_groza"
-				small="GFX_idea_ROM_petru_groza"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = ROM_petru_groza
+		instance = {
 			allowed = {
-				original_tag = ROM
-			}
-			available = {
-				is_country_leader = no
 				NOT = {
-					has_autonomy_state = autonomy_supervised_state
+					has_dlc = "To The Bitter End"
 				}
 			}
-			ai_will_do = {
-				base = 150	#top priority to switch ideology
+			name=ROM_petru_groza
+			portraits={
+				army={
+					small="GFX_idea_ROM_petru_groza"
+				}
 			}
-			traits = {
-				ROM_agrarian_revolutionary
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_petru_groza
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					backroom_backstabber 
+				}
+				ai_will_do = {
+					factor = 0.000
+				}
 			}
 		}
-		country_leader={
-			ideology=marxism
-			expire="1965.1.1.1"
-			id=-1
-			traits = { ROM_agrarian_revolutionary }
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
+			}
+			name=ROM_petru_groza
+			portraits={
+				army={
+					large="GFX_portrait_ROM_petru_groza"
+					small="GFX_idea_ROM_petru_groza"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = ROM_petru_groza
+				allowed = {
+					original_tag = ROM
+				}
+				available = {
+					is_country_leader = no
+					has_completed_focus = ROM_consolidate_bickering_leadership
+					NOT = {
+						has_autonomy_state = autonomy_supervised_state
+					}
+				}
+				ai_will_do = {
+					base = 150	#top priority to switch ideology
+				}
+				traits = {
+					ROM_agrarian_revolutionary
+				}
+			}
+			country_leader={
+				ideology=marxism
+				expire="1965.1.1.1"
+				id=-1
+				traits = { ROM_agrarian_revolutionary }
+			}
 		}
 	}
 
@@ -1008,6 +1172,12 @@ characters={
 			slot = political_advisor
 			idea_token = ROM_mihail_sturdza
 			available = {
+				if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+					}
+					has_completed_focus = ROM_strengthen_german_relations
+				}
 				else_if = {
 					limit = {
 						has_dlc = "Death or Dishonor"
@@ -1045,11 +1215,11 @@ characters={
 		advisor={
 			slot = political_advisor
 			idea_token = ROM_mihail_moruzov
-			allowed  = {
+			allowed = {
 				has_dlc = "La Resistance"
 				original_tag  = ROM
 			}
-			available  = {
+			available = {
 				has_intelligence_agency  = yes
 				NOT = {
 					has_government = fascism
@@ -1080,9 +1250,9 @@ characters={
 				has_completed_focus = ROM_constitutional_reform
 				NOT = { has_completed_focus = ROM_purge_the_carlists }
 			}
-			allowed  = {
+			allowed = {
 				has_dlc = "To The Bitter End"
-				original_tag  = ROM
+				original_tag = ROM
 			}
 			traits  = {
 				ROM_camarilla_council_member_1
@@ -1526,7 +1696,142 @@ characters={
 			planning_skill=3
 			logistics_skill=2
 			legacy_id=-1
+			visible = {
+				OR = {
+					NOT = {
+						has_dlc = "To The Bitter End"
+					}
+					has_completed_focus = ROM_modernize_the_land_forces
+				}
+			}
 		}
+	}
+
+	ROM_nicolae_ciuperca = {
+		name=ROM_nicolae_ciuperca
+		portraits={
+			army={
+				large="GFX_portrait_ROM_nicolae_ciuperca"
+				small="GFX_idea_portrait_ROM_nicolae_ciuperca"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+
+	ROM_iosif_iacobici = {
+		name=ROM_iosif_iacobici
+		portraits={
+			army={
+				large="GFX_portrait_ROM_iosif_iacobici"
+				small="GFX_idea_portrait_ROM_iosif_iacobici"
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	ROM_constantin_constantinescu_claps = {
+		name=ROM_constantin_constantinescu_claps
+		portraits={
+			army={
+				large="GFX_portrait_ROM_constantin_constantinescu_claps"
+				small="GFX_idea_portrait_ROM_constantin_constantinescu_claps"
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+
+	ROM_constantin_atanasescu = {
+		name=ROM_constantin_atanasescu
+		portraits={
+			army={
+				large="GFX_portrait_ROM_constantin_atanasescu"
+				small="GFX_idea_portrait_ROM_constantin_atanasescu"
+			}
+		}
+		corps_commander={
+			traits={ cavalry_officer }
+			skill=2
+			attack_skill=3
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+			visible = {
+				has_completed_focus = ROM_learn_from_the_past
+			}
+		}
+	}
+
+	ROM_constantin_prezan = {
+		name = ROM_constantin_prezan
+		portraits={
+			army={
+				large="GFX_portrait_ROM_constantin_prezan"
+				small="GFX_idea_portrait_ROM_constantin_prezan"
+			}
+		}
+		field_marshal = {
+			traits = { war_hero defensive_doctrine }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				has_country_flag = ROM_recalled_prezan
+			}
+		}
+	}
+
+	### ==================================================== ###
+	### ADMIRALS                                          	 ###
+	### ==================================================== ###
+
+	ROM_victor_schmidt = {
+		name=ROM_victor_schmidt
+		portraits={
+			army={
+				large="GFX_portrait_ROM_victor_schmidt"
+				small = "GFX_idea_portrait_ROM_victor_schmidt"
+			}
+		}
+		navy_leader={
+			traits={ navy_media_personality }
+			skill=2
+			attack_skill=2
+			defense_skill=2
+			maneuvering_skill=1
+			coordination_skill=1
+		}
+		advisor = {
+			slot = theorist
+			ledger = navy
+			idea_token = ROM_victor_schmidt
+			allowed = { original_tag = ROM }
+			cost = 100
+			traits = { submarine_specialist }
+		}		
 	}
 
 
@@ -1575,6 +1880,48 @@ characters={
 		}
 	}
 
+	ROM_peoples_defense_council_theorist = {
+		name = ROM_peoples_defense_council_theorist
+		portraits={
+			army = {
+				small = GFX_idea_SPR_anarchist_council
+			}
+		}
+		advisor={
+			cost = 50
+			slot = theorist
+			idea_token = ROM_peoples_defense_council_theorist
+			ledger = army
+			allowed = {
+				original_tag = ROM
+			}
+			visible = {
+				has_completed_focus = ROM_the_peoples_revolution
+			}
+			traits = {
+				council_theorist_1
+			}
+		}
+	}
+
+	ROM_radu_baldescu = {
+		name = ROM_radu_baldescu
+		portraits = {
+			army = { small = "GFX_idea_portrait_ROM_radu_baldescu" }
+		}
+		advisor = {
+			slot = theorist
+			ledger = army
+			idea_token = ROM_radu_baldescu
+			allowed = { original_tag = ROM }
+			available = {
+				has_completed_focus = ROM_funding_for_the_academies 
+			}
+			cost = 100
+			traits = { grand_battle_plan_expert }
+		}
+	}	
+
 
 	### ARMY CHIEFS ###
 
@@ -1614,62 +1961,290 @@ characters={
 	}
 
 	ROM_ion_antonescu={
-		name=ROM_ion_antonescu
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
+			}
+			name=ROM_ion_antonescu
+			portraits={
+				army={
+					small="GFX_idea_ROM_ion_antonescu"
+					large="GFX_portrait_ROM_ion_antonescu"
+				}
+				civilian={
+					large="GFX_portrait_ROM_ion_antonescu"
+				}
+			}
+			advisor={
+				slot = army_chief
+				idea_token = ROM_ion_antonescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					army_chief_offensive_2
+				}
+				visible = {
+					NOT = {
+						has_government = communism
+						has_country_flag = ROM_antonescu_gang_arrested
+					}
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+			}
+			advisor = {
+				slot = political_advisor
+				idea_token = ROM_ion_antonescu_advisor
+				allowed = {
+					original_tag = ROM
+					has_dlc = "To The Bitter End"
+				}
+				visible = {
+					has_completed_focus = ROM_bring_back_antonescu_and_his_allies
+				}
+				traits = {
+					ROM_the_marshal
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+			}
+			
+			corps_commander={
+				traits={ organizer skilled_staffer }
+				skill=4
+				attack_skill=4
+				defense_skill=4
+				planning_skill=2
+				logistics_skill=3
+				legacy_id=-1
+				visible = {
+					NOT = {
+						has_government = communism
+						has_country_flag = ROM_antonescu_gang_arrested
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name=ROM_ion_antonescu
+			portraits={
+				army={
+					small="GFX_idea_ROM_ion_antonescu"
+					large="GFX_Portrait_romania_ion_antonescu"
+				}
+				civilian={
+					large="GFX_Portrait_romania_ion_antonescu"
+				}
+			}
+			advisor={
+				slot = army_chief
+				idea_token = ROM_ion_antonescu
+				allowed = {
+					original_tag = ROM
+				}
+				traits = {
+					army_chief_offensive_2
+				}
+
+				available = {
+					NOT = {
+						has_country_flag = ROM_antonescu_gang_arrested
+					}
+				}
+
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+			}
+			corps_commander={
+				traits={ organizer skilled_staffer }
+				skill=4
+				attack_skill=4
+				defense_skill=4
+				planning_skill=2
+				logistics_skill=3
+				legacy_id=-1
+			}
+		}
+	}
+
+	ROM_nicolae_sova={
+		name=ROM_nicolae_sova
 		portraits={
 			army={
-				small="GFX_idea_ROM_ion_antonescu"
-				large="GFX_Portrait_romania_ion_antonescu"
-			}
-			civilian={
-				large="GFX_Portrait_romania_ion_antonescu"
+				small="GFX_idea_ROM_nicolae_sova_new"
 			}
 		}
 		advisor={
-			slot = army_chief
-			idea_token = ROM_ion_antonescu
+			slot = high_command
+			idea_token = ROM_nicolae_sova
+			ledger = army
 			allowed = {
 				original_tag = ROM
 			}
 			traits = {
-				army_chief_offensive_2
+				army_regrouping_2
 			}
 			cost = 100
 			ai_will_do = {
 				factor = 1.000
 			}
 		}
-		
-		field_marshal={
-			traits={ offensive_doctrine }
-			skill=4
-			attack_skill=4
-			defense_skill=4
-			planning_skill=2
-			logistics_skill=3
-			legacy_id=-1
-		}
 	}
 
-
-	### NAVY CHIEFS ###
-
-	ROM_nicolae_sova={
-		name=ROM_nicolae_sova
+	ROM_grigore_georgescu = {
+		name=ROM_grigore_georgescu
 		portraits={
 			army={
-				small="GFX_idea_ROM_nicolae_sova"
+				large="GFX_portrait_ROM_grigore_georgescu"
+				small="GFX_idea_portrait_ROM_grigore_georgescu_small"
 			}
 		}
+		corps_commander = {
+			traits = { trait_engineer politically_connected }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
 		advisor={
-			slot = navy_chief
-			idea_token = ROM_nicolae_sova
+			slot = army_chief
+			idea_token = ROM_grigore_georgescu
 			allowed = {
 				original_tag = ROM
 			}
 			traits = {
-				navy_chief_commerce_raiding_2
+				army_chief_drill_3
 			}
-			cost = 100
+			available = {
+				has_completed_focus = ROM_modernize_the_land_forces
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	ROM_emil_bodnaras = {
+		name = ROM_emil_bodnaras
+		portraits={
+			army = {
+				small = GFX_idea_portrait_ROM_emil_bodnaras
+				large = GFX_portrait_ROM_emil_bodnaras
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = ROM_emil_bodnaras_army_chief
+			allowed = {
+				original_tag = ROM
+			}
+			cost = 50
+			traits = {
+				army_chief_offensive_1
+			}
+			available = {
+				if = {
+					limit = {
+						has_completed_focus = ROM_the_peoples_revolution
+					}
+					has_completed_focus = ROM_liberate_the_prison_faction
+				}
+				else = {
+					has_completed_focus = ROM_the_peoples_militia
+				}
+			}
+			visible = {
+				OR = {
+					has_completed_focus = ROM_the_peoples_revolution
+					has_completed_focus = ROM_liberate_the_prison_faction
+				}
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			visible = {
+				OR = {
+					has_completed_focus = ROM_the_peoples_revolution
+					AND = {
+						has_completed_focus = ROM_form_a_coalition_with_the_agrarian_parties
+						has_completed_focus = ROM_the_peoples_militia
+					}
+				}
+			}
+		}
+	}
+
+	ROM_peoples_defense_council_organization = {
+		name = ROM_peoples_defense_council_organization
+		portraits={
+			army = {
+				small = GFX_idea_SPR_anarchist_council
+			}
+		}
+		advisor={
+			cost = 50
+			slot = army_chief
+			idea_token = ROM_peoples_defense_council_organization
+			allowed = {
+				original_tag = ROM
+			}
+			visible = {
+				has_completed_focus = ROM_the_peoples_revolution
+			}
+			traits = {
+				council_organization_1
+			}
+		}
+	}
+
+	### ==================================================== ###
+	###		NAVY CHIEFS                                      ###
+	### ==================================================== ###
+
+	ROM_eugen_rosca = {
+		name=ROM_eugen_rosca
+		portraits={
+			army={
+				large="GFX_portrait_ROM_eugen_rosca"
+				small="GFX_idea_portrait_ROM_eugen_rosca_small"
+			}
+		}
+		navy_leader={
+			traits={ navy_career_officer chief_engineer }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			maneuvering_skill=2
+			coordination_skill=2
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = ROM_eugen_rosca
+			allowed = {
+				original_tag = ROM
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			cost = 50
 			ai_will_do = {
 				factor = 1.000
 			}
@@ -1700,9 +2275,51 @@ characters={
 		}
 		
 		navy_leader={
-			traits={ gentlemanly spotter }
-			skill=2
+			traits={ navy_career_officer gentlemanly spotter }
+			skill=3
 			attack_skill=2
+			defense_skill=2
+			maneuvering_skill=3
+			coordination_skill=2
+			legacy_id=-1
+		}
+	}
+
+	ROM_petre_barbureanu = {
+		name=ROM_petre_barbureanu
+		portraits={
+			army={
+				large="GFX_portrait_ROM_petre_barbureanu"
+				small="GFX_idea_portrait_ROM_petre_barbureanu_small"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = ROM_petre_barbureanu
+			allowed = {
+				original_tag = ROM
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			available = {
+				if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+					}
+					has_completed_focus = ROM_found_the_ministry_of_air_and_navy
+				}
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		
+		navy_leader={
+			traits={ navy_career_officer cuts_corners }
+			skill=2
+			attack_skill=1
 			defense_skill=2
 			maneuvering_skill=2
 			coordination_skill=1
@@ -1787,12 +2404,21 @@ characters={
 		}
 
 		corps_commander={
+			traits = { infantry_officer }
 			skill=3
 			attack_skill=3
 			defense_skill=2
 			planning_skill=2
 			logistics_skill=3
 			legacy_id=-1
+			visible = {
+				OR = {
+					NOT = {
+						has_dlc = "To The Bitter End"
+					}
+					has_completed_focus = ROM_modernize_the_land_forces
+				}
+			}
 		}
 	}
 
@@ -1911,6 +2537,75 @@ characters={
 		}
 	}
 
+	ROM_vasile_atanasiu = {
+		name=ROM_vasile_atanasiu
+		portraits={
+			army={
+				large="GFX_portrait_ROM_vasile_atanasiu"
+				small="GFX_idea_portrait_ROM_vasile_atanasiu_small"
+			}
+		}
+		corps_commander = {
+			traits = { trait_engineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor={
+			slot = high_command
+			idea_token = ROM_vasile_atanasiu
+			ledger = army
+			allowed = {
+				original_tag = ROM
+			}
+			traits = {
+				army_artillery_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	ROM_nicolae_radescu = {
+		name = ROM_nicolae_radescu
+		portraits={
+			army={
+				large="GFX_portrait_ROM_nicolae_radescu"
+				small = "GFX_idea_portrait_ROM_nicolae_radescu"
+			}
+		}
+		corps_commander = {
+			traits = { war_hero cavalry_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 4
+			visible = {
+				OR = {
+					has_country_flag = ROM_recalled_radescu
+					has_completed_focus = ROM_align_the_military
+				}
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ROM_nicolae_radescu_advisor
+			ledger = army
+			allowed = {
+				original_tag = ROM
+			}
+			cost = 150
+			traits = {
+				army_cavalry_2
+			}
+		}		
+	}
+
 	ROM_peoples_defense_council_recovery = {
 		name = ROM_peoples_defense_council_recovery
 		portraits={
@@ -1931,6 +2626,27 @@ characters={
 			}
 			traits = {
 				council_recovery_1
+			}
+		}
+	}
+
+	ROM_constantin_pantazi = {
+		name = ROM_constantin_pantazi
+		portraits = {
+			army = {
+				small = "GFX_idea_portrait_ROM_constantin_pantazi"
+			}
+		}
+		advisor = {
+			slot = high_command
+			ledger = army
+			idea_token = ROM_constantin_pantazi
+			allowed = {
+				original_tag = ROM
+			}
+			cost = 150
+			traits = {
+				army_logistics_2
 			}
 		}
 	}
