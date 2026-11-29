@@ -4,7 +4,7 @@ YUG_developing_literacy_category = {
 
     fire_only_once = no
 
-    days_re_enable = 1
+    days_re_enable = 10
 
     days_remove = 90
 
@@ -34,7 +34,7 @@ YUG_developing_literacy_category = {
             }
         }
 
-        if = {
+        else_if = {
             limit = {
                 has_idea = YUG_severe_illiteracy_2
             }
@@ -44,7 +44,7 @@ YUG_developing_literacy_category = {
             }
         }
 
-        if = {
+        else_if = {
             limit = {
                 has_idea = YUG_severe_illiteracy_3
             }
@@ -53,7 +53,7 @@ YUG_developing_literacy_category = {
                 add_idea = YUG_severe_illiteracy_4
             }
         }
-        if = {
+        else_if = {
             limit = {
                 has_idea = YUG_severe_illiteracy_4
             }
