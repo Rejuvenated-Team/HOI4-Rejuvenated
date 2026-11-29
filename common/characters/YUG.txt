@@ -104,6 +104,7 @@ characters={
 								}
 							}
 						}
+						has_completed_focus = YUG_strike_down_the_CPY
 
 						SWE_refuge_for_revolutionaries_trigger = yes
 
@@ -122,6 +123,7 @@ characters={
 			ideology=leninism
 			expire="1966.1.1.1"
 			id=-1
+			available = { NOT = { has_completed_focus = YUG_strike_down_the_CPY } }
 			traits = { YUG_yugoslavian_revolutionary }
 		}
 		advisor={
@@ -130,7 +132,7 @@ characters={
 			allowed = {
 					original_tag  = YUG
 				}
-				available = { is_country_leader = no }
+				available = { OR = { is_country_leader = no has_completed_focus = YUG_strike_down_the_CPY } }
 				traits  = {
 					YUG_voice_of_the_yugoslavian_workers 
 				}

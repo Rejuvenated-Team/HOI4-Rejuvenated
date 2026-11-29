@@ -357,5 +357,77 @@ ideas = {
 				democratic_drift = 0.08
 			}
 		}
+		YUG_attacks_on_left_wing_parties = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_communism_banned
+
+			modifier = {
+				communism_drift = -0.07
+			}
+		}
+		YUG_attacks_on_centrist_parties = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_democracy_banned
+
+			modifier = {
+				democratic_drift = -0.07
+			}
+		}
+		YUG_attacks_on_right_wing_parties = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_fascism_banned
+
+			modifier = {
+				fascism_drift = -0.07
+			}
+		}
+		YUG_royal_dictatorship = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_monarchist_uprising
+
+			modifier = {
+				political_power_factor = -0.05
+				war_support = 0.05
+				neutrality_drift = 0.01
+			}
+		}
+		YUG_royal_dictatorship_2 = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_monarchist_uprising
+
+			modifier = {
+				political_power_factor = 0.05
+				war_support = 0.1
+				neutrality_drift = 0.05
+			}
+		}
+		YUG_royal_dictatorship_3 = {
+			allowed = {
+				tag = YUG
+			}
+
+			picture = generic_monarchist_uprising
+
+			modifier = {
+				political_power_factor = 0.15
+				war_support = 0.15
+				neutrality_drift = 0.1
+			}
+		}
 	}
 }

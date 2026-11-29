@@ -122,7 +122,7 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_befriend_italy
 		x = -2
 		y = 1
 		cost = 5
@@ -615,14 +615,17 @@ focus_tree = {
 		prerequisite = { focus = YUG_distance_from_the_little_entente }
 		mutually_exclusive = { focus = YUG_to_pursue_balkan_dominance }
 		available = {
-
+			GER = {
+				has_government = fascism
+				exists = yes
+			}
 		}
 
 		bypass = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_chi_mission_to_germany
 		x = -2
 		y = 1
 		cost = 5
@@ -783,14 +786,14 @@ focus_tree = {
 		relative_position_id = YUG_curb_italian_claims_in_exchange_for_support
 		prerequisite = { focus = YUG_curb_italian_claims_in_exchange_for_support }
 		available = {
-
+			
 		}
 
 		bypass = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_befriend_italy
 		x = -2
 		y = 1
 		cost = 5
@@ -1710,7 +1713,16 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			remove_trait = {
+                character = YUG_milan_stojadinovic_advisor
+                slot = political_advisor
+                trait = YUG_fascist_economist
+           }
+		   add_trait = {
+                character = YUG_milan_stojadinovic_advisor
+                slot = political_advisor
+                trait = YUG_royal_puppet
+           }
 		}
 	}
 	focus = { 
@@ -1846,16 +1858,17 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_generic_education
 		x = 0
 		y = 3
-		cost = 5
+		cost = 10
 		ai_will_do = {
 			factor = 1
 		}
 		
 		completion_reward = {
 			add_stability = 0.05
+			add_research_slot = 1
 			unlock_decision_category_tooltip = YUG_developing_literacy_category
 		}
 	}
@@ -2091,16 +2104,21 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_generic_monarchy_1
 		x = -5
 		y = 1
-		cost = 5
+		cost = 10
 		ai_will_do = {
 			factor = 1
 		}
 		
 		completion_reward = {
-
+			add_political_power = 100
+			add_party_popularity = {
+				ideology = neutrality
+				popularity = 0.03
+			}
+			add_ideas = YUG_royal_dictatorship
 		}
 	}
 	focus = { 
@@ -2124,7 +2142,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			swap_ideas = {
+				remove_idea = YUG_royal_dictatorship
+				add_idea = YUG_royal_dictatorship_2
+			}
 		}
 	}
 	focus = { 
@@ -2163,7 +2184,7 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_spr_the_anti_fascist_workers_revolution
 		x = 1
 		y = 1
 		cost = 5
@@ -2172,7 +2193,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_timed_idea = {
+				idea = YUG_attacks_on_right_wing_parties
+				days = 120
+			}
 		}
 	}
 	focus = { 
@@ -2187,7 +2211,7 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_GER_end_european_communism
 		x = -1
 		y = 1
 		cost = 5
@@ -2196,7 +2220,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_timed_idea = {
+				idea = YUG_attacks_on_left_wing_parties
+				days = 120
+			}
 		}
 	}
 	focus = { 
@@ -2212,7 +2239,7 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
+		icon = GFX_focus_generic_strike_at_democracy3
 		x = 1
 		y = 1
 		cost = 5
@@ -2221,7 +2248,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_timed_idea = {
+				idea = YUG_attacks_on_centrist_parties
+				days = 120
+			}
 		}
 	}
 	focus = { 
@@ -2246,7 +2276,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			swap_ideas = {
+				remove_idea = YUG_royal_dictatorship_2
+				add_idea = YUG_royal_dictatorship_3
+			}
 		}
 	}
 	focus = { 

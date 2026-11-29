@@ -4,6 +4,11 @@ leader_traits = {
 		fascism_drift = 0.03
 		consumer_goods_factor = -0.1
 	}
+	YUG_royal_puppet = {
+		random = no
+		neutrality_drift = 0.05
+		stability = -0.05
+	}
 	YUG_voice_of_the_yugoslavian_workers = {
 		random = no
 		communism_drift = 0.08

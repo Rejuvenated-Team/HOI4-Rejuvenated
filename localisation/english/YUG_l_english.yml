@@ -36,6 +36,12 @@
  YUG_iscle_alt: "The ISCLE"
  YUG_italian_migration: "Italian Migration"
  YUG_czechoslovak_tourism: "Czechoslovak Tourism"
+ YUG_attacks_on_left_wing_parties: "Attacks on Left Wing Parties"
+ YUG_attacks_on_centrist_parties: "Attacks on Centrist Parties"
+ YUG_attacks_on_right_wing_parties: "Attacks on Right Wing Parties"
+ YUG_royal_dictatorship: "Royal Dictatorship"
+ YUG_royal_dictatorship_2: "Royal Dictatorship"
+ YUG_royal_dictatorship_3: "Royal Dictatorship"
 
 
  #Tooltips
@@ -263,3 +269,4 @@
  YUG_yugoslavian_revolutionary: "Yugoslavian Revolutionary"
  YUG_milan_stojadinovic_advisor: "Milan Stojadinović"
  YUG_josip_broz_tito_advisor: "Josip Broz Tito"
+ YUG_royal_puppet: "Royal Puppet"
