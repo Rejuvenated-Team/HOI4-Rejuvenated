@@ -200,6 +200,7 @@ if = {
 	give_guarantee = TUR
 	give_guarantee = YUG
 }
+add_ideas = RJ_ROM_idea_democracy_on_paper
 add_ideas = neutrality_idea
 add_ideas = RJ_ROM_idea_depression_remnant
 

@@ -135,6 +135,10 @@
  RJ_ROM_idea_industrial_research: "Industrial Research Funding"
  RJ_ROM_idea_rearmament_plan: "Rearmament Plan"
  RJ_ROM_idea_prepare_the_defenses: "Prepare the Defenses"
+ RJ_ROM_idea_democracy_on_paper: "'Democracy' On Paper"
+ RJ_ROM_idea_democracy_on_paper_desc: "When Romania got it's independence, a constitution was drafted, problem was, that the constitution was vague on how the king's role is. Whether it's a figure of Romania, or an active leader. Because of that, the monarch of Romania can easily dismiss a government, if it doesn't satisfy the king."
+ RJ_ROM_idea_the_new_constitution: "The New Constitution"
+ RJ_ROM_idea_the_new_constitution_desc: "With the weak constitution gone, Carol II has drafted a new one to ensure his power over Romania."
 
 
 
