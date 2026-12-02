@@ -1077,7 +1077,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			add_idea = ROM_flexible_foreign_policy
+			add_ideas = ROM_flexible_foreign_policy
 		}
 	}
 
@@ -1236,8 +1236,8 @@ focus_tree = {
 			hidden_effect = { retire_character = ROM_corneliu_codreanu }
 			add_stability = 0.10
 			add_popularity = {
-				ideology = neutrality
-				popularity = 0.1
+				ideology = fascism
+				popularity = -0.1
 			}
 		}
 	}
@@ -1364,11 +1364,152 @@ focus_tree = {
 				ruling_party = neutrality
 				elections_allowed = no
 			}
-			set_political_party = {
+			add_popularity = {
 				ideology = neutrality
-				popularity = 65
+				popularity = 0.1
 			}
 			remove_ideas = neutrality_idea
+		}
+	}
+
+	focus = {
+		id = ROM_the_royal_foundation
+		icon = GFX_focus_research
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		x = 0
+		y = 1
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+		
+		
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_abandon_the_little_entente
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		mutually_exclusive = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = 3
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_approach_germany
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_abandon_the_little_entente
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_strengthen_our_oil_reserves
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_abandon_the_little_entente
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_strengthen_the_balkan_trust
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		mutually_exclusive = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = -3
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
 		}
 	}
 
@@ -2857,39 +2998,6 @@ focus_tree = {
 			add_ideas = ROM_the_sentinel_of_the_motherland
 		}
 	}
-
-	focus = {
-		id = ROM_the_royal_foundation
-		icon = GFX_focus_research
-		prerequisite = { focus = ROM_revise_the_constitution }
-		x = 2
-		y = 1
-		relative_position_id = ROM_revise_the_constitution
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		available = {
-			
-		}
-
-		bypass = {
-			
-		}
-
-		
-		
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_research_slot = 1
-		}
-	}
-	
 	focus = {
 		id = ROM_crack_down_on_extremism
 		icon = GFX_goal_generic_political_pressure
@@ -4055,7 +4163,7 @@ focus_tree = {
 		x = 62
 		y = 0
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 9
@@ -4086,7 +4194,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = ROM_army_maneuvers
 
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
