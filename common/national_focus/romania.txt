@@ -1641,7 +1641,7 @@ focus_tree = {
 
 			add_popularity = {
 				ideology = fascism
-				popularity = 0.05
+				popularity = 0.02
 			}
 		}
 	}
@@ -1906,7 +1906,51 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
+		}
+	}
+	focus = {
+		id = RJ_ROM_fighting_across_the_danube
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_join_the_allies }
+		x = -2
+		y = 1
+		relative_position_id = RJ_ROM_join_the_allies
 
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
 		}
 	}
 
@@ -1926,7 +1970,7 @@ focus_tree = {
 		}
 
 		available = {
-
+			has_government = fascism
 		}
 
 		bypass = {
@@ -1934,7 +1978,27 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.1
+			}
 
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
 		}
 	}
 
