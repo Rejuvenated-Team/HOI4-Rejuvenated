@@ -1,0 +1,14 @@
+﻿l_english:
+#Events
+ rj_little_entente.1.title: "[FROM.GetNameDef] Wants To Form the Little Entente"
+ rj_little_entente.1.desc: ""
+ rj_little_entente.1.a: "We're on board!"
+ rj_little_entente.1.b: "Nah we don't want to"
+ rj_little_entente.2.title: "[FROM.GetNameDef] Will Participate In the Little Entente"
+ rj_little_entente.2.desc: ""
+ rj_little_entente.2.a: "good boy ;)"
+ rj_little_entente.3.title: "[FROM.GetNameDef] Will Not Participate In the Little Entente"
+ rj_little_entente.3.desc: ""
+ rj_little_entente.3.a: "Šajze"
+#Flags
+ LITTLE_ENTENTE_member: "Member of the §YLittle Entente§!"
