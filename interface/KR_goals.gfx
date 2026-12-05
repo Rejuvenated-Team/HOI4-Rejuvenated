@@ -1,6 +1,11 @@
 spriteTypes = {
 
 	SpriteType = {
+		name = "GFX_goal_generic_propaganda_film"
+		texturefile = "gfx/interface/goals/kr/generic_propaganda_film.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_goal_agricultural_policies"
 		texturefile = "gfx/interface/goals/kr/agricultural_policies.dds"
 	}
