@@ -974,7 +974,1040 @@ focus_tree = {
 
 
 
+	############################
+	#### NEW ROMANIA STUFF #####
+	############################
 
+
+
+	focus = {
+		id = RJ_ROM_the_kingdom_under_carol
+		icon = GFX_focus_rom_preserve_romania
+		x = 15
+		y = 0
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_order_the_craiova_trial
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_kingdom_under_carol }
+		mutually_exclusive = { focus = RJ_ROM_protests_are_protests }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.08
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_protests_are_protests
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_kingdom_under_carol }
+		mutually_exclusive = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = -0.1
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_enact_flexible_foreign_policy
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_protests_are_protests focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 0
+		y = 2
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_ideas = ROM_flexible_foreign_policy
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_ensure_prepared_governments
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_enact_flexible_foreign_policy }
+		relative_position_id = RJ_ROM_enact_flexible_foreign_policy
+		x = 0
+		y = 1
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = ROM_flexible_foreign_policy
+				add_idea = ROM_flexible_foreign_policy_2
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_forming_a_new_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 5
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_forming_a_new_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_order_the_craiova_trial }
+		relative_position_id = RJ_ROM_the_kingdom_under_carol
+		x = 5
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_execute_the_captain
+		icon = GFX_focus_ROM_combat_the_iron_guard
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship  }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = 2
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			ROM_ion_antonescu = { #Making Antonescu into a Country leader and removing him from his other roles. 
+				add_country_leader_role = {
+					country_leader = {
+						expire = "1965.1.1"
+						ideology = fascism_ideology
+						traits = {
+							ROM_conductor
+							anti_communist
+						}
+					}
+					promote_leader = yes
+				}
+				remove_advisor_role = { slot = army_chief }
+				remove_unit_leader_role = yes
+			}
+			set_party_name = { 
+			    ideology = fascism
+			    long_name = ROM_fascism_party_long
+			    name = ROM_fascism_party
+			}
+			hidden_effect = { retire_character = ROM_corneliu_codreanu }
+			add_stability = 0.1
+			add_popularity = {
+				ideology = fascism
+				popularity = -0.05
+			}
+			add_manpower = -14
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_establish_a_new_constitution
+		icon = GFX_focus_ROM_combat_the_iron_guard
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship  }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = -2
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RJ_ROM_idea_democracy_on_paper
+				add_idea = RJ_ROM_idea_the_new_constitution
+			}
+		}
+	}
+	
+	focus = {
+		id = RJ_ROM_the_goga_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_forming_a_new_government }
+		mutually_exclusive = { focus = RJ_ROM_the_bratianu_government }
+		relative_position_id = RJ_ROM_forming_a_new_government
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_the_bratianu_government
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_forming_a_new_government }
+		mutually_exclusive = { focus = RJ_ROM_the_goga_government }
+		relative_position_id = RJ_ROM_forming_a_new_government
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_preserving_greater_romania
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_the_bratianu_government focus = RJ_ROM_the_goga_government }
+		relative_position_id = RJ_ROM_the_goga_government
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_ideas = ROM_the_sentinel_of_the_motherland
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_ensuring_the_kings_satisfaction
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_preserving_greater_romania }
+		relative_position_id = RJ_ROM_preserving_greater_romania
+		x = 0
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_establish_a_royal_dictatorship
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_ensuring_the_kings_satisfaction }
+		relative_position_id = RJ_ROM_ensuring_the_kings_satisfaction
+		x = 0
+		y = 2
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 120
+			create_country_leader = {
+				name = "Carol II"
+				desc = "POLITICS_CAROL_II_DESC"
+				picture = GFX_Portrait_romania_Carol_II				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+					hedonist
+				}
+				id = 550
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			remove_ideas = neutrality_idea
+		}
+	}
+
+	focus = {
+		id = ROM_the_royal_foundation
+		icon = GFX_focus_research
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		x = 0
+		y = 1
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			
+		}
+
+		bypass = {
+			
+		}
+
+		
+		
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = ROM_militarize_the_sentinels
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = RJ_ROM_strengthen_the_balkan_trust focus = RJ_ROM_abandon_the_little_entente }
+		x = 0
+		y = 3
+		relative_position_id = ROM_the_royal_foundation
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			has_government = neutrality
+			custom_trigger_tooltip = {
+				tooltip = ROM_carol_current_leader_trigger
+				has_country_leader = { id = 550 }
+			}
+		}
+
+		bypass = {
+
+		}
+
+		
+		
+		
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		completion_reward = {
+			swap_ideas = {
+				add_idea = ROM_the_sentinel_of_the_motherland_2
+				remove_idea = ROM_the_sentinel_of_the_motherland
+			}			
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_abandon_the_little_entente
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		mutually_exclusive = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = 3
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_approach_germany
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_abandon_the_little_entente
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_strengthen_our_oil_reserves
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_abandon_the_little_entente
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_german_trade_agreements
+		icon = GFX_focus_generic_german_trade
+		prerequisite = { focus = RJ_ROM_approach_germany }
+		prerequisite = { focus = RJ_ROM_strengthen_our_oil_reserves }
+		relative_position_id = RJ_ROM_approach_germany
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_invite_german_military_advisors
+		icon = GFX_focus_GER_appease_the_wehrmacht
+		prerequisite = { focus = RJ_ROM_approach_germany }
+		prerequisite = { focus = RJ_ROM_strengthen_our_oil_reserves }
+		relative_position_id = RJ_ROM_approach_germany
+		x = -3
+		y = 1
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = ROM_invite_german_advisors_tt
+			hidden_effect = {
+				GER = {
+					diplomatic_relation = {
+						country = ROOT
+						relation = military_access
+						active = yes
+					}
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = ROM_invite_german_advisors
+			    cost_reduction = 0.5
+			    uses = 2
+			    category = land_doctrine
+			}
+			army_experience = 25
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.02
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_form_the_rsi
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_german_trade_agreements }
+		prerequisite = { focus = RJ_ROM_invite_german_military_advisors }
+		relative_position_id = RJ_ROM_invite_german_military_advisors
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_strengthen_the_balkan_trust
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_establish_a_royal_dictatorship }
+		mutually_exclusive = { focus = RJ_ROM_abandon_the_little_entente }
+		relative_position_id = RJ_ROM_establish_a_royal_dictatorship
+		x = -3
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_reapproach_the_little_entente
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_strengthen_the_balkan_trust }
+		relative_position_id = RJ_ROM_strengthen_the_balkan_trust
+		x = 1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = RJ_ROM_western_diplomacy
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_strengthen_the_balkan_trust }
+		relative_position_id = RJ_ROM_strengthen_the_balkan_trust
+		x = -1
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ROM_requesta_western_guarantee
+		icon = GFX_goal_generic_defence
+		prerequisite = { focus = RJ_ROM_reapproach_the_little_entente }
+		prerequisite = { focus = RJ_ROM_western_diplomacy }
+		x = 1
+		y = 1
+		relative_position_id = RJ_ROM_western_diplomacy
+
+		cost = 7.2
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			is_subject = no
+			NOT = { has_war_with = ENG }
+			NOT = { has_war_with = FRA }
+			ENG = { is_subject = no }
+			if = {
+				limit = {
+					NOT = { ENG = { has_government = democratic } }
+					FRA = {
+						NOT = { is_in_faction_with = ENG }
+					}
+				}
+				FRA = { is_subject = no }
+			}
+			
+		}
+
+		bypass = {
+			OR = {
+				is_in_faction_with = ENG
+				is_in_faction_with = FRA
+			}
+		}
+
+		
+		
+		available_if_capitulated = yes
+
+
+		completion_reward = {
+			if = {
+				limit = {
+					OR = {
+						NOT = { ENG = { has_government = democratic } }
+						FRA = {
+							OR = {
+								NOT = { is_in_faction_with = ENG }
+								is_faction_leader = yes #if France has formed the little entente
+							}
+						}
+					}
+				}
+				FRA = { country_event = DOD_romania.20 }
+			}
+			if = {
+				limit = {
+					ENG = {
+						is_faction_leader = yes 
+					}
+				}
+				ENG = { country_event = DOD_romania.20 }
+			}
+			
+			
+		}
+	}
+	
+	focus = {
+		id = RJ_ROM_reinforce_the_polish_romanian_alliance
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_reapproach_the_little_entente }
+		prerequisite = { focus = RJ_ROM_western_diplomacy }
+		x = 1
+		y = 1
+		relative_position_id = RJ_ROM_reapproach_the_little_entente
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+	
+	focus = {
+		id = RJ_ROM_allied_investments
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = ROM_requesta_western_guarantee }
+		prerequisite = { focus = RJ_ROM_reinforce_the_polish_romanian_alliance }
+		x = 1
+		y = 1
+		relative_position_id = ROM_requesta_western_guarantee
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_join_the_allies
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_allied_investments focus = RJ_ROM_form_the_rsi }
+		mutually_exclusive = { focus = RJ_ROM_axis_membership }
+		x = -5
+		y = 1
+		relative_position_id = RJ_ROM_allied_investments
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
+		}
+	}
+	focus = {
+		id = RJ_ROM_fighting_across_the_danube
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_join_the_allies }
+		x = -2
+		y = 1
+		relative_position_id = RJ_ROM_join_the_allies
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_axis_membership
+		icon = GFX_focus_rom_preserve_romania
+		prerequisite = { focus = RJ_ROM_allied_investments focus = RJ_ROM_form_the_rsi }
+		mutually_exclusive = { focus = RJ_ROM_join_the_allies }
+		x = 5
+		y = 1
+		relative_position_id = RJ_ROM_form_the_rsi
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+			has_government = fascism
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.1
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			create_country_leader = {
+				name = "Michael I"
+				desc = "POLITICS_MICHAEL_I_DESC"
+				picture = GFX_Portrait_romania_michael_i				
+				expire = "1965.1.1"
+				ideology = monarchy
+				traits = {
+				}
+				id = 550
+			}
+		}
+	}
 
 	############################
 	##### PRESERVE G ROM #######
@@ -985,7 +2018,7 @@ focus_tree = {
 		icon = GFX_focus_ROM_in_defense_of_greater_romania
 		mutually_exclusive = { focus = ROM_balkans_dominance }
 		x = 3
-		y = 0
+		y = 30
 
 		cost = 5
 
@@ -1807,7 +2840,7 @@ focus_tree = {
 		icon = GFX_goal_demand_sudetenland
 		mutually_exclusive = { focus = ROM_preserve_greater_romania }
 		x = 15
-		y = 0
+		y = 30
 
 		cost = 5
 
@@ -2216,7 +3249,7 @@ focus_tree = {
 		id = ROM_institute_royal_dictatorship
 		icon = GFX_focus_rom_royal_dictatorship
 		x = 21
-		y = 0
+		y = 30
 
 		cost = 7.2
 
@@ -2349,48 +3382,9 @@ focus_tree = {
 	}
 
 	focus = {
-		id = ROM_militarize_the_sentinels
-		icon = GFX_goal_generic_political_pressure
-		prerequisite = { focus = ROM_his_majestys_loyal_government }
-	
-		x = 0
-		y = 1
-		relative_position_id = ROM_his_majestys_loyal_government
-
-		cost = 7.2
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		available = {
-			has_government = neutrality
-			custom_trigger_tooltip = {
-				tooltip = ROM_carol_current_leader_trigger
-				has_country_leader = { id = 550 }
-			}
-		}
-
-		bypass = {
-
-		}
-
-		
-		
-		
-		search_filters = { FOCUS_FILTER_MANPOWER }
-		completion_reward = {
-			swap_ideas = {
-				add_idea = ROM_the_sentinel_of_the_motherland_2
-				remove_idea = ROM_the_sentinel_of_the_motherland
-			}			
-		}
-	}
-
-	focus = {
 		id = ROM_all_parties_must_end
 		icon = GFX_focus_rom_parties_end
-		prerequisite = { focus = ROM_militarize_the_sentinels }
+		prerequisite = { focus = ROM_his_majestys_loyal_government }
 	
 		x = 0
 		y = 2
@@ -2461,39 +3455,6 @@ focus_tree = {
 			add_ideas = ROM_the_sentinel_of_the_motherland
 		}
 	}
-
-	focus = {
-		id = ROM_the_royal_foundation
-		icon = GFX_focus_research
-		prerequisite = { focus = ROM_revise_the_constitution }
-		x = 2
-		y = 1
-		relative_position_id = ROM_revise_the_constitution
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		available = {
-			
-		}
-
-		bypass = {
-			
-		}
-
-		
-		
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_research_slot = 1
-		}
-	}
-	
 	focus = {
 		id = ROM_crack_down_on_extremism
 		icon = GFX_focus_AUS_lawmaking_leniency
@@ -3465,12 +4426,201 @@ focus_tree = {
 	############################
 
 	focus = {
-		id = ROM_army_maneuvers
-		icon = GFX_focus_ROM_kickstart_the_ten_year_modernization_plan
-		x = 32
+		id = RJ_ROM_initiate_the_rearmament_plans
+		icon = GFX_focus_RJ_USA_military_construction
+		x = 36
 		y = 0
 
 		cost = 10
+
+		ai_will_do = {
+			factor = 9
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		completion_reward = {
+			army_experience = 50
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = RJ_ROM_rearmament_bonus1
+				bonus = 0.5
+				uses = 1
+				category = infantry_tech
+			}
+			add_tech_bonus = {
+				name = RJ_ROM_rearmament_bonus2
+				bonus = 0.5
+				uses = 1
+				category = all_artillery_tech
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = RJ_ROM_idea_rearmament_plan
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_the_traditional_model
+		icon = GFX_focus_RJ_ROM_the_french_model
+		prerequisite = { focus = RJ_ROM_initiate_the_rearmament_plans }
+		relative_position_id = RJ_ROM_initiate_the_rearmament_plans
+		mutually_exclusive = { focus = RJ_ROM_the_modern_model }
+		x = -2
+		y = 1
+
+		cost = 7.2
+
+		ai_will_do = {
+			base = 3
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				name = RJ_ROM_traditional_model_bonus_1
+				uses = 2
+				category = land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				name = RJ_ROM_traditional_model_bonus_2
+				uses = 1
+				category = cat_superior_firepower
+			}
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_prepare_the_defenses
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = RJ_ROM_the_traditional_model focus = RJ_ROM_the_modern_model }
+		relative_position_id = RJ_ROM_the_traditional_model
+		x = 1
+		y = 1
+
+		cost = 7.2
+
+		ai_will_do = {
+			base = 3
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_ideas = RJ_ROM_idea_prepare_the_defenses
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = RJ_ROM_prepare_defenses_bonus
+				uses = 2
+				bonus = 0.5
+				category = fortification_tech
+			}
+
+			if = {
+				limit = {
+					NOT = {
+						has_tech = basic_fortification_tech
+					}
+				}
+				set_technology = {
+					basic_fortification_tech = 1
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = RJ_ROM_fortifications_unlock_tt
+		}
+	}
+
+	focus = {
+		id = RJ_ROM_the_modern_model
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = { focus = RJ_ROM_initiate_the_rearmament_plans }
+		relative_position_id = RJ_ROM_initiate_the_rearmament_plans
+		mutually_exclusive = { focus = RJ_ROM_the_traditional_model }
+		x = 2
+		y = 1
+
+		cost = 7.2
+
+		ai_will_do = {
+			base = 3
+			modifier = {
+				is_historical_focus_on = yes
+				factor = 0
+			}
+		}
+
+		available = {
+
+		}
+
+		bypass = {
+
+		}
+
+		
+		
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				name = RJ_ROM_modern_model_bonus_1
+				uses = 2
+				category = land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				name = RJ_ROM_modern_model_bonus_2
+				uses = 1
+				category = cat_mobile_warfare
+			}
+		}
+	}
+
+	focus = {
+		id = ROM_army_maneuvers
+		icon = GFX_goal_generic_army_doctrines
+		x = 62
+		y = 0
+
+		cost = 5
 
 		ai_will_do = {
 			factor = 9
@@ -3501,7 +4651,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = ROM_army_maneuvers
 
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
@@ -4163,7 +5313,7 @@ focus_tree = {
 	focus = {
 		id = RJ_ROM_ministry_of_air_and_navy
 		icon = GFX_focus_RJ_ROM_ministry_of_air_and_navy
-		x = 45
+		x = 50
 		y = 0
 
 		cost = 10

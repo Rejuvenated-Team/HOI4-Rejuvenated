@@ -87,6 +87,7 @@ add_ideas = {
 	neutrality_idea
 	ROM_king_carol_ii_hedonist
 	RJ_ROM_idea_depression_remnant
+	RJ_ROM_idea_democracy_on_paper
 }
 give_guarantee = CZE
 give_guarantee = GRE
@@ -126,6 +127,8 @@ set_variable = { RJ_ROM_prin_noi_insine_dm_production_factory_efficiency_gain_fa
 set_variable = { RJ_ROM_prin_noi_insine_dm_production_factory_max_efficiency_factor = 0 }
 set_variable = { RJ_ROM_prin_noi_insine_dm_trade_opinion_factor = 0 }
 set_variable = { RJ_ROM_prin_noi_insine_dm_min_export = 0 }
+
+set_grand_doctrine = grand_battleplan
 
 recruit_character = ROM_gheorghe_tatarescu
 recruit_character = ROM_constantin_ion_parhon

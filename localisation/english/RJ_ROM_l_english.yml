@@ -94,6 +94,14 @@
  RJ_ROM_resita_industrialization_desc: "Nicolae Malaxa's latest industrial expansions have been focused around the Resita region, heavily pouring funding into the steel & armaments industry there."
  RJ_ROM_baita_uranium_discovery: "Baita Uranium Discovery"
  RJ_ROM_baita_uranium_discovery_desc: "Miners at the Baita mine have made quite the discovery! They reported finding a strange yellow rock they'd never seen before. We dispatched some experts immediately upon hearing this, & they confirmed our suspicions: Uranium Ore! The applications & potential for this new resource are quite great indeed."
+ RJ_ROM_initiate_the_rearmament_plans: "Initiate the Rearmament Plans"
+ RJ_ROM_initiate_the_rearmament_plans_desc: "With the tensions rising in Europe, the general staff has pressured us to begin working on plans for rearmament, which we're about ready to enact now. Otherwise we may not be adequately prepared for the next war."
+ RJ_ROM_the_traditional_model: "The French Model"
+ RJ_ROM_the_traditional_model_desc: "The Great War taught the powers of Europe about warfare on a much grander scale, but it emphasizes elements such as infantry & cavalry over modernized elements such as armor. The French in particular have developed some great insights from studying their Great War tactics, & we believe them to be the best for us as well."
+ RJ_ROM_the_modern_model: "The Modern Model"
+ RJ_ROM_the_modern_model_desc: "Warfare has evolved since the era of the Great War. This new era is rapidly developing around mobile warfare, using armored vehicles & rapid maneuvers rather than dug-in trench warfare. Either we adapt, or we fall."
+ RJ_ROM_prepare_the_defenses: "Prepare the Defenses"
+ RJ_ROM_prepare_the_defenses_desc: "To be ready for the next war, we must begin preparing to construct fortifications & readying our troops for a potential conflict on our soil. Our fortified positions will be set along the borders with the countries that we believe will be the most likely threats."
 
 
 
@@ -125,3 +133,34 @@
  RJ_ROM_idea_advanced_fighters: "Advanced Fighters"
  RJ_ROM_idea_ford_bucaresti: "Ford Bucaresti"
  RJ_ROM_idea_industrial_research: "Industrial Research Funding"
+ RJ_ROM_idea_rearmament_plan: "Rearmament Plan"
+ RJ_ROM_idea_prepare_the_defenses: "Prepare the Defenses"
+ RJ_ROM_idea_democracy_on_paper: "'Democracy' On Paper"
+ RJ_ROM_idea_democracy_on_paper_desc: "When Romania got it's independence, a constitution was drafted, problem was, that the constitution was vague on how the king's role is. Whether it's a figure of Romania, or an active leader. Because of that, the monarch of Romania can easily dismiss a government, if it doesn't satisfy the king."
+ RJ_ROM_idea_the_new_constitution: "The New Constitution"
+ RJ_ROM_idea_the_new_constitution_desc: "With the weak constitution gone, Carol II has drafted a new one to ensure his power over Romania."
+
+
+
+
+
+########### MISC
+ RJ_ROM_fortifications_unlock_tt: "§YUnlocks Fortification Decisions!"
+
+ RJ_ROM_carol_line_built: "Has built the Carol II Line"
+ RJ_ROM_sereth_reinforced: "Reinforced the Sereth Line"
+ RJ_ROM_bessarabia_fortified: "Fortified Bessarabia"
+
+ RJ_ROM_prepare_the_defenses_cat: "Prepare the Defenses"
+ RJ_ROM_carol_line: "Build the Carol II Line"
+ RJ_ROM_carol_line_desc: "Hungary poses a potential threat to us, especially if they decide that they should once again control Transylvania. We must set up our defenses immediately!"
+ RJ_ROM_improve_carol_line: "Improve the Carol II Line"
+ RJ_ROM_improve_carol_line_desc: "The Carol II line is a good start, but we worry that we might have underestimated Hungary's strength. We should strengthent the fortifications as a precaution."
+ RJ_ROM_sereth_line: "Reinforce the Sereth Line"
+ RJ_ROM_sereth_line_desc: "The Sereth line & the subsequent Focsani gate were set up as a defensive line under the reign of Carol I, as a deterrent to potential invaders who would be forced to move through the lowlands east of the Carpathians. This is our best hope for defense if an enemy should breach our northern borders."
+ RJ_ROM_sereth_line_extension: "Extend the Sereth Line"
+ RJ_ROM_sereth_line_extension_desc: "Enemies may yet attempt to cross the Danube into northern Dabruja in the east. It would be best if we fortified this line as well, just in case."
+ RJ_ROM_fortify_bessarabia: "Fortify Bessarabia"
+ RJ_ROM_fortify_bessarabia_desc: "The Soviets are a very real potential threat to us, & it would be wise to shore up our border defenses with them, just in case they attempt to reassert old claims again."
+ RJ_ROM_reinforce_bessarabia: "Improve Bessarabian Fortifications"
+ RJ_ROM_reinforce_bessarabia_desc: "While the fortifications we've developed so far are respectable, the high command believes we can still achieve a better result. They recommend we add additional bunkers & some anti-air installations."

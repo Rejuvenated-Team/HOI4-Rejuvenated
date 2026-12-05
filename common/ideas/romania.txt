@@ -1019,6 +1019,7 @@ ideas = {
 			
 			modifier = {
 				improve_relations_maintain_cost_factor = -0.5
+				join_faction_tension = -0.25
 			}
 		}
 

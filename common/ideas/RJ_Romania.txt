@@ -345,10 +345,89 @@ ideas = {
 				always = yes
 			}
 			modifier = {
-				research_speed_factor = 0.05
+				research_speed_factor = 0.06
 			}
 			research_bonus = {
-				industry = 0.10
+				industry = 0.15
+			}
+		}
+
+		RJ_ROM_idea_rearmament_plan = {
+			picture = HUN_secret_rearmament
+			removal_cost = -1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				industrial_capacity_factory = 0.10
+			}
+		}
+
+		RJ_ROM_idea_prepare_the_defenses = {
+			picture = generic_fortify_the_borders
+			removal_cost = -1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_bunker_factor = 0.25
+				production_speed_coastal_bunker_factor = 0.25
+				production_speed_anti_air_building_factor = 0.15
+				army_core_defence_factor = 0.05
+			}
+		}
+		RJ_ROM_idea_democracy_on_paper = {
+			picture = AFG_parliament_building_damaged
+			removal_cost = -1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_cost = 0.1
+				stability_factor = -0.15
+				fascism_acceptance = 20
+				neutrality_acceptance = 20
+				democratic_drift = -0.01
+				communism_drift = -0.01
+				fascism_drift = 0.01
+			}
+		}
+		RJ_ROM_idea_the_new_constitution = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = -0.1
+				fascism_acceptance = 50
+				neutrality_acceptance = 50
+				democratic_drift = -0.03
+				communism_drift = -0.03
+				fascism_drift = 0.02
+				neutrality_drift = 0.01
 			}
 		}
 	}
