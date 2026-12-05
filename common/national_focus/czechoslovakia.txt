@@ -134,7 +134,7 @@ focus_tree = {
 
 	focus = {
 		id = rj_CZE_the_premier_and_the_castle
-		icon = GFX_goal_support_communism
+		icon = GFX_goal_support_democracy
 		mutually_exclusive = { focus = rj_CZE_ask_for_comintern_help }
 		x = 12
 		y = 0
