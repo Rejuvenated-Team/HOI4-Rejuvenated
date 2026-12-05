@@ -1,15 +1,17 @@
+
 state={
 	id=84
 	name="STATE_84"
 	manpower = 1886300
 	resources={
-		steel=9
-		coal = 17
-		tungsten = 5
+		steel = 14
+		coal = 25
+		tungsten = 6
 		aluminium = 6
+		chromium = 3
 	}
 	
-	state_category = town
+	state_category = city
 
 	history={
 		owner = ROM
@@ -17,9 +19,10 @@ state={
 			infrastructure = 2
 			arms_factory = 1
 			industrial_complex = 1
+			air_base = 2
 		}
 		victory_points = {
-			690 1 
+			690 5 
 		}
 		add_core_of = ROM
 		add_core_of = TRA
@@ -29,5 +32,5 @@ state={
 		676 690 693 3665 3676 3694 6679 6709 9619 11622 11639 
 	}
 
-	local_supplies=2.0 
+	local_supplies=6.0 
 }
