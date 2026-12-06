@@ -300,7 +300,16 @@ focus_tree = {
 		}
 
 		bypass = {
-
+			OR = {
+				CZE = {
+					exists = no
+					is_puppet = yes
+				}
+				ROM = {
+					exists = no
+					is_puppet = yes
+				}
+			}
 		}
 
 		icon = GFX_focus_generic_little_entente
