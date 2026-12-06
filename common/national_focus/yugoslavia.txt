@@ -319,16 +319,6 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			create_faction = YUG_little_entente_faction
-
-			if = {
-				limit = { CZE = { NOT = { is_in_faction_with = YUG } } }
-				CZE = { country_event = generic.5 }
-			}
-			if = {
-				limit = { ROM = { NOT = { is_in_faction_with = YUG } } }
-				ROM = { country_event = generic.5 }
-			}
 		}
 	}
 	focus = {

@@ -14,7 +14,7 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 1100 }
 
-	shared_focus = LITTLE_ENTENTE_security_council
+	shared_focus = LITTLE_ENTENTE_strengthen_the_little_entente
 
 	shared_focus = HABSBURG_part_of_something_bigger
 
@@ -95,7 +95,7 @@ focus_tree = {
 		text = CZE_trust_in_the_west
 		icon = GFX_focus_chi_reach_out_to_france
 		prerequisite = { focus = rj_CZE_our_place_in_the_world }
-		mutually_exclusive = { focus = rj_CZE_an_entente_of_our_own }
+		mutually_exclusive = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 		x = -4
 		y = 1
 		relative_position_id = rj_CZE_our_place_in_the_world
@@ -186,45 +186,6 @@ focus_tree = {
 				}
 			}
 
-		}
-	}
-
-	focus = {
-		id = rj_CZE_an_entente_of_our_own
-		text = CZE_an_entente_of_our_own
-		icon = GFX_focus_generic_little_entente
-		prerequisite = { focus = rj_CZE_our_place_in_the_world }
-		mutually_exclusive = { focus = rj_CZE_trust_in_the_west }
-		x = 0
-		y = 1
-		relative_position_id = rj_CZE_our_place_in_the_world
-
-		cost = 5
-
-		ai_will_do = {
-			base = 40
-			modifier = {
-				factor = 0.1
-				HABSBURG_joint_trigger = yes
-			}
-		}
-
-		available = {
-			is_in_faction = no
-		}
-
-		bypass = {
-
-		}
-
-		completion_reward = {
-			set_rule = { can_create_factions = yes }
-			YUG = {
-				country_event = { id = rj_little_entente.1 hours = 6 }
-			}
-			ROM = {
-				country_event = { id = rj_little_entente.1 hours = 6 }
-			}
 		}
 	}
 
