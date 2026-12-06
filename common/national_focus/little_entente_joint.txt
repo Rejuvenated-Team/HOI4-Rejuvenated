@@ -4,7 +4,7 @@ joint_focus = {
 	icon = GFX_focus_ROM_reaffirm_the_little_entente
 	text_icon = CZE_ROM_YUG_focus_style
 	mutually_exclusive = { focus = rj_CZE_trust_in_the_west }
-	prerequisite = { focus = rj_CZE_our_place_in_the_world focus = YUG_continue_balkan_friendship }
+	prerequisite = { focus = rj_CZE_our_place_in_the_world focus = YUG_continue_balkan_friendship focus = RJ_ROM_strengthen_the_balkan_trust }
 	x = 0
 	y = 0
 
@@ -23,6 +23,15 @@ joint_focus = {
 		y = 2
 		trigger = {
 			has_focus_tree = yugoslavian_focus
+		}
+	}
+
+	### ROM OFFSETS ###
+	offset = {
+		x = 3
+		y = 12
+		trigger = {
+			has_focus_tree = romanian_focus
 		}
 	}
 
@@ -179,7 +188,7 @@ joint_focus = {
 	available_if_capitulated = yes
 
 	search_filters = { FOCUS_FILTER_INDUSTRY }
-	completion_reward = {
+	completion_reward_joint_originator = {
 		add_timed_idea = {
 			idea = LITTLE_ENTENTE_czechoslovak_tourism_ns
 			days = 730

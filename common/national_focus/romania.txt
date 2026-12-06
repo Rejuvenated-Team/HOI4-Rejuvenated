@@ -16,6 +16,8 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 1100 }
 
+	shared_focus = LITTLE_ENTENTE_strengthen_the_little_entente
+
 #	focus = {
 #		id = ROM_
 #		icon = GFX_
