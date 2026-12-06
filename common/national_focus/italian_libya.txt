@@ -123,37 +123,87 @@ focus_tree = {
 	focus = {
 		id = IAL_enslave_the_locals
 		icon = GFX_goal_continuous_restrict_freedom
+		cost = 5
 		x = 1
 		y = 1
 		relative_position_id = IAL_ministry_of_military_industry
 		prerequisite = { focus = IAL_ministry_of_military_industry }
-	#	completion_reward = {
-	#
-	#	}
+		completion_reward = {
+		add_ideas = ial_enslaved_locals
+		}
 	}
 
 	focus = {
 		id = IAL_twelve_hour_workdays
 		icon = GFX_focus_generic_reinforcing_the_supply_network
+		cost = 5
 		x = 0
 		y = 1
 		relative_position_id = IAL_enslave_the_locals
 		prerequisite = { focus = IAL_enslave_the_locals }
-	#	completion_reward = {
-	#
-	#	}
+		completion_reward = {
+		swap_ideas = {
+    	remove_idea = ial_enslaved_locals
+    	add_idea = ial_enslaved_locals1
+		}
+		}
+	}
+	
+	focus = {
+		id = IAL_a_libyan_railway_gun
+		icon = GFX_focus_generic_railway_gun
+		cost = 20
+		x = 3
+		y = 1
+		relative_position_id = IAL_ministry_of_military_industry
+		prerequisite = { focus = IAL_ministry_of_military_industry }
+		visible = {
+				limit = {
+				has_dlc = "No Step Back"
+				}
+			}
+		completion_reward = {
+		if = {
+				limit = {
+					has_dlc = "No Step Back"
+				}
+				#Required techs for railway guns
+				if = {
+					limit = {
+						NOT = { has_tech = armored_train }
+					}
+					set_technology = { armored_train = 1 }
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = railway_gun }
+					}
+					set_technology = { railway_gun = 1 }
+				}
+
+				create_railway_gun = {
+				equipment = railway_gun_equipment_1
+				name = "1o Cannone"
+				}
+				add_ideas = ial_a_libyan_railway_gun
+			}
+		}
 	}
 
 	focus = {
 		id = IAL_encourage_brutality
 		icon = GFX_focus_ETH_amedeos_feast_of_maskal
+		cost = 5
 		x = -1
 		y = 1
 		relative_position_id = IAL_twelve_hour_workdays
 		prerequisite = { focus = IAL_twelve_hour_workdays }
 		prerequisite = { focus = IAL_a_city_like_rome }
-	#	completion_reward = {
-	#
-	#	}
+		completion_reward = {
+		swap_ideas = {
+    	remove_idea = ial_enslaved_locals1
+    	add_idea = ial_enslaved_locals2
+		}
+		}
 	}
 }

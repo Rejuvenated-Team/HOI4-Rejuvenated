@@ -178,5 +178,78 @@ ideas = {
                 army_morale = 0.05
             }
         }
+
+        ial_enslaved_locals = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.15
+            }
+        }
+
+        ial_enslaved_locals1 = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.25
+            }
+        }
+
+        ial_enslaved_locals2 = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.25
+                resistance_growth = -0.1
+                compliance_growth = -0.1
+            }
+        }
+        ial_a_libyan_railway_gun = {
+            picture = idea_generic_artillery_regiments
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                railway_gun_bombardment_factor = 0.3
+            }
+        }
     }
 }
