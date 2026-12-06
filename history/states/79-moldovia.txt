@@ -5,24 +5,24 @@ state=
 	manpower = 2806400
 	
 	resources = {
-		coal = 1 # initial distribution
+		coal = 3 # initial distribution
 	}
 
-	state_category = rural
+	state_category = large_city
 	
 	history=
 	{
 		owner = ROM
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
+			industrial_complex = 2
 			air_base = 2
 		}
 		victory_points = {
-			9716 1 
+			9716 10 
 		}
 		victory_points = {
-			6706 1 
+			6706 3 
 		}
 		add_core_of = ROM
 	}

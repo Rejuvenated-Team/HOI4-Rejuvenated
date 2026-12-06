@@ -73,7 +73,7 @@
  RJ_NZL_wartime_industry: "Wartime Industry"
  RJ_NZL_wartime_industry_desc: "War has finally come to our home, & we must strengthen our weak military industry to help us deal with the situation."
  RJ_NZL_the_biggest_bob: "The Biggest Bob"
- RJ_NZL_the_biggest_bob_desc: "New Zealand has finally achieved the ultimate greatness. It's glory is beyond comparison, & it's might shall make us feared amongst men! BEHOLD: The Biggest Bob... May our enemies tremble in fear at the pinnacle of New Zealand innovation!"
+ RJ_NZL_the_biggest_bob_desc: "New Zealand has finally achieved the ultimate greatness. It's glory is beyond comparison, & it's might shall make us feared amongst men! BEHOLD: The Biggest Bob... May our enemies tremble in fear at the pinnacle of New Zealand innovation! 100% impracticality guarantee!"
  RJ_NZL_seek_out_labour_sympathizers: "Seek Out Labour Sympathizers"
  RJ_NZL_seek_out_labour_sympathizers_desc: "The most recent directive from the Comintern has been to follow the 'Popular Front' method, attempting to make nice with the democratic parties. Labour has been unfortunately stubborn & blocked us out so far, but perhaps if we can find even a few sympathizers amongst their ranks, we can make some progress."
  RJ_NZL_ratana_alliance: "The Ratana Alliance"
@@ -194,12 +194,12 @@
  RJ_NZL_indo_malaysian_integration_desc: "The peoples of Indonesia & Malaysia shall be given full citizenry & equal rights under our government, being fully integrated into our glorious soviet state."
  RJ_NZL_empower_nguyen_sinh_cung: "Empower Nguyen Sinh Cung"
  RJ_NZL_empower_nguyen_sinh_cung_desc: "Nguyen Sinh Cung, only recently known as Ho Chí Minh, has been fighting the French colonialists for many years now, pushing the communist cause in Indochina. In recognition & appreciation of his effort, we've elected to give him full authority over the former French territories of the region."
- RJ_NZL_indochinese_integration: "Indochinese Integration"
- RJ_NZL_indochinese_integration_desc: "We've made the decision that it would be in the best interests of everyone if we maintain control over & integration of the former French territories in Indochina."
  RJ_NZL_cement_hos_power: "Cement Ho's Power"
  RJ_NZL_cement_hos_power_desc: "Ho Chi Minh will need our support to cement his newfound position of power."
  RJ_NZL_kickstart_indochinese_industry: "Kickstart Indochinese Industry"
  RJ_NZL_kickstart_indochinese_industry_desc: "We have more than enough industrial means now to support a kickstarting of Indochinese industrialization!"
+ RJ_NZL_extinguish_the_sun: "Extinguish the Rising Sun"
+ RJ_NZL_extinguish_the_sun_desc: "Japan is the largest threat we face in the region. They've oppressed the people of Manchuria, Korea, & China, with obvious plans to go further. We must stop the spread of their imperialism at any cost!"
 
 
  ##################################################
@@ -272,6 +272,9 @@
  RJ_NZL_idea_the_pacific_revolution: "The Pacific Revolution"
  RJ_NZL_idea_the_pacific_revolution_2: "The Pacific Revolution"
  RJ_NZL_idea_industrial_support: "Industrial Support"
+ RJ_NZL_idea_AST_natives: "Natives Riled Up"
+ RJ_NZL_idea_AST_stirred_up_workers: "Stirred Up Workers"
+ RJ_NZL_idea_AST_peoples_voice: "People's Voice Circulation"
 
 
 
@@ -287,6 +290,7 @@
  australia_communist_suppress_cat: "Suppress the Communists"
  RJ_NZL_AST_address_worker_conditions: "Address Worker Conditions"
  RJ_NZL_AST_refute_the_peoples_voice: "Refute The People's Voice"
+ RJ_NZL_appeal_to_the_natives: "Appeal to the Natives"
 
 
  ##################################################

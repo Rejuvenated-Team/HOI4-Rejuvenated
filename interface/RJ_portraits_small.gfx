@@ -235,6 +235,18 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_kr_portrait_SOV_anastasy_vonsyatsky_small"
+		#texturefile = "gfx/interface/ideas/sov/advisors/kr_advisor_SOV_anastasy_vonsyatsky.dds"
+		texturefile = "gfx/interface/ideas/portrait_PLACEHOLDER_small.dds"
+	}
+
+	spriteType = {
+		name = "GFX_kr_portrait_SOV_grigory_semyonov_small"
+		#texturefile = "gfx/interface/ideas/sov/advisors/kr_advisor_SOV_grigory_semyonov.dds"
+		texturefile = "gfx/interface/ideas/portrait_PLACEHOLDER_small.dds"
+	}
+
+	spriteType = {
 		name = "GFX_rj_portrait_SOV_joseph_stalin_small"
 		texturefile = "gfx/interface/ideas/sov/advisors/rj_advisor_SOV_joseph_stalin.dds"
 	}
@@ -408,6 +420,27 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_rj_portrait_NZL_sid_scott_small"
 		texturefile = "gfx/interface/ideas/nzl/advisors/rj_advisor_NZL_sid_scott.dds"
+	}
+
+
+	##################################################
+	### ROMANIA ######################################
+	##################################################
+
+	spriteType = {
+		name = "GFX_rj_portrait_ROM_nicolae_malaxa_small"
+		texturefile = "gfx/interface/ideas/rom/advisors/rj_advisor_ROM_nicolae_malaxa.dds"
+	}
+
+
+
+	##################################################
+	### ETHIOPIA #####################################
+	##################################################
+
+	spriteType = {
+		name = "GFX_rj_portrait_ETH_alemework_beyene_small"
+		texturefile = "gfx/interface/ideas/eth/advisors/rj_advisor_ETH_alemework_beyene.dds"
 	}
 
 }

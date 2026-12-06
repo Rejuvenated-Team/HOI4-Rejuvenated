@@ -32,7 +32,7 @@ buildings = {
 	#   repair_speed_factor = 0.5 # Optional. Factor for how fast the building is repaired (default = 1.0)
 
 	infrastructure = {
-		base_cost = 5000
+		base_cost = 3000
 		icon_frame = 3
 		infrastructure = yes
 		value = 1
@@ -97,7 +97,7 @@ buildings = {
 
 	supply_node = {
 		show_on_map = 1
-		base_cost = 12000
+		base_cost = 8000
 		disabled_in_dmz = yes
 		icon_frame = 15
 		centered = yes
@@ -125,7 +125,7 @@ buildings = {
 	
 	naval_facility = {
 		show_on_map = 1
-		base_cost = 12000
+		base_cost = 9000
 		per_controlled_building_extra_cost = 3000
 		damage_factor = 0 # This building can't be damaged by regular strat bombing
 		icon_frame = 18
@@ -152,7 +152,7 @@ buildings = {
 		show_on_map = 1
 		show_on_map_meshes = 3
 		always_shown = yes
-		base_cost = 3500
+		base_cost = 2500
 		per_level_extra_cost = 150
 		spawn_point = naval_base_spawn 
 		only_costal = yes
@@ -285,7 +285,7 @@ buildings = {
 
 	fuel_silo = {
 		show_on_map = 1
-		base_cost = 5000
+		base_cost = 2000
 		icon_frame = 14
 		value = 5
 		infrastructure_construction_effect = yes
@@ -322,7 +322,7 @@ buildings = {
 		dlc_allowed = { has_dlc = Gotterdammerung }
 		hide_if_missing_tech = yes
 		show_on_map = 1
-		base_cost = 18000
+		base_cost = 15000
 		damage_factor = 0 # This building can't be damaged by regular strat bombing
 		icon_frame = 24
 		value = 1
@@ -368,7 +368,7 @@ buildings = {
 		building_prerequisite = {
 			building_dependency = {
 				building = naval_base
-				level = 8
+				level = 6
 			}
 		}
 		level_cap = {
@@ -502,7 +502,7 @@ buildings = {
 
 	nuclear_facility = {
 		show_on_map = 1
-		base_cost = 15000
+		base_cost = 12000
 		per_controlled_building_extra_cost = 5000
 		damage_factor = 0 # This building can't be damaged by regular strat bombing
 		icon_frame = 20
@@ -536,7 +536,7 @@ buildings = {
 
 	air_facility = {
 		show_on_map = 1
-		base_cost = 12000
+		base_cost = 9000
 		per_controlled_building_extra_cost = 3000
 		damage_factor = 0 # This building can't be damaged by regular strat bombing
 		icon_frame = 17
@@ -560,7 +560,7 @@ buildings = {
 
 	land_facility = {
 		show_on_map = 1
-		base_cost = 12000
+		base_cost = 9000
 		per_controlled_building_extra_cost = 3000
 		damage_factor = 0 # This building can't be damaged by regular strat bombing
 		icon_frame = 19
@@ -604,9 +604,9 @@ buildings = {
 		}
 		show_modifier = yes
 		state_modifiers = {
-			state_production_speed_buildings_factor = 0.15
-			local_building_slots_factor = 0.15
-			state_resources_factor = 0.1
+			state_production_speed_buildings_factor = 0.25
+			local_building_slots_factor = 0.25
+			state_resources_factor = 0.15
 			local_factory_energy_consumption = -0.65
 		}
 	}
@@ -715,7 +715,7 @@ buildings = {
 	#### Energy
 	
 	energy_infrastructure = {
-		base_cost = 12000
+		base_cost = 9000
 		icon_frame = 30
 		value = 1
 
@@ -730,11 +730,12 @@ buildings = {
 		}
 		state_modifiers = {
 			local_factory_energy_consumption_per_infrastructure = -0.075
+			state_production_speed_buildings_factor = 0.3
 		}
 	}
 	
 	industrial_infrastructure = {
-		base_cost = 12000
+		base_cost = 9000
 		icon_frame = 31
 		value = 1
 
