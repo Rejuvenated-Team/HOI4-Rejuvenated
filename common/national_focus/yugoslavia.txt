@@ -283,7 +283,20 @@ focus_tree = {
 		relative_position_id = YUG_continue_balkan_friendship
 		prerequisite = { focus = YUG_continue_balkan_friendship }
 		available = {
-
+			OR = {
+				CZE = {
+					NOT = {
+						has_government = fascism
+						has_government = communism
+					}
+				}
+				ROM = {
+					NOT = {
+						has_government = fascism
+						has_government = communism
+					}
+				}
+			}
 		}
 
 		bypass = {
@@ -300,6 +313,15 @@ focus_tree = {
 		
 		completion_reward = {
 			create_faction = YUG_little_entente_faction
+
+			if = {
+				limit = { CZE = { NOT = { is_in_faction_with = YUG } } }
+				CZE = { country_event = generic.5 }
+			}
+			if = {
+				limit = { ROM = { NOT = { is_in_faction_with = YUG } } }
+				ROM = { country_event = generic.5 }
+			}
 		}
 	}
 	focus = {
@@ -347,7 +369,11 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_resource = {
+				type = oil
+				amount = 8
+				state = 764
+			}
 		}
 	}
 	focus = {
@@ -371,7 +397,12 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_political_power = 100
+			add_stability = 0.05
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
 		}
 	}
 	focus = {
@@ -560,7 +591,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			army_experience = 30
+			add_ideas = YUG_joint_czechoslovak_military_exercises
 		}
 	}
 	focus = {
@@ -1714,12 +1746,12 @@ focus_tree = {
 		
 		completion_reward = {
 			remove_trait = {
-                character = YUG_milan_stojadinovic_advisor
+                character = YUG_milan_stojadinovic
                 slot = political_advisor
                 trait = YUG_fascist_economist
            }
 		   add_trait = {
-                character = YUG_milan_stojadinovic_advisor
+                character = YUG_milan_stojadinovic
                 slot = political_advisor
                 trait = YUG_royal_puppet
            }
