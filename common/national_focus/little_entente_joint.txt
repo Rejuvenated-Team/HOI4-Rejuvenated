@@ -2,7 +2,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_strengthen_the_little_entente
 	text = CZE_strengthen_the_little_entente
 	icon = GFX_focus_ROM_reaffirm_the_little_entente
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	mutually_exclusive = { focus = rj_CZE_trust_in_the_west }
 	prerequisite = { focus = rj_CZE_our_place_in_the_world focus = YUG_continue_balkan_friendship }
 	x = 0
@@ -64,7 +64,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_joint_military_exercises
 	icon = GFX_focus_secret_rearmament
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = -3
 	y = 1
@@ -147,7 +147,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_embrace_czechoslovak_tourism
 	icon = GFX_goal_generic_consumer_goods
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = -2
 	y = 2
@@ -191,7 +191,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_faction_tech_sharing
 	text = CZE_faction_tech_sharing
 	icon = GFX_goal_tfv_generic_tech_sharing
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = -1
 	y = 1
@@ -281,7 +281,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_romanian_oil_fields
 	icon = GFX_focus_PER_increase_oil_sales
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = ROM_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = 1
 	y = 1
@@ -327,7 +327,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_royal_closeness
 	icon = GFX_focus_CZE_bohemia_crown
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = 3
 	y = 1
@@ -349,12 +349,6 @@ joint_focus = {
 				limit = {
 					has_faction_template = faction_template_the_little_entente
 				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
 				original_tag = ROM
 			}
 			if = {
@@ -362,30 +356,6 @@ joint_focus = {
 					has_faction_template = faction_template_the_little_entente
 				}
 				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
 			}
 		}
 	}
@@ -417,7 +387,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_security_council
 	text = CZE_security_council
 	icon = GFX_goal_generic_national_unity
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 	x = 0
 	y = 2
@@ -497,7 +467,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_deal_with_hungary
 	text = CZE_deal_with_hungary
 	icon = GFX_focus_generic_attack_hungary
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_rapprochement_with_hungary }
 	x = -1
@@ -591,7 +561,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_deal_with_bulgaria
 	text = CZE_deal_with_bulgaria
 	icon = GFX_focus_generic_attack_bulgaria
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	prerequisite = { focus = LITTLE_ENTENTE_romanian_oil_fields focus = LITTLE_ENTENTE_royal_closeness }
 	x = 3
@@ -687,7 +657,7 @@ joint_focus = {
 	id = LITTLE_ENTENTE_rapprochement_with_hungary
 	text = CZE_rapprochement_with_hungary
 	icon = GFX_focus_generic_befriend_hungary
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_deal_with_hungary }
 	x = -3
@@ -774,7 +744,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_establish_a_joint_intelligence_department
 	icon = GFX_focus_generic_secret_service_agency
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	x = 1
 	y = 1
@@ -867,7 +837,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_request_greek_membership
 	icon = GFX_focus_generic_befriend_greece
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	x = 0
 	y = 2
@@ -960,7 +930,7 @@ joint_focus = {
 joint_focus = {
 	id = LITTLE_ENTENTE_beginning_of_albanian_friendship
 	icon = GFX_focus_generic_befriend_albania
-	text_icon = LITTLE_ENTENTE_focus_style
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_request_greek_membership }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_demand_albanian_subjugation }
 	x = -1
@@ -1050,8 +1020,8 @@ joint_focus = {
 
 joint_focus = {
 	id = LITTLE_ENTENTE_demand_albanian_subjugation
-	icon = GFX_focus_PLACEHOLDER
-	text_icon = LITTLE_ENTENTE_focus_style
+	icon = GFX_focus_RJ_attack_albania
+	text_icon = CZE_ROM_YUG_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_request_greek_membership }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_beginning_of_albanian_friendship }
 	x = 1

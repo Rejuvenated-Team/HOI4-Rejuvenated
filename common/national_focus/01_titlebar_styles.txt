@@ -1,8 +1,35 @@
 style = {
-	name = LITTLE_ENTENTE_focus_style
+	name = CZE_ROM_YUG_focus_style
 
-	unavailable = GFX_focus_unavailable_joint_LITTLE_ENTENTE
-	completed = GFX_focus_completed_joint_LITTLE_ENTENTE
-	available = GFX_focus_can_start_joint_LITTLE_ENTENTE
-	current = GFX_focus_current_joint_LITTLE_ENTENTE
+	unavailable = GFX_focus_unavailable_joint_CZE_ROM_YUG
+	completed = GFX_focus_completed_joint_CZE_ROM_YUG
+	available = GFX_focus_can_start_joint_CZE_ROM_YUG
+	current = GFX_focus_current_joint_CZE_ROM_YUG
+}
+
+style = {
+	name = ROM_YUG_focus_style
+
+	unavailable = GFX_focus_unavailable_joint_ROM_YUG
+	completed = GFX_focus_completed_joint_ROM_YUG
+	available = GFX_focus_can_start_joint_ROM_YUG
+	current = GFX_focus_current_joint_ROM_YUG
+}
+
+style = {
+	name = ROM_focus_style
+
+	unavailable = GFX_focus_unavailable_joint_ROM
+	completed = GFX_focus_completed_joint_ROM
+	available = GFX_focus_can_start_joint_ROM
+	current = GFX_focus_current_joint_ROM
+}
+
+style = {
+	name = YUG_focus_style
+
+	unavailable = GFX_focus_unavailable_joint_YUG
+	completed = GFX_focus_completed_joint_YUG
+	available = GFX_focus_can_start_joint_YUG
+	current = GFX_focus_current_joint_YUG
 }

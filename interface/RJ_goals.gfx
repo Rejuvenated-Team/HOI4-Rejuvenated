@@ -255,6 +255,11 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/RJ_propaganda.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_focus_RJ_attack_albania"
+		texturefile = "gfx/interface/goals/RJ_attack_albania.dds"
+	}
+
 	##############
 	### BRAZIL ###
 	##############
