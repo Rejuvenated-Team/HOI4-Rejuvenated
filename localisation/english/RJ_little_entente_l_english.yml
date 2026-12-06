@@ -1,4 +1,12 @@
 ﻿l_english:
+#Ideas
+ LITTLE_ENTENTE_joint_military_exercises_ns: "Joint Military Exercises"
+ LITTLE_ENTENTE_czechoslovak_tourism_ns: "Czechoslovak Tourism"
+#Focuses
+ LITTLE_ENTENTE_joint_military_exercises: "Joint Military Exercises"
+ LITTLE_ENTENTE_joint_military_exercises_desc: ""
+ LITTLE_ENTENTE_embrace_czechoslovak_tourism: "Embrace Czechoslovak Tourism"
+ LITTLE_ENTENTE_embrace_czechoslovak_tourism_desc: ""
 #Events
  rj_little_entente.1.title: "[FROM.GetNameDef] Wants To Form the Little Entente"
  rj_little_entente.1.desc: ""

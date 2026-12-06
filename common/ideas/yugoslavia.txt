@@ -330,18 +330,6 @@ ideas = {
 				encryption_factor = 0.25
 			}
 		}
-		YUG_czechoslovak_tourism = {
-			allowed = {
-				tag = YUG
-			}
-
-			picture = HUN_hungarian_gendarmerie
-
-			modifier = {
-				consumer_goods_factor = -0.1
-				stability_factor = -0.05
-			}
-		}
 		YUG_united_yugoslavia = {
 			allowed = {
 				tag = YUG
@@ -430,18 +418,6 @@ ideas = {
 				war_support_factor = 0.15
 				neutrality_drift = 0.1
 				weekly_manpower = 500
-			}
-		}
-		YUG_joint_czechoslovak_military_exercises = {
-			allowed = {
-				tag = YUG
-			}
-
-			picture = HUN_hungarian_gendarmerie
-
-			modifier = {
-				experience_gain_army = 0.01
-				training_time_factor = -0.1
 			}
 		}
 	}

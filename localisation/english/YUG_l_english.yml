@@ -35,14 +35,12 @@
  YUG_iscle: "The ISCLE"
  YUG_iscle_alt: "The ISCLE"
  YUG_italian_migration: "Italian Migration"
- YUG_czechoslovak_tourism: "Czechoslovak Tourism"
  YUG_attacks_on_left_wing_parties: "Attacks on Left Wing Parties"
  YUG_attacks_on_centrist_parties: "Attacks on Centrist Parties"
  YUG_attacks_on_right_wing_parties: "Attacks on Right Wing Parties"
  YUG_royal_dictatorship: "Royal Dictatorship"
  YUG_royal_dictatorship_2: "Royal Dictatorship"
  YUG_royal_dictatorship_3: "Royal Dictatorship"
- YUG_joint_czechoslovak_military_exercises: "Joint Czechoslovak Military Exercises"
 
 
  #Tooltips
@@ -79,8 +77,6 @@
  YUG_royal_closeness_desc: ""
  YUG_secure_varna: "Secure Varna"
  YUG_secure_varna_desc: ""
- YUG_embrace_czechoslovak_tourism: "Embrace Czechoslovak Tourism"
- YUG_embrace_czechoslovak_tourism_desc: ""
  YUG_establish_the_iscle: "Establish the ISCLE"
  YUG_establish_the_iscle_desc: ""
  YUG_request_greek_membership: "Request Greek Membership"
@@ -89,8 +85,6 @@
  YUG_beginning_of_albanian_friendship_desc: ""
  YUG_demand_albanian_subjugation: "Demand Albanian Subjugation"
  YUG_demand_albanian_subjugation_desc: ""
- YUG_czechoslovak_military_exercises: "Czechoslovak Military Exercises"
- YUG_czechoslovak_military_exercises_desc: ""
  YUG_distance_from_the_little_entente: "Distance from the Little Entente"
  YUG_distance_from_the_little_entente_desc: ""
  YUG_axis_trade_deals: "Axis Trade Deals"

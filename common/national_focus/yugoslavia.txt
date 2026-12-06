@@ -451,10 +451,6 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			add_timed_idea = {
-				idea = YUG_czechoslovak_tourism
-				days = 790
-			}
 		}
 	}
 	focus = {
@@ -606,8 +602,6 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			army_experience = 30
-			add_ideas = YUG_joint_czechoslovak_military_exercises
 		}
 	}
 	focus = {

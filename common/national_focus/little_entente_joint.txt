@@ -53,12 +53,99 @@ joint_focus = {
 }
 
 joint_focus = {
+	id = LITTLE_ENTENTE_joint_military_exercises
+	icon = GFX_focus_secret_rearmament
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
+	x = -2
+	y = 2
+	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
+
+	cost = 5
+
+	ai_will_do = {
+		base = 50
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		has_faction_template = faction_template_the_little_entente
+		original_tag = YUG
+	}
+
+	available = {
+		is_in_faction = yes
+	}
+
+	bypass = {
+
+	}
+
+	available_if_capitulated = yes
+
+	search_filters = { FOCUS_FILTER_ARMY_XP }
+	completion_reward = {
+		army_experience = 30
+		add_timed_idea = {
+			idea = LITTLE_ENTENTE_czechoslovak_tourism_ns
+			days = 730
+		}
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_embrace_czechoslovak_tourism
+	icon = GFX_goal_generic_consumer_goods
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
+	x = -1
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
+
+	cost = 5
+
+	ai_will_do = {
+		base = 20
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		has_faction_template = faction_template_the_little_entente
+		original_tag = YUG
+	}
+
+	available = {
+		is_in_faction = yes
+	}
+
+	bypass = {
+
+	}
+
+	available_if_capitulated = yes
+
+	search_filters = { FOCUS_FILTER_INDUSTRY }
+	completion_reward = {
+		add_timed_idea = {
+			idea = LITTLE_ENTENTE_czechoslovak_tourism_ns
+			days = 730
+		}
+	}
+}
+
+joint_focus = {
 	id = LITTLE_ENTENTE_faction_tech_sharing
 	text = CZE_faction_tech_sharing
 	icon = GFX_goal_tfv_generic_tech_sharing
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-	x = -1
+	x = 1
 	y = 1
 	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
 
@@ -111,8 +198,8 @@ joint_focus = {
 	icon = GFX_goal_generic_national_unity
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-	x = 1
-	y = 1
+	x = 0
+	y = 2
 	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
 
 	cost = 10

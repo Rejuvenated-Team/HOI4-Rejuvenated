@@ -1,0 +1,52 @@
+ideas = {
+	
+	country = {
+
+		LITTLE_ENTENTE_joint_military_exercises_ns = {
+
+			picture = HUN_secret_rearmament
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			modifier = {
+				experience_gain_army = 0.01
+				training_time_factor = -0.1
+			}
+		}
+
+		LITTLE_ENTENTE_czechoslovak_tourism_ns = {
+
+			picture = generic_goods_red_bonus
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			cancel = {
+				OR = {
+					NOT = {
+						country_exists = CZE
+					}
+					has_war_with = CZE
+				}
+			}
+
+			modifier = {
+				consumer_goods_factor = -0.1
+				stability_factor = -0.05
+			}
+		}
+
+	}
+
+}
