@@ -61,7 +61,7 @@ focus_tree = {
 	focus = {
 		id = rj_CZE_our_place_in_the_world
 		icon = GFX_focus_CZE_czechoslovakian_hegemony
-		x = 6
+		x = 8
 		y = 0
 
 		cost = 3
@@ -96,7 +96,7 @@ focus_tree = {
 		icon = GFX_focus_chi_reach_out_to_france
 		prerequisite = { focus = rj_CZE_our_place_in_the_world }
 		mutually_exclusive = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-		x = -4
+		x = -6
 		y = 1
 		relative_position_id = rj_CZE_our_place_in_the_world
 

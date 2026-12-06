@@ -163,3 +163,90 @@ country_event = {
 	option = {
 	}
 }
+
+# Yugoslavia Demanded our Submission
+country_event = {
+	id = rj_little_entente.5
+	title = rj_little_entente.5.t
+	desc = rj_little_entente.5.d
+	picture = GFX_report_event_generic_croatia_handshake
+
+	is_triggered_only = yes
+
+	option = { # Surrender
+		name = rj_little_entente.5.a
+		ai_chance = {
+			base = 90
+			modifier = { # If they stand a chance to hold the line they will fight
+				factor = 0.1
+				ROOT = {
+					strength_ratio = {
+						tag = YUG
+						ratio > 0.70
+					}
+				}
+			}
+			modifier = { #decrease if in faction
+				factor = 0.5
+				ROOT = {
+					is_in_faction = yes
+				}
+			}
+			modifier = { # Increase it again if other bordering nations are in Yugoslavia's faction
+				ROOT = {
+					any_neighbor_country = {
+						NOT = { tag = YUG }
+						is_in_faction_with = YUG
+					}
+				}
+				factor = 2.0
+			}
+		}
+		YUG = { country_event = rj_little_entente.6 } #They Accept!
+		YUG = { puppet = ROOT }
+	}
+
+	option = { # Refuse anyway
+		name = rj_little_entente.5.b
+		ai_chance = {
+			base = 10
+		}
+		YUG = {
+			country_event = rj_little_entente.7 #Yugoslavia gains wargoal
+			effect_tooltip = {
+				YUG = {
+					create_wargoal = {
+						type = puppet_wargoal_focus
+						target = ROOT
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = rj_little_entente.6
+	title = rj_little_entente.6.t
+	desc = rj_little_entente.6.d
+	picture = GFX_report_event_fascists_posing
+
+	is_triggered_only = yes
+
+	option = {
+		name = rj_little_entente.3.a
+	}
+}
+
+country_event = {
+	id = rj_little_entente.7
+	title = rj_little_entente.7.t
+	desc = rj_little_entente.7.d
+	picture = GFX_report_event_fascists_posing
+
+	is_triggered_only = yes
+
+	option = {
+		name = rj_little_entente.4.a
+	}
+}

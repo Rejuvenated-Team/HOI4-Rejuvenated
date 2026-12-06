@@ -4,16 +4,25 @@ joint_focus = {
 	icon = GFX_focus_ROM_reaffirm_the_little_entente
 	text_icon = LITTLE_ENTENTE_focus_style
 	mutually_exclusive = { focus = rj_CZE_trust_in_the_west }
-	prerequisite = { focus = rj_CZE_our_place_in_the_world }
+	prerequisite = { focus = rj_CZE_our_place_in_the_world focus = YUG_continue_balkan_friendship }
 	x = 0
 	y = 0
 
 	### CZE OFFSETS ###
 	offset = {
-		x = 6
+		x = 8
 		y = 1
 		trigger = {
 			has_focus_tree = czech_focus
+		}
+	}
+
+	### YUG OFFSETS ###
+	offset = {
+		x = 27
+		y = 2
+		trigger = {
+			has_focus_tree = yugoslavian_focus
 		}
 	}
 
@@ -57,8 +66,8 @@ joint_focus = {
 	icon = GFX_focus_secret_rearmament
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-	x = -2
-	y = 2
+	x = -3
+	y = 1
 	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
 
 	cost = 5
@@ -72,8 +81,50 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		has_faction_template = faction_template_the_little_entente
-		original_tag = YUG
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
 	}
 
 	available = {
@@ -89,10 +140,7 @@ joint_focus = {
 	search_filters = { FOCUS_FILTER_ARMY_XP }
 	completion_reward = {
 		army_experience = 30
-		add_timed_idea = {
-			idea = LITTLE_ENTENTE_czechoslovak_tourism_ns
-			days = 730
-		}
+		add_ideas = LITTLE_ENTENTE_joint_military_exercises_ns
 	}
 }
 
@@ -101,8 +149,8 @@ joint_focus = {
 	icon = GFX_goal_generic_consumer_goods
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-	x = -1
-	y = 1
+	x = -2
+	y = 2
 	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
 
 	cost = 5
@@ -145,7 +193,7 @@ joint_focus = {
 	icon = GFX_goal_tfv_generic_tech_sharing
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-	x = 1
+	x = -1
 	y = 1
 	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
 
@@ -160,11 +208,49 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		has_faction_template = faction_template_the_little_entente
 		OR = {
-			original_tag = CZE
-			original_tag = ROM
-			original_tag = YUG
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -193,6 +279,141 @@ joint_focus = {
 }
 
 joint_focus = {
+	id = LITTLE_ENTENTE_romanian_oil_fields
+	icon = GFX_focus_PER_increase_oil_sales
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
+	x = 1
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
+
+	cost = 10
+
+	ai_will_do = {
+		base = 30
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		has_faction_template = faction_template_the_little_entente
+		original_tag = ROM
+	}
+
+	available = {
+		is_in_faction = yes
+		is_faction_leader = yes
+	}
+
+	bypass = {
+		is_in_faction = yes
+		is_faction_leader = no
+	}
+
+	available_if_capitulated = yes
+
+	search_filters = { FOCUS_FILTER_RESOURCES }
+	completion_reward_joint_originator = {
+		add_resource = {
+			type = oil
+			amount = 8
+			state = 764
+		}
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_royal_closeness
+	icon = GFX_focus_CZE_bohemia_crown
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
+	x = 3
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_strengthen_the_little_entente
+
+	cost = 10
+
+	ai_will_do = {
+		base = 30
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+
+	available = {
+		is_in_faction = yes
+		is_faction_leader = yes
+	}
+
+	bypass = {
+		is_in_faction = yes
+		is_faction_leader = no
+	}
+
+	available_if_capitulated = yes
+
+	search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+	completion_reward = {
+		add_political_power = 100
+		add_stability = 0.05
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.05
+		}
+	}
+}
+
+joint_focus = {
 	id = LITTLE_ENTENTE_security_council
 	text = CZE_security_council
 	icon = GFX_goal_generic_national_unity
@@ -213,11 +434,49 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		has_faction_template = faction_template_the_little_entente
 		OR = {
-			original_tag = CZE
-			original_tag = ROM
-			original_tag = YUG
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -230,7 +489,7 @@ joint_focus = {
 	}
 
 	completion_reward = {
-		add_ideas = CZE_planning_bonus
+		add_ideas = LITTLE_ENTENTE_joint_security_council_1_ns
 	}
 }
 
@@ -241,7 +500,7 @@ joint_focus = {
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_rapprochement_with_hungary }
-	x = 0
+	x = -1
 	y = 1
 	relative_position_id = LITTLE_ENTENTE_security_council
 
@@ -257,11 +516,49 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		has_faction_template = faction_template_the_little_entente
 		OR = {
-			original_tag = CZE
-			original_tag = ROM
-			original_tag = YUG
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -276,7 +573,7 @@ joint_focus = {
 
 	bypass = {
 		HUN = { exists = no }
-		HUN = { is_subject_of = CZE }
+		HUN = { is_subject_of = ROOT }
 	}
 
 	available_if_capitulated = yes
@@ -296,14 +593,15 @@ joint_focus = {
 	icon = GFX_focus_generic_attack_bulgaria
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
-	x = 2
+	prerequisite = { focus = LITTLE_ENTENTE_romanian_oil_fields focus = LITTLE_ENTENTE_royal_closeness }
+	x = 3
 	y = 1
 	relative_position_id = LITTLE_ENTENTE_security_council
 
 	cost = 10
 
 	ai_will_do = {
-		factor = 90
+		base = 90
 		modifier = {
 			factor = 0.1
 			HABSBURG_joint_trigger = yes
@@ -312,11 +610,49 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		has_faction_template = faction_template_the_little_entente
 		OR = {
-			original_tag = CZE
-			original_tag = ROM
-			original_tag = YUG
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -354,14 +690,14 @@ joint_focus = {
 	text_icon = LITTLE_ENTENTE_focus_style
 	prerequisite = { focus = LITTLE_ENTENTE_security_council }
 	mutually_exclusive = { focus = LITTLE_ENTENTE_deal_with_hungary }
-	x = -2
+	x = -3
 	y = 1
 	relative_position_id = LITTLE_ENTENTE_security_council
 
 	cost = 10
 
 	ai_will_do = {
-		factor = 40
+		base = 40
 		modifier = {
 			factor = 0.1
 			HABSBURG_joint_trigger = yes
@@ -370,11 +706,49 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		has_faction_template = faction_template_the_little_entente
 		OR = {
-			original_tag = CZE
-			original_tag = ROM
-			original_tag = YUG
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -394,5 +768,377 @@ joint_focus = {
 
 	completion_reward = {
 		HUN = { country_event = { hours = 1 id = czech.32 } }
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_establish_a_joint_intelligence_department
+	icon = GFX_focus_generic_secret_service_agency
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_security_council }
+	x = 1
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_security_council
+
+	cost = 10
+
+	ai_will_do = {
+		base = 50
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+
+	available = {
+		has_faction_template = faction_template_the_little_entente
+	}
+
+	bypass = {
+
+	}
+
+	completion_reward = {
+		if = {
+			limit = {
+				has_dlc = "La Resistance"
+			}
+			swap_ideas = {
+				remove_idea = LITTLE_ENTENTE_joint_security_council_1_ns
+				add_idea = LITTLE_ENTENTE_joint_security_council_2_ns
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = LITTLE_ENTENTE_joint_security_council_1_ns
+					add_idea = LITTLE_ENTENTE_joint_security_council_2_no_lar_ns
+				}
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_request_greek_membership
+	icon = GFX_focus_generic_befriend_greece
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_security_council }
+	x = 0
+	y = 2
+	relative_position_id = LITTLE_ENTENTE_security_council
+
+	cost = 10
+
+	ai_will_do = {
+		base = 40
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		is_subject = no
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+
+	available = {
+		has_faction_template = faction_template_the_little_entente
+		is_subject = no
+		NOT = {
+			is_in_faction_with = HUN
+		}
+		HUN = { exists = yes }
+		HUN = { is_subject = no }
+	}
+
+	bypass = {
+		GRE = {
+			is_in_faction_with = ROOT
+		}
+	}
+
+	completion_reward = {
+		GRE = {
+			country_event = {
+				id = generic.5
+				hours = 6
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_beginning_of_albanian_friendship
+	icon = GFX_focus_generic_befriend_albania
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_request_greek_membership }
+	mutually_exclusive = { focus = LITTLE_ENTENTE_demand_albanian_subjugation }
+	x = -1
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_request_greek_membership
+	cost = 10
+
+	ai_will_do = {
+		base = 40
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		is_subject = no
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+
+	available = {
+		has_faction_template = faction_template_the_little_entente
+		is_subject = no
+		NOT = {
+			is_in_faction_with = ALB
+		}
+		ALB = { exists = yes }
+		ALB = { is_subject = no }
+	}
+
+	bypass = {
+
+	}
+
+	completion_reward = {
+		ALB = {
+			country_event = {
+				id = generic.5
+				hours = 6
+			}
+		}
+	}
+}
+
+joint_focus = {
+	id = LITTLE_ENTENTE_demand_albanian_subjugation
+	icon = GFX_focus_PLACEHOLDER
+	text_icon = LITTLE_ENTENTE_focus_style
+	prerequisite = { focus = LITTLE_ENTENTE_request_greek_membership }
+	mutually_exclusive = { focus = LITTLE_ENTENTE_beginning_of_albanian_friendship }
+	x = 1
+	y = 1
+	relative_position_id = LITTLE_ENTENTE_request_greek_membership
+
+	cost = 10
+
+	ai_will_do = {
+		base = 80
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+	}
+
+	joint_trigger = {
+		is_subject = no
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+
+	available = {
+		has_faction_template = faction_template_the_little_entente
+		is_subject = no
+		NOT = {
+			is_in_faction_with = ALB
+		}
+		ALB = { exists = yes }
+		ALB = { is_subject = no }
+	}
+
+	bypass = {
+		ALB = { exists = no }
+		ALB = { is_subject_of = ROOT }
+	}
+
+	available_if_capitulated = yes
+
+	completion_reward = {
+		ALB = {
+			country_event = {
+				id = rj_little_entente.5
+				hours = 6
+			}
+		}
 	}
 }

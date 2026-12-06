@@ -14,6 +14,12 @@ ideas = {
 				always = no
 			}
 
+			cancel = {
+				NOT = {
+					has_faction_template = faction_template_the_little_entente
+				}
+			}
+
 			modifier = {
 				experience_gain_army = 0.01
 				training_time_factor = -0.1
@@ -44,6 +50,83 @@ ideas = {
 			modifier = {
 				consumer_goods_factor = -0.1
 				stability_factor = -0.05
+			}
+		}
+
+		LITTLE_ENTENTE_joint_security_council_1_ns = {
+
+			picture = CZE_planning_bonus
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			cancel = {
+				NOT = {
+					has_faction_template = faction_template_the_little_entente
+				}
+			}
+
+			modifier = {
+				max_planning = 0.15
+			}
+		}
+
+		LITTLE_ENTENTE_joint_security_council_2_ns = {
+
+			name = LITTLE_ENTENTE_joint_security_council_1_ns
+
+			picture = CZE_planning_bonus
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			cancel = {
+				NOT = {
+					has_faction_template = faction_template_the_little_entente
+				}
+			}
+
+			modifier = {
+				max_planning = 0.15
+				operative_slot = 1
+				agency_upgrade_time = -0.25
+			}
+		}
+
+		LITTLE_ENTENTE_joint_security_council_2_no_lar_ns = {
+
+			name = LITTLE_ENTENTE_joint_security_council_1_ns
+
+			picture = CZE_planning_bonus
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			cancel = {
+				NOT = {
+					has_faction_template = faction_template_the_little_entente
+				}
+			}
+
+			modifier = {
+				max_planning = 0.15
+				decryption_factor = 0.25
+				encryption_factor = 0.25
 			}
 		}
 

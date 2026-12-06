@@ -14,6 +14,8 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 2300 }
 
+	shared_focus = LITTLE_ENTENTE_strengthen_the_little_entente
+
 	focus = {
 		id = YUG_the_three_man_regency
 		mutually_exclusive = { focus = YUG_move_against_the_regency }
@@ -279,332 +281,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = YUG_reaffirm_the_little_entente
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_continue_balkan_friendship }
-		available = {
-			OR = {
-				ROM = {
-					is_in_faction_with = YUG
-					is_subject_of = YUG
-					exists = no
-				}
-				CZE = {
-					is_in_faction_with = YUG
-					is_subject_of = YUG
-					exists = no
-				}
-			}
-		}
-
-		bypass = {
-			OR = {
-				CZE = {
-					exists = no
-					is_subject = yes
-				}
-				ROM = {
-					exists = no
-					is_subject = yes
-				}
-			}
-		}
-
-		icon = GFX_focus_generic_little_entente
-		x = 0
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-		}
-	}
-	focus = {
-		id = YUG_the_interests_of_romania
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_reaffirm_the_little_entente }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_invite_romania
-		x = -4
-		y = 2
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-
-		}
-	}
-	focus = {
-		id = YUG_romanian_oil_fields
-		relative_position_id = YUG_the_interests_of_romania
-		prerequisite = { focus = YUG_the_interests_of_romania }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_PER_increase_oil_sales
-		x = -2
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			add_resource = {
-				type = oil
-				amount = 8
-				state = 764
-			}
-		}
-	}
-	focus = {
-		id = YUG_royal_closeness
-		relative_position_id = YUG_the_interests_of_romania
-		prerequisite = { focus = YUG_the_interests_of_romania }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_CZE_bohemia_crown
-		x = 1
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
-			add_popularity = {
-				ideology = neutrality
-				popularity = 0.05
-			}
-		}
-	}
-	focus = {
-		id = YUG_secure_varna
-		relative_position_id = YUG_the_interests_of_romania
-		prerequisite = { focus = YUG_romanian_oil_fields focus = YUG_royal_closeness }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = -1
-		y = 2
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-            create_wargoal = {
-                type = take_state_focus
-                target = BUL
-                generator = { 341 }
-            }
-		}
-	}
-	focus = {
-		id = YUG_embrace_czechoslovak_tourism
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_reaffirm_the_little_entente }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = -2
-		y = 2
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-		}
-	}
-	focus = {
-		id = YUG_establish_the_iscle
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_reaffirm_the_little_entente }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = 0
-		y = 2
-		cost = 10
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			if = {
-				limit = { has_dlc = "La Resistance" }
-				add_ideas = YUG_iscle
-			}
-			if = {
-				limit = { NOT = { has_dlc = "La Resistance" } }
-				add_ideas = YUG_iscle_alt
-			}
-		}
-	}
-	focus = {
-		id = YUG_request_greek_membership
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_reaffirm_the_little_entente }
-		available = {
-
-		}
-
-		bypass = {
-			OR = {
-				GRE = {
-					is_in_faction_with = YUG
-					is_subject_of = YUG
-					exists = no
-				}
-			}
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = 3
-		y = 2
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			if = {
-				limit = { GRE = { NOT = { is_in_faction_with = YUG } } }
-				GRE = { country_event = generic.5 }
-			}
-		}
-	}
-	focus = {
-		id = YUG_beginning_of_albanian_friendship
-		relative_position_id = YUG_request_greek_membership
-		prerequisite = { focus = YUG_request_greek_membership }
-		mutually_exclusive = { focus = YUG_demand_albanian_subjugation }
-		available = {
-
-		}
-
-		bypass = {
-			OR = {
-				ALB = {
-					is_in_faction_with = YUG
-					is_subject_of = YUG
-					exists = no
-				}
-			}
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = -1
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			if = {
-				limit = { ALB = { NOT = { is_in_faction_with = YUG } } }
-				ALB = { country_event = generic.5 }
-			}
-		}
-	}
-	focus = {
-		id = YUG_demand_albanian_subjugation
-		relative_position_id = YUG_request_greek_membership
-		prerequisite = { focus = YUG_request_greek_membership }
-		mutually_exclusive = { focus = YUG_beginning_of_albanian_friendship }
-		available = {
-
-		}
-
-		bypass = {
-			OR = {
-				ALB = {
-					is_subject_of = YUG
-					exists = no
-				}
-			}
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = 1
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-		    ALB = { country_event = rj_yugoslavia.2 }
-		}
-	}
-	focus = {
-		id = YUG_czechoslovak_military_exercises
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_embrace_czechoslovak_tourism }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_PLACEHOLDER
-		x = -2
-		y = 4
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-		}
-	}
-	focus = {
 		id = YUG_distance_from_the_little_entente
 		relative_position_id = YUG_the_three_man_regency
 		prerequisite = { focus = YUG_the_three_man_regency }
@@ -787,7 +463,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -811,7 +487,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 0
+		x = 1
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -835,7 +511,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_befriend_italy
-		x = -2
+		x = -1
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -859,7 +535,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = -1
+		x = 0
 		y = 2
 		cost = 5
 		ai_will_do = {
