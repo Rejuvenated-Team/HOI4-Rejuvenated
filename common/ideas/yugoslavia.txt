@@ -440,8 +440,8 @@ ideas = {
 			picture = HUN_hungarian_gendarmerie
 
 			modifier = {
-				army_experience_gain = 0.01
-				training_time = -0.1
+				experience_gain_army = 0.01
+				training_time_factor = -0.1
 			}
 		}
 	}

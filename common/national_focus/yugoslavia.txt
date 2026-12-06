@@ -284,17 +284,15 @@ focus_tree = {
 		prerequisite = { focus = YUG_continue_balkan_friendship }
 		available = {
 			OR = {
-				CZE = {
-					NOT = {
-						has_government = fascism
-						has_government = communism
-					}
-				}
 				ROM = {
-					NOT = {
-						has_government = fascism
-						has_government = communism
-					}
+					is_in_faction_with = YUG
+					is_puppet_of = YUG
+					exists = no
+				}
+				CZE = {
+					is_in_faction_with = YUG
+					is_puppet_of = YUG
+					exists = no
 				}
 			}
 		}
@@ -509,7 +507,13 @@ focus_tree = {
 		}
 
 		bypass = {
-
+			OR = {
+				GRE = {
+					is_in_faction_with = YUG
+					is_puppet_of = YUG
+					exists = no
+				}
+			}
 		}
 
 		icon = GFX_focus_PLACEHOLDER
@@ -521,7 +525,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			if = {
+				limit = { GRE = { NOT = { is_in_faction_with = YUG } } }
+				GRE = { country_event = generic.5 }
+			}
 		}
 	}
 	focus = {
@@ -534,7 +541,13 @@ focus_tree = {
 		}
 
 		bypass = {
-
+			OR = {
+				ALB = {
+					is_in_faction_with = YUG
+					is_puppet_of = YUG
+					exists = no
+				}
+			}
 		}
 
 		icon = GFX_focus_PLACEHOLDER
@@ -546,7 +559,10 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			if = {
+				limit = { ALB = { NOT = { is_in_faction_with = YUG } } }
+				ALB = { country_event = generic.5 }
+			}
 		}
 	}
 	focus = {
