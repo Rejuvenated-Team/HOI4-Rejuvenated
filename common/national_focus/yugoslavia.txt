@@ -209,7 +209,7 @@ focus_tree = {
 
 		bypass = {
 			HUN = {
-				is_puppet_of = YUG
+				is_subject_of = YUG
 			}
 		}
 
@@ -286,12 +286,12 @@ focus_tree = {
 			OR = {
 				ROM = {
 					is_in_faction_with = YUG
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 				CZE = {
 					is_in_faction_with = YUG
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -301,11 +301,11 @@ focus_tree = {
 			OR = {
 				CZE = {
 					exists = no
-					is_puppet = yes
+					is_subject = yes
 				}
 				ROM = {
 					exists = no
-					is_puppet = yes
+					is_subject = yes
 				}
 			}
 		}
@@ -510,7 +510,7 @@ focus_tree = {
 			OR = {
 				GRE = {
 					is_in_faction_with = YUG
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -544,7 +544,7 @@ focus_tree = {
 			OR = {
 				ALB = {
 					is_in_faction_with = YUG
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -577,7 +577,7 @@ focus_tree = {
 		bypass = {
 			OR = {
 				ALB = {
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -1072,7 +1072,7 @@ focus_tree = {
 		bypass = {
 			OR = {
 				GRE = {
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -1125,7 +1125,7 @@ focus_tree = {
 		bypass = {
 			OR = {
 				AUS = {
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -1206,7 +1206,7 @@ focus_tree = {
 		bypass = {
 			OR = {
 				TUR = {
-					is_puppet_of = YUG
+					is_subject_of = YUG
 					exists = no
 				}
 			}
@@ -2171,7 +2171,7 @@ focus_tree = {
 		
 		completion_reward = {
 			add_political_power = 100
-			add_party_popularity = {
+			add_popularity = {
 				ideology = neutrality
 				popularity = 0.03
 			}
@@ -2643,7 +2643,7 @@ focus_tree = {
 		}
 
 		bypass = {
-			CRO = { is_puppet_of = YUG }
+			CRO = { is_subject_of = YUG }
 		}
 
 		icon = GFX_focus_PLACEHOLDER
