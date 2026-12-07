@@ -235,7 +235,7 @@ ideas = {
             }
         }
         ial_a_libyan_railway_gun = {
-            picture = idea_generic_artillery_regiments
+            picture = RJ_idea_NZL_schofield_tank
 
 			removal_cost = -1
 
