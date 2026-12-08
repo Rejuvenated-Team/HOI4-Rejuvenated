@@ -2,11 +2,11 @@ characters = {
 
 	### COUNTRY LEADERS ###
 
-	IAL_italo_balbo = {
-		name = IAL_italo_balbo
+	rj_IAL_italo_balbo = {
+		name = rj_IAL_italo_balbo
 		portraits = {
 			civilian = {
-				large = GFX_rj_portrait_IAL_italo_balbo
+				large = GFX_portrait_rj_IAL_italo_balbo
 			}
 		}
 		country_leader = {

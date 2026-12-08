@@ -36,4 +36,4 @@ set_popularities = {
 	neutrality = 0
 }
 
-recruit_character = IAL_italo_balbo
+recruit_character = rj_IAL_italo_balbo

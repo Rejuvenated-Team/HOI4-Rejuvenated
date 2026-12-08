@@ -226,7 +226,7 @@ spriteTypes = {
 	###############################
 
 	spriteType = {
-		name = "GFX_rj_portrait_IAL_italo_balbo"
-		texturefile = "gfx/leaders/IAL/rj_portrait_IAL_italo_balbo.dds"
+		name = "GFX_portrait_rj_IAL_italo_balbo"
+		texturefile = "gfx/leaders/IAL/portrait_rj_IAL_italo_balbo.dds"
 	}
 }
