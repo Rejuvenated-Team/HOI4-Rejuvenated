@@ -168,7 +168,7 @@ focus_tree = {
 	focus = {
 		id = RJ_USA_the_american_popular_front
 		icon = GFX_focus_RJ_USA_popular_front
-		cost = 7.2
+		cost = 5
 
 		prerequisite = { focus = USA_suspend_the_presecution }
 		relative_position_id = USA_suspend_the_presecution
@@ -201,7 +201,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = USA_suspend_the_presecution }
 		relative_position_id = USA_suspend_the_presecution
-		cost = 7.2
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -447,9 +447,9 @@ focus_tree = {
 	#
 	#	}
 	#
-	#	cancel_if_invalid = yes
-	#	continue_if_invalid = no
-	#	available_if_capitulated = no
+	#	
+	#	
+	#	
 	#
 	#	completion_reward = {
 	#		if = {
@@ -745,7 +745,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = USA_union_representation_act }
 		relative_position_id = USA_union_representation_act
-		cost = 7.2
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -776,7 +776,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = USA_union_representation_act }
 		relative_position_id = USA_union_representation_act
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
@@ -830,7 +830,7 @@ focus_tree = {
 		prerequisite = { focus = USA_old_age_pension_act }
 		prerequisite = { focus = USA_accumulated_wealth_tax_act }
 		relative_position_id = USA_union_representation_act
-		cost = 7.2
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -899,6 +899,8 @@ focus_tree = {
 				}
 			}
 			USA_great_depression_level_down = yes
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = civilian_economy
 		}
 	}
 
@@ -1088,6 +1090,39 @@ focus_tree = {
 	}
 
 	focus = {
+		id = RJ_USA_the_communist_intelligence_apparatus
+		icon = GFX_focus_generic_secret_agent_operative
+		prerequisite = { focus = USA_reach_out_to_the_ware_group }
+		
+		available = {
+			
+		}
+
+		x = 3
+		y = 1
+		relative_position_id = USA_reach_out_to_the_ware_group
+		cost = 7.2
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_intelligence_agency = no
+				}
+				create_intelligence_agency = {
+					name = "Office of Secret Services"
+					icon = GFX_intelligence_agency_logo_usa
+				}
+			}
+			add_ideas = USA_intelligence_communist_idea
+		}
+
+		search_filters = { FOCUS_FILTER_DIPLOMACY }
+	}
+
+	focus = {
 		id = USA_unholy_alliance
 		icon = GFX_focus_RJ_USA_unholy_alliance
 		prerequisite = { focus = USA_reach_out_to_the_ware_group }
@@ -1193,7 +1228,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = USA_secure_china focus = USA_unholy_alliance }
 		relative_position_id = USA_secure_china
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
@@ -1204,21 +1239,8 @@ focus_tree = {
 				has_war_with = SOU
 			}
 		}
-		
-		bypass = {
-			SOU = {
-				OR = {
-					exists = no
-					has_war_with = USA
-					is_subject = yes
-				}
-			}
-		}
 
 		completion_reward = {
-			SOU = { add_to_tech_sharing_group = USA_SOV_tech_group }
-			add_to_tech_sharing_group = USA_SOV_tech_group
-
 			if = {
 				limit = {
 					has_completed_focus = USA_unholy_alliance
@@ -1305,9 +1327,9 @@ focus_tree = {
 			
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			army_experience = 50
@@ -1652,7 +1674,7 @@ focus_tree = {
 			}
 		}
 
-		cost = 10
+		cost = 7.2
 		#ai_will_do = {
 		#	factor = 1
 		#}
@@ -1694,7 +1716,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			USA_great_depression_level_down = yes
@@ -1736,7 +1758,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			USA_great_depression_level_down = yes
@@ -1771,7 +1793,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		complete_tooltip = {
 			every_owned_state = {
 				limit = {
@@ -1861,7 +1883,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = USA_wpa }
 		relative_position_id = USA_wpa
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
@@ -1874,10 +1896,7 @@ focus_tree = {
 		bypass = {
 
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
 			add_research_slot = 1
@@ -1908,6 +1927,11 @@ focus_tree = {
 				technology = improved_rubber_processing
 				technology = advanced_rubber_processing
 				technology = modern_rubber_processing
+			}
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = rubber
+				amount = 4
 			}
 		}
 	}
@@ -1944,7 +1968,7 @@ focus_tree = {
 		#	factor = 1
 		#}
 
-		available_if_capitulated = no
+		
 		cancel_if_invalid = no
 		continue_if_invalid = yes
 
@@ -2115,9 +2139,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			unlock_decision_category_tooltip = USA_intervention_mandate
@@ -2229,9 +2253,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			unlock_decision_category_tooltip = USA_intervention_mandate
@@ -2275,9 +2299,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			add_ideas = USA_magic
@@ -2507,7 +2531,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		
 		completion_reward = {
 			custom_effect_tooltip = RJ_focus_limit_tt
@@ -2642,7 +2666,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_NATIONAL_SPIRIT FOCUS_FILTER_DIPLOMACY }
 		completion_reward = {
 			ENG = {
@@ -3450,9 +3474,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			add_ideas = USA_gold_standard
@@ -3494,7 +3518,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		
 		completion_reward = {
 			add_timed_idea = { idea = USA_adjusted_compensation_payment days = 180 }
@@ -3535,7 +3559,7 @@ focus_tree = {
 	#
 	#	cancel_if_invalid = no
 	#	continue_if_invalid = yes
-	#	available_if_capitulated = no
+	#	
 	#	search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_USA_CONGRESS}
 	#	completion_reward = {
 	#		add_ideas = USA_labour_management_relations_act
@@ -3568,9 +3592,9 @@ focus_tree = {
 			congress_medium_support_trigger = yes
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			USA_congress_small_opposition = yes
@@ -3599,9 +3623,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			USA_great_depression_level_down = yes
@@ -3638,7 +3662,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			USA_great_depression_level_down = yes
@@ -3668,9 +3692,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
 			add_research_slot = 1
@@ -3715,9 +3739,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			custom_effect_tooltip = available_political_advisor
@@ -3762,7 +3786,7 @@ focus_tree = {
 	#
 	#	cancel_if_invalid = no
 	#	continue_if_invalid = yes
-	#	available_if_capitulated = no
+	#	
 	#	search_filters = {FOCUS_FILTER_USA_CONGRESS}
 	#	completion_reward = {
 	#		USA_congress_large_support = yes
@@ -3876,7 +3900,7 @@ focus_tree = {
 	#
 	#	cancel_if_invalid = no
 	#	continue_if_invalid = yes
-	#	available_if_capitulated = no
+	#	
 	#
 	#	completion_reward = {
 	#		USA_return_majority = yes
@@ -4135,9 +4159,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_NATIONAL_SPIRIT FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY }
 		completion_reward = {
 			add_research_slot = 1
@@ -4168,9 +4192,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			custom_effect_tooltip = RJ_silver_shirts_completed_tt
@@ -4202,9 +4226,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			air_experience = 75
@@ -4245,9 +4269,9 @@ focus_tree = {
 			has_civil_war = yes
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_DIPLOMACY }
 		completion_reward = {
 			add_stability = 0.05
@@ -4279,9 +4303,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			unlock_decision_tooltip = USA_raise_the_free_corps 
@@ -4316,9 +4340,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			unlock_decision_category_tooltip = USA_honor_the_confederacy
@@ -4360,7 +4384,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 
 		completion_reward = {
 			add_ideas = USA_war_powers_act
@@ -4406,9 +4430,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			if = {
@@ -4491,9 +4515,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			MEX = {
@@ -4553,9 +4577,9 @@ focus_tree = {
 				}
 			}
 		}	
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			473 = { CONTROLLER = { country_event = mtg_usa_canadian_corridor.1 } }
@@ -4665,9 +4689,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			every_country = {
@@ -4734,9 +4758,9 @@ focus_tree = {
 				}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			IF = {
@@ -4914,9 +4938,9 @@ focus_tree = {
 					}
 				}
 		}
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			every_country = {
@@ -4982,9 +5006,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		
 		## AST is Subject, NZL is not ## 	
 		completion_reward = {
@@ -5148,9 +5172,9 @@ focus_tree = {
 			}
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			if = {
@@ -5253,9 +5277,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			every_country = {
@@ -5350,9 +5374,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			custom_effect_tooltip = available_chief_of_army
@@ -5454,7 +5478,7 @@ focus_tree = {
 		y = 2
 		prerequisite = { focus = USA_intervention_in_the_americas }
 		relative_position_id = USA_intervention_in_the_americas
-		cost = 7.2
+		cost = 5
 		ai_will_do = {
 			factor = 2
 		}
@@ -5761,7 +5785,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = USA_war_plan_black
-		cost = 7.2
+		cost = 5
 		#ai_will_do = {
 		#	factor = 1
 		#}
@@ -6031,7 +6055,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = USA_intervention_in_asia
-		cost = 14.4
+		cost = 10
 		#ai_will_do = {
 		#	factor = 1
 		#}
@@ -6164,9 +6188,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			add_ideas = USA_war_department
@@ -6211,7 +6235,7 @@ focus_tree = {
 
 		cancel_if_invalid = no
 		continue_if_invalid = yes
-		available_if_capitulated = no
+		
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_ARMY FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			if = {
@@ -6242,7 +6266,7 @@ focus_tree = {
 			custom_effect_tooltip = USA_modify_us_army_tt
 			custom_effect_tooltip = selective_training_DM_tt
 			add_to_variable = {
-				training_time_army_factor = -0.10
+				training_time_army_factor = -0.15
 			}
 		}
 	}
@@ -6346,9 +6370,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY FOCUS_FILTER_NATIONAL_SPIRIT }
 		completion_reward = {
 			add_tech_bonus = {
@@ -6364,7 +6388,7 @@ focus_tree = {
 				tooltip = coordination_bonus_tt
 			}
 			add_to_variable = {
-				RJ_USA_army_org_regain = 0.05
+				RJ_USA_army_org_regain = 0.15
 				tooltip = army_org_regain_tt
 			}
 		}
@@ -6391,9 +6415,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			custom_effect_tooltip = USA_modify_us_army_tt
@@ -6555,7 +6579,7 @@ focus_tree = {
 				RJ_USA_army_attrition = -0.15
 			}
 			add_to_variable = {
-				RJ_USA_army_supply_range = 0.15
+				RJ_USA_army_supply_range = 0.2
 			}
 		}
 	}
@@ -6626,6 +6650,8 @@ focus_tree = {
 				bonus = 1.0
 				category = armor
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = USA_tanks_idea
 		}
 	}
 
@@ -6686,9 +6712,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 		search_filters = { FOCUS_FILTER_NATIONAL_SPIRIT FOCUS_FILTER_ARMY }
 		completion_reward = {
 			add_ideas = USA_mechanize_the_army_idea
@@ -6716,9 +6742,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			IF = {
@@ -6761,9 +6787,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			IF = {
@@ -6805,9 +6831,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			add_ideas = USA_the_pentagon
@@ -6837,9 +6863,9 @@ focus_tree = {
 
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		
+		
+		
 
 		completion_reward = {
 			swap_ideas = {
@@ -6921,7 +6947,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = air_DM_tt
 			add_to_variable = {
-				RJ_USA_air_force_daily_experience_gain = 0.05
+				RJ_USA_air_force_daily_experience_gain = 0.15
 				tooltip = army_air_force_DM_tt
 			}
 		}
@@ -7275,7 +7301,7 @@ focus_tree = {
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_to_variable = {
-				RJ_USA_air_force_air_escort_efficiency = 0.15
+				RJ_USA_air_force_air_escort_efficiency = 0.25
 			}
 			custom_effect_tooltip = air_DM_tt
 			custom_effect_tooltip = lessons_learned_DM_tt
@@ -7405,7 +7431,7 @@ focus_tree = {
 		y = 2
 		prerequisite = { focus = USA_bureau_of_ships }
 		relative_position_id = USA_bureau_of_ships
-		cost = 10
+		cost = 7.2
 
 		ai_will_do = {
 			factor = 1
@@ -7605,7 +7631,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = USA_carrier_primacy
-		cost = 7.2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -7780,7 +7806,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = USA_escort_effort
-		cost = 7.2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -7844,11 +7870,11 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = USA_modify_us_navy_tt
 			add_to_variable = {
-				RJ_USA_navy_escort_efficiency = 0.10
+				RJ_USA_navy_escort_efficiency = 0.15
 				tooltip = convoy_escort_efficiency_tt
 			}
 			add_to_variable = {
-				RJ_USA_navy_convoy_retreat = 0.10
+				RJ_USA_navy_convoy_retreat = 0.15
 				tooltip = convoy_retreat_speed_tt
 			}
 		}
@@ -7884,18 +7910,10 @@ focus_tree = {
 
 			add_breakthrough_progress = {
 				specialization = specialization_naval
-				value = 0.25
+				value = 0.5
 			}
-
-			IF = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				add_ideas = fleet_submarine_specialization_mtg
-			}
-			ELSE = {
-				add_ideas = fleet_submarine_specialization
-			}	
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = RJ_USA_fleet_submarine_idea	
 		}
 	}
 
@@ -7931,7 +7949,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = RJ_USA_doctrinal_refinements
-		cost = 7.2
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -7994,7 +8012,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = USA_modify_us_navy_tt
 			add_to_variable = {
-				RJ_USA_navy_shore_bombardment_bonus = 0.10
+				RJ_USA_navy_shore_bombardment_bonus = 0.15
 				tooltip = shore_bombardment_bonus_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -8024,7 +8042,7 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = USA_modify_us_navy_tt
 			add_to_variable = {
-				RJ_USA_navy_convoy_raiding_efficiency = 0.10
+				RJ_USA_navy_convoy_raiding_efficiency = 0.20
 				tooltip = convoy_raiding_efficiency_factor_tt
 			}
 			add_to_variable = {

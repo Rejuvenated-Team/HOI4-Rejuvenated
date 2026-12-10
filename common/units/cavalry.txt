@@ -30,6 +30,7 @@ sub_units = {
 		max_organisation = 70
 		max_strength = 25
 		default_morale = 0.3
+		breakthrough = 0.2
 		manpower = 1000
 
 		#Misc Abilities
@@ -51,7 +52,7 @@ sub_units = {
 		}
 
 		mountain = {
-			attack = -0.1
+			attack = -0.05
 			movement = -0.05
 		}
 
@@ -97,6 +98,7 @@ sub_units = {
 		max_organisation = 70
 		max_strength = 30
 		default_morale = 0.3
+		breakthrough = 0.20
 		manpower = 1000
 
 		#Misc Abilities
@@ -104,7 +106,7 @@ sub_units = {
 		training_time = 160		
 		weight = 0.6
 		
-		supply_consumption = 0.1
+		supply_consumption = 0.08
 
 		#Offensive Abilities
 		suppression = 2
@@ -119,7 +121,6 @@ sub_units = {
 
 		mountain = {
 			attack = -0.1
-			movement = -0.05
 		}
 
 		jungle = {

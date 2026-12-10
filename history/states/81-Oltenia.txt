@@ -4,7 +4,7 @@ state={
 	manpower=1783300
 	
 	
-	state_category = rural
+	state_category = large_town
 	
 	history={
 		victory_points = {
@@ -21,5 +21,5 @@ state={
 		637 3630 3645 6652 6667 11588 11605 11657 
 	}
 
-	local_supplies=0.0 
+	local_supplies=5.0 
 }

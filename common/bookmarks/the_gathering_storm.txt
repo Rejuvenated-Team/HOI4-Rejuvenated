@@ -282,7 +282,6 @@ bookmarks = {
 			minor = yes
 			history = "SIA_GATHERING_STORM_DESC"
 			ideology = neutrality
-			new_content = yes
 			ideas = {
 				idea_SIA_army_of_siam
 				SIA_japanese_cooperation
@@ -293,6 +292,43 @@ bookmarks = {
 				#SIA_
 				#SIA_
 			}
+			label = { rj_label_asia rj_label_new_content }
+		}
+
+		NZL = {
+			minor = yes
+			history = "rj_NZL_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				NZL_railways_board
+				NZL_great_depression
+				NZL_commonwealth_loyalty
+			}
+			focuses = {
+				NZL_the_first_labor_government
+				RJ_NZL_samoan_economic_development
+				RJ_NZL_the_biggest_bob
+			}
+			label = { rj_label_oceania rj_label_new_content }
+		}
+
+		ROM = {
+			minor = yes
+			history = "rj_ROM_GATHERING_STORM_DESC"
+			ideology = democratic
+			version = base_game
+			ideas = {
+				neutrality_idea
+				ROM_king_carol_ii_hedonist
+				RJ_ROM_idea_depression_remnant
+			}
+			focuses = {
+				RJ_ROM_ministry_of_air_and_navy
+				ROM_preserve_greater_romania
+				RJ_ROM_prin_noi_insine
+			}
+			label = { rj_label_europe rj_label_new_content }
 		}
 
 		EGY = {
@@ -310,6 +346,26 @@ bookmarks = {
 				#EGY_
 			}
 			label = { rj_label_africa rj_label_new_content }
+		}
+
+		ETH = {
+			minor = yes
+			history = "RJ_ETH_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				ETH_conservative_high_command_idea
+				ETH_the_heroes_of_adwa_idea
+				ETH_on_our_own_idea
+			}
+			focuses = {
+				ETH_the_second_italo-ethiopian_war
+				ETH_rally_around_the_emperor
+				ETH_african_wildfire
+			}
+			label = {
+				rj_label_africa rj_label_new_content
+			}
 		}
 
 		effect = {
