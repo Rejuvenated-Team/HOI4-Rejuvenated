@@ -1815,7 +1815,7 @@ prospect_for_resources = {
 			837 = {
 				add_resource = {
 					type = rubber
-					amount = 6
+					amount = 16
 				}
 			}
 		}

@@ -54,6 +54,7 @@ NDefines.NMilitary.ARMY_EXP_BASE_LEVEL = 5
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_CHANGE_COST = 2
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_GROUP_COST = 10
 NDefines.NMilitary.BASE_DIVISION_SUPPORT_SLOT_COST = 5
+NDefines.NMilitary.ATTACK_TO_BOMBARDMENT_MODIFIER_FACTOR = 1.1
 -- NDefines.NAir.AIR_WING_XP_LEVELS = { 20, 40, 60, 80, 100, 140, 180, 220, 260, 300, 380, 460, 640, 620, 700, 740, 780, 820, 860, 900 }
 
 -- NAir
@@ -78,6 +79,9 @@ NDefines.NNavy.AGGRESION_MULTIPLIER_FOR_COMBAT = 1.2 -- ships are more aggresive
 NDefines.NNavy.AGGRESSION_TORPEDO_EFFICIENCY_ON_LIGHT_SHIPS = 0.1 -- ratio for scoring for different gun types against light ships
 NDefines.NNavy.AGGRESSION_TORPEDO_EFFICIENCY_ON_HEAVY_SHIPS = 1.1 -- ratio for scoring for different gun types against heavy ships
 NDefines.NNavy.MIN_SHIP_COUNT_FOR_TASK_FORCE_ROLE_ASSIGNMENT = 4 -- define the minimum number of ship that should be in a task force for it to be considered a patrol or an escort task force (used to the insignia assignment, see TASK_FORCE_ROLE_TO_INSIGNIA)
+NDefines.NNavy.NAVAL_INVASION_PREPARE_DAYS = 45
+NDefines.NNavy.HIGHER_SHIP_RATIO_POSITIONING_PENALTY_FACTOR = 0.30
+NDefines.NNavy.MAX_POSITIONING_PENALTY_FROM_HIGHER_SHIP_RATIO = 0.80
 
 -- NAI
 NDefines.NAI.DAYS_BETWEEN_CHECK_BEST_DOCTRINE = 7 -- Recalculate desired best doctrine to unlock with this many days inbetween.
@@ -155,7 +159,7 @@ NDefines.NSupply.CAPITAL_INITIAL_SUPPLY_FLOW = 10.0
 NDefines.NSupply.INFRA_TO_SUPPLY = 1 -- each level of infra gives this many supply
 NDefines.NSupply.SUPPLY_FROM_DAMAGED_INFRA = 0.5
 NDefines.NSupply.VP_TO_SUPPLY_BASE = 0.5
-NDefines.NSupply.NODE_INITIAL_SUPPLY_FLOW = 4
+NDefines.NSupply.NODE_INITIAL_SUPPLY_FLOW = 7
 NDefines.NSupply.NODE_ADDED_PENALTY_PER_PROVINCE = 0.25
 NDefines.NSupply.NODE_FLOW_BONUS_PER_RAIL_LEVEL = 0.50
 NDefines.NSupply.RAILWAY_BASE_FLOW = 15.0

@@ -422,4 +422,25 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/nzl/advisors/rj_advisor_NZL_sid_scott.dds"
 	}
 
+
+	##################################################
+	### ROMANIA ######################################
+	##################################################
+
+	spriteType = {
+		name = "GFX_rj_portrait_ROM_nicolae_malaxa_small"
+		texturefile = "gfx/interface/ideas/rom/advisors/rj_advisor_ROM_nicolae_malaxa.dds"
+	}
+
+
+
+	##################################################
+	### ETHIOPIA #####################################
+	##################################################
+
+	spriteType = {
+		name = "GFX_rj_portrait_ETH_alemework_beyene_small"
+		texturefile = "gfx/interface/ideas/eth/advisors/rj_advisor_ETH_alemework_beyene.dds"
+	}
+
 }
