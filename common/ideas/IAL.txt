@@ -86,12 +86,11 @@ ideas = {
 			}
 
             modifier = {
-                weekly_manpower = -500
                 weekly_stability_factor = -0.05
                 weekly_war_support_factor = -0.05
-                extra_trade_to_overlord_factor = 0.50
-                cic_to_overlord_factor = 0.50
-                mic_to_overlord_factor = 0.50
+                extra_trade_to_overlord_factor = 0.35
+                cic_to_overlord_factor = 0.35
+                mic_to_overlord_factor = 0.35
             }
         }
 
