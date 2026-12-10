@@ -339,7 +339,10 @@ focus_tree = {
 		}
 
 		bypass = {
-
+			OR = {
+				is_in_faction_with = GER
+				is_puppet_of = GER
+			}
 		}
 
 		icon = GFX_focus_chi_mission_to_germany
@@ -359,7 +362,10 @@ focus_tree = {
 		relative_position_id = YUG_axis_trade_deals
 		prerequisite = { focus = YUG_axis_trade_deals }
 		available = {
-
+			ITA = {
+				has_government = fascism
+				exists = yes
+			}
 		}
 
 		bypass = {
@@ -383,7 +389,10 @@ focus_tree = {
 		relative_position_id = YUG_the_ciano_stojadinovic_pact
 		prerequisite = { focus = YUG_the_ciano_stojadinovic_pact }
 		available = {
-
+			GER = {
+				has_government = fascism
+				exists = yes
+			}
 		}
 
 		bypass = {
@@ -407,7 +416,10 @@ focus_tree = {
 		relative_position_id = YUG_the_ciano_stojadinovic_pact
 		prerequisite = { focus = YUG_the_ciano_stojadinovic_pact }
 		available = {
-
+			GER = {
+				has_government = fascism
+				exists = yes
+			}
 		}
 
 		bypass = {
@@ -431,7 +443,10 @@ focus_tree = {
 		relative_position_id = YUG_the_ciano_stojadinovic_pact
 		prerequisite = { focus = YUG_german_military_advisors focus = YUG_attract_axis_capital }
 		available = {
-
+			GER = {
+				has_government = fascism
+				exists = yes
+			}
 		}
 
 		bypass = {
@@ -1405,7 +1420,12 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			add_political_power = 50
+			add_stability = 0.05
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
 		}
 	}
 	focus = { 
@@ -1487,7 +1507,18 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = -50
+			custom_effect_tooltip = YUG_corruption_intro_tt
 
+			add_to_variable = { 
+				YUG_corruption_political_power_factor = -0.05
+				tooltip = political_power_factor_tt
+			}
+
+			add_to_variable = { 
+				YUG_corruption_consumer_goods_factor = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
 		}
 	}
 	focus = { 
@@ -1511,7 +1542,18 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = -50
+			custom_effect_tooltip = YUG_corruption_intro_tt
 
+			add_to_variable = { 
+				YUG_corruption_political_power_factor = -0.05
+				tooltip = political_power_factor_tt
+			}
+
+			add_to_variable = { 
+				YUG_corruption_consumer_goods_factor = -0.05
+				tooltip = consumer_goods_factor_tt
+			}
 		}
 	}
 	focus = { 
@@ -1535,7 +1577,9 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			remove_dynamic_modifier = {
+				modifier = YUG_corruption
+			}
 		}
 	}
 	focus = { 
@@ -1805,7 +1849,12 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-
+			retire_character = YUG_prince_paul
+			promote_character = {
+                character = YUG_peter_ii
+                ideology = despotism 
+            }
+			remove_country_leader_trait = underage_monarch
 		}
 	}
 	focus = { 
