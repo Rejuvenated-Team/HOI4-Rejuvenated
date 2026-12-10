@@ -24,5 +24,5 @@ state={
 		696 6682 6697 9640 
 	}
 
-	local_supplies=0.0 
+	local_supplies=6.0 
 }

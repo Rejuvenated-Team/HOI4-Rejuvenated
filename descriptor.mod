@@ -1,4 +1,4 @@
-version="1.3.0"
+version="1.7.0"
 picture="thumbnail.png"
 tags={
 	"Alternative History"
@@ -13,4 +13,4 @@ tags={
 	"Ideologies"
 }
 name="Rejuvenated Local"
-supported_version="1.19.*"
+supported_version="1.20.*"

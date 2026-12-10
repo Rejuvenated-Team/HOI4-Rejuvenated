@@ -12,7 +12,7 @@ ideas = {
 			removal_cost = -1
 			picture = ARG_construction_guilds
 			modifier = {			
-				production_speed_infrastructure_factor = 0.15
+				production_speed_infrastructure_factor = 0.20
 				production_speed_energy_infrastructure_factor = 0.10
 				production_speed_industrial_infrastructure_factor = 0.10
 			}			
@@ -36,6 +36,8 @@ ideas = {
 				democratic_acceptance = 30
 				communism_acceptance = 30
 				party_popularity_stability_factor = 0.10
+				communism_drift = 0.10
+				political_power_factor = 0.10
 			}			
 		}
 
@@ -57,7 +59,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = 0.05
 				line_change_production_efficiency_factor = 0.05
 				production_factory_max_efficiency_factor = 0.10
-				political_power_gain = 0.10
+				political_power_gain = 0.15
 			}			
 		}
 
@@ -78,7 +80,7 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {			
-				communism_drift = 0.10
+				communism_drift = 0.15
 				communism_acceptance = 50
 			}			
 		}
@@ -374,7 +376,7 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {			
-				fascism_drift = 0.10
+				fascism_drift = 0.05
 			}			
 		}
 
@@ -556,6 +558,7 @@ ideas = {
 			
 			modifier = {			
 				experience_loss_factor = -0.10
+				casualty_trickleback = 0.15
 			}
 
 			research_bonus = {
@@ -619,8 +622,8 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {			
-				terrain_penalty_reduction = 0.05
-				naval_invasion_penalty = -0.05
+				terrain_penalty_reduction = 0.1
+				naval_invasion_penalty = -0.1
 				naval_invasion_division_cap = 3
 			}
 		}
@@ -680,6 +683,7 @@ ideas = {
 					air_defence = 0.20
 					air_attack = 0.20
 					reliability_factor = 0.10
+					instant = yes
 				}
 			}
 		}
@@ -706,6 +710,54 @@ ideas = {
 			}
 		}
 
+		USA_tanks_idea = {
+			picture = generic_armor
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+					reliability_factor = 0.15
+					armor_value = 0.1
+					instant = yes
+				}
+			}
+		}
+
+		USA_intelligence_communist_idea = {
+			picture = generic_spy_intel
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				intelligence_operation_speed = 0.15
+				operative_slot = 2
+				enemy_operative_detection_chance = 3
+				enemy_operative_capture_chance_factor = 0.15
+				intel_network_gain_factor = 0.15
+				intelligence_agency_defense = 1
+				army_intel_to_others = -10
+				navy_intel_to_others = -10
+				airforce_intel_to_others = -10
+			}
+		}
 	}
 
 }

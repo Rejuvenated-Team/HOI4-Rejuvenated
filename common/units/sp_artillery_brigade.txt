@@ -33,30 +33,22 @@ sub_units = {
 		max_strength = 0.6
 		training_time = 180
 		weight = 1
-		supply_consumption = 0.42
+		supply_consumption = 0.12
 
 		breakthrough = -0.42
 		soft_attack = 0.15
 		suppression = 1.25
 
 		forest = {
-		    attack = -0.2
-			movement = -0.4
-		}
-		mountain = 	{
-		    attack = -0.1
+		    attack = -0.05
+			movement = -0.10
 		}
 		jungle = {
-		    attack = -0.3
-			movement = -0.4
+		    attack = -0.10
+			movement = -0.15
 		}
 		marsh = {
-		    attack = -0.1 
 			movement = -0.1
-		}
-		urban = {
-			attack = -0.4
-			defence = -0.1
 		}
 		river = { 
 			attack = -0.2 
@@ -99,33 +91,23 @@ sub_units = {
 		max_strength = 0.6
 		training_time = 180
 		weight = 1.25
-		supply_consumption = 0.46
+		supply_consumption = 0.13
 
 		breakthrough = -0.25
 		soft_attack = 0.15
 		suppression = 1.5
 
 		forest = {
-		    attack = -0.3
-			movement = -0.4
-		}
-		hills = 	{
 		    attack = -0.1
-		}
-		mountain = 	{
-		    attack = -0.2
+			movement = -0.2
 		}
 		jungle = {
-		    attack = -0.4
-			movement = -0.4
+		    attack = -0.15
+			movement = -0.25
 		}
 		marsh = {
 		    attack = -0.1 
 			movement = -0.1
-		}
-		urban = {
-			attack = -0.4
-			defence = -0.1
 		}
 		river = { 
 			attack = -0.2 
@@ -169,40 +151,29 @@ sub_units = {
 		default_morale = 0.1
 		max_strength = 0.6
 		weight = 1.5
-		supply_consumption = 0.6
+		supply_consumption = 0.15
 
 		breakthrough = -0.25
 		soft_attack = 0.15
 		suppression = 1.5
 
 		forest = {
-		    attack = -0.40
-			movement = -0.40
-		}
-		hills = {
-		    attack = -0.20
-		}
-		mountain = 	{
-		    attack = -0.3
+		    attack = -0.15
+			movement = -0.20
 		}
 		jungle = {
-		    attack = -0.6
-			movement = -0.4
+		    attack = -0.2
+			movement = -0.25
 		}
 		marsh = {
-		    attack = -0.4 
 			movement = -0.2
-		}
-		urban = {
-			attack = -0.5
-			defence = -0.2
 		}
 		river = { 
 			attack = -0.4 
 			movement = -0.4
 		}
 		amphibious = { 
-			attack = -0.8 
+			attack = -0.6
 		}
 	}
 	
@@ -241,40 +212,33 @@ sub_units = {
 		max_strength = 0.6
 		training_time = 180
 		weight = 1.75
-		supply_consumption = 0.8
+		supply_consumption = 0.2
 
 		breakthrough = -0.25
 		soft_attack = 0.15
 		suppression = 1.25
 
 		forest = {
-		    attack = -0.5
-			movement = -0.4
-		}
-		hills = {
-		    attack = -0.3
-		}
-		mountain = 	{
-		    attack = -0.4
+		    attack = -0.2
+			movement = -0.25
 		}
 		jungle = {
-		    attack = -0.7
-			movement = -0.4
+		    attack = -0.25
+			movement = -0.30
 		}
 		marsh = {
-		    attack = -0.5 
 			movement = -0.2
 		}
 		urban = {
-			attack = -0.6
-			defence = -0.2
+			attack = 0.6
+			defence = 0.2
 		}
 		river = { 
 			attack = -0.5
 			movement = -0.5
 		}
 		amphibious = { 
-			attack = -1.0
+			attack = -0.6
 		}
 	}
 	
@@ -318,8 +282,8 @@ sub_units = {
 		suppression = 1.5
 
 		forest = {
-		    attack = -0.3
-			movement = -0.4
+		    attack = -0.1
+			movement = -0.2
 		}
 		hills = 	{
 		    attack = -0.1
@@ -334,10 +298,6 @@ sub_units = {
 		marsh = {
 		    attack = -0.1 
 			movement = -0.1
-		}
-		urban = {
-			attack = -0.4
-			defence = -0.1
 		}
 		river = { 
 			attack = -0.2 

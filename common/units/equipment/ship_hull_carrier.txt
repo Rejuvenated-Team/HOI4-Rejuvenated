@@ -141,7 +141,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 4500
+		manpower = 3000
 
 		naval_dominance_factor = 300
 		naval_weather_penalty_factor = 1 #this value gets -1 before its used so 1.5 will increase the effects of weather penalties by 0.5. this is base value is required for MIO stat modifiers
@@ -225,7 +225,7 @@ equipments = {
 			steel = 4
 			chromium = 1
 		}
-		manpower = 5000
+		manpower = 3200
 		naval_dominance_factor = 300
 	}
 
@@ -287,7 +287,7 @@ equipments = {
 		}
 
 		naval_range = 5000
-		reliability = 0.8
+		reliability = 0.85
 		max_strength = 350
 		naval_dominance_factor = 350
 
@@ -297,7 +297,7 @@ equipments = {
 			steel = 4
 			chromium = 2
 		}
-		manpower = 5500
+		manpower = 3400
 	}
 
 	#MODERN CARRIER
@@ -366,17 +366,17 @@ equipments = {
 		}
 
 		naval_range = 7500
-		reliability = 0.85
-		max_strength = 400
-		naval_speed = 30
+		reliability = 0.95
+		max_strength = 450
+		naval_speed = 35
 		fuel_consumption = 90
-		naval_dominance_factor = 400
-		build_cost_ic = 4250
+		naval_dominance_factor = 450
+		build_cost_ic = 4000
 		resources = {
 			steel = 5
 			chromium = 3
 		}
-		manpower = 6500
+		manpower = 3600
 	}
 	
 	#MEGA CARRIER - ICE CARRIER - HABAKKUK
@@ -446,19 +446,19 @@ equipments = {
 		}
 
 		naval_range = 7000
-		reliability = 0.8
-		max_strength = 350
+		reliability = 0.90
+		max_strength = 600
 
-		build_cost_ic = 4500
+		build_cost_ic = 4200
 		surface_visibility = 40
-		naval_speed = 18
-		naval_dominance_factor = 350
+		naval_speed = 20
+		naval_dominance_factor = 500
 		fuel_consumption = 95		
 		resources = {
 			steel = 5
 			chromium = 2
 		}
-		manpower = 6000
+		manpower = 4500
 	}
 
 	ship_hull_carrier_conversion_bb = {
@@ -505,7 +505,7 @@ equipments = {
 			steel = 4
 			chromium = 1
 		}
-		manpower = 5000
+		manpower = 2500
 	}
 
 	ship_hull_carrier_conversion_ca = {
@@ -617,7 +617,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 2500
+		manpower = 1000
 
 		naval_dominance_factor = 175
 		naval_weather_penalty_factor = 1 #this value gets -1 before its used so 1.5 will increase the effects of weather penalties by 0.5. this is base value is required for MIO stat modifiers

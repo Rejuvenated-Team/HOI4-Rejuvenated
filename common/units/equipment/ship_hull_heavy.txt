@@ -140,7 +140,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 4000
+		manpower = 1500
 
 		naval_dominance_factor = 300
 		naval_weather_penalty_factor = 1 #this value gets -1 before its used so 1.5 will increase the effects of weather penalties by 0.5. this is base value is required for MIO stat modifiers
@@ -206,7 +206,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 3200
+		manpower = 1200
 	}
 	ship_hull_heavy_1 = {
 		abbreviation = "hcc"
@@ -364,7 +364,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 5200
+		manpower = 1800
 	}
 
 	ship_hull_heavy_3 = {
@@ -430,7 +430,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 6000
+		manpower = 2300
 	}
 
 	ship_hull_heavy_4 = {
@@ -497,7 +497,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 6000
+		manpower = 2750
 	}
 	ship_hull_heavy_modern = {
 		abbreviation = "hcf"
@@ -569,7 +569,7 @@ equipments = {
 			chromium = 3
 		}
 
-		manpower = 6000
+		manpower = 3000
 	}
 
 	ship_hull_super_heavy_1 = {
@@ -667,7 +667,7 @@ equipments = {
 			steel = 1
 			chromium = 1
 		}
-		manpower = 9000
+		manpower = 2500
 	}
 
 	battleship_1 = { 
@@ -775,7 +775,7 @@ equipments = {
 			chromium = 1
 		}
 
-		manpower = 6000
+		manpower = 1500
 	}
 	
 	battleship_2 = {
@@ -828,7 +828,7 @@ equipments = {
 			steel = 4
 			chromium = 1
 		}
-		manpower = 6600
+		manpower = 1750
 		
 	}
 	
@@ -883,7 +883,7 @@ equipments = {
 			steel = 4
 			chromium = 2
 		}
-		manpower = 7000
+		manpower = 2300
 
 	}
 	
@@ -938,7 +938,7 @@ equipments = {
 			steel = 5
 			chromium = 3
 		}
-		manpower = 7400
+		manpower = 2700
 		
 	}
 
@@ -1039,7 +1039,7 @@ equipments = {
 		
 		anti_air_attack = 0
 		
-		armor_value = 47
+		armor_value = 50
 
 		
 		surface_detection = 15
@@ -1050,18 +1050,17 @@ equipments = {
 		
 		naval_range = 4000
 		
-		max_strength = 600
+		max_strength = 700
 		
 
 		fuel_consumption = 93
 		
-		build_cost_ic = 8500
+		build_cost_ic = 6000
 		resources = {
-			#oil = 2
 			steel = 4
 			chromium = 1
 		}
-		manpower = 9000
+		manpower = 2500
 	}
 	
 	SH_battleship_2 = {
@@ -1162,7 +1161,7 @@ equipments = {
 
 		anti_air_attack = 0
 		
-		armor_value = 3
+		armor_value = 70
 
 		
 		surface_detection = 25
@@ -1171,22 +1170,22 @@ equipments = {
 		naval_speed = 24
 		reliability = 0.90
 		
-		naval_range = 4500
+		naval_range = 5000
 
-		max_strength = 800
+		max_strength = 900
 		
 
 		fuel_consumption = 93
 		
-		build_cost_ic = 13000
+		build_cost_ic = 8000
 		resources = {
-			#oil = 2
 			steel = 5
 			chromium = 3
 		}
-		manpower = 10000
+		manpower = 3000
 		
 	}
+
 	battle_cruiser_1 = {
 		year = 1922
 		visual_level = 0
@@ -1239,7 +1238,7 @@ equipments = {
 			chromium = 1
 		}
 		
-		manpower = 3500
+		manpower = 1200
 	}
 	
 	battle_cruiser_2 = {
@@ -1293,7 +1292,7 @@ equipments = {
 			steel = 4
 			chromium = 1
 		}
-		manpower = 4000
+		manpower = 1400
 	}
 
 	modern_battleship = {
@@ -1393,28 +1392,27 @@ equipments = {
 
 		anti_air_attack = 0
 		
-		armor_value = 40
+		armor_value = 45
 
 		
-		surface_detection = 42
-		sub_detection = 6
+		surface_detection = 45
+		sub_detection = 7
 		surface_visibility = 30
-		naval_speed = 31
-		reliability = 0.92
+		naval_speed = 35
+		reliability = 0.95
 
 		naval_range = 7500
 		fuel_consumption = 80
-		max_strength = 550
+		max_strength = 650
 		
 
 		
 		build_cost_ic = 6200
 		resources = {
-			#oil = 2
 			steel = 5
 			chromium = 3
 		}
-		manpower = 8000
+		manpower = 3000
 
 	}
 

@@ -4,7 +4,7 @@ state={
 	name="STATE_361"
 	manpower = 2150000
 	
-	state_category = city
+	state_category = metropolis
 
 	history={
 		owner = USA
@@ -21,6 +21,7 @@ state={
 			air_base = 6
 			6984 = {
 				naval_base = 2
+				land_facility = 1
 			}
 			3957 = {
 				naval_base = 1
@@ -39,5 +40,5 @@ state={
 		3957 6823 6892 6929 6984 9758 9786 11892 
 	}
 
-	local_supplies=0.0 
+	local_supplies=12.0 
 }
