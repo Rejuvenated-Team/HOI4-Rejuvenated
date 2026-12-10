@@ -30,7 +30,6 @@ HUN_Hungarian_Army = {
 	resistance_target_on_our_occupied_states = HUN_Hungarian_Army_resistance_target_on_our_occupied_states
 	training_time_army_factor = HUN_Hungarian_training_time_army_factor
 	minimum_training_level = HUN_Hungarian_minimum_training_level
-
 }
 
 HUN_Political_Disputy = {
@@ -42,7 +41,7 @@ HUN_Political_Disputy = {
 
 
 	#FUTURE
-		political_power_factor = HUN_Political_Disputy_political_power_factor
+	political_power_factor = HUN_Political_Disputy_political_power_factor
 	stability_factor = HUN_Political_Disputy_stability_factor
 	war_support_factor = HUN_Political_Disputy_war_support_factor
 	drift_defence_factor = HUN_Political_Disputy_drift_defence_factor

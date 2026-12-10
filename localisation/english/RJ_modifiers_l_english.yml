@@ -13,3 +13,4 @@
  modifier_production_speed_stronghold_network_factor: "§YStronghold Network§! construction speed"
 
  naval_invasion_penalty_tt: " $MODIFIER_NAVAL_INVASION_PENALTY$: $RIGHT|-=%1$"
+ training_time_army_factor_tt: " $MODIFIER_TRAINING_TIME_ARMY_FACTOR$: $RIGHT|-=%1$"
