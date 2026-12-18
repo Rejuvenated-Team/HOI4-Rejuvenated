@@ -1072,7 +1072,7 @@ ideas = {
 
 			name = PRC_the_long_march
 
-			picture = prc_the_long_march
+			picture = RJ_idea_PRC_the_long_march
 
 			allowed = { original_tag = PRC NOT = { has_dlc = "No Compromise, No Surrender"}}
 
@@ -1086,7 +1086,7 @@ ideas = {
 
 		PRC_the_long_march_2 = {
 
-			picture = prc_the_long_march2
+			picture = RJ_idea_PRC_the_long_march
 
 			allowed = { original_tag = PRC NOT = { has_dlc = "No Compromise, No Surrender"}}
 
