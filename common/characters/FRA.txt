@@ -2013,7 +2013,7 @@ characters={
 	###################
 
 	FRA_louis_eugene_faucher={
-		name=FRA_louis_rivet
+		name=FRA_louis_eugene_faucher
 		portraits={
 			army={
 				large="GFX_rj_portrait_FRA_louis_rivet_small"
