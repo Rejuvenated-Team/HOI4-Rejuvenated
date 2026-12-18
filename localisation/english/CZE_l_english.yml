@@ -4,6 +4,7 @@
  rj_CZE_communist_propaganda_ongoing_flag: "Ongoing Communist Propaganda"
  rj_CZE_communist_propaganda_ongoing_flag_NOT: "No Ongoing Communist Propaganda"
 #Characters
+ CZE_karel_kramar: "Karel Kramář"
 #Ideas
  rj_CZE_comintern_interference_ns: "Comintern Interference"
 #Focuses
@@ -18,6 +19,9 @@
  rj_CZE_ask_for_comintern_help_desc: ""
  rj_CZE_increase_pravda_funding: "Increase Pravda Funding"
  rj_CZE_increase_pravda_funding_desc: ""
+
+ rj_CZE_long_live_the_kral: "Long Live the Král"
+ rj_CZE_long_live_the_kral_desc: ""
 #Decisions
  rj_CZE_communist_propaganda_cat: "Communist Propaganda"
  rj_CZE_fund_pravda: "Fund Pravda"

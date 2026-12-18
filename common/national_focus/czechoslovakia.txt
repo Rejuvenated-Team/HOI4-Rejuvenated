@@ -199,8 +199,8 @@ focus_tree = {
 	focus = {
 		id = rj_CZE_ask_for_comintern_help
 		icon = GFX_goal_support_communism
-		mutually_exclusive = { focus = rj_CZE_the_premier_and_the_castle }
-		x = 16
+		mutually_exclusive = { focus = rj_CZE_the_premier_and_the_castle focus = rj_CZE_long_live_the_kral }
+		x = 23
 		y = 0
 
 		cost = 5
@@ -261,9 +261,20 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
-			modify_timed_idea = {
-				idea = rj_CZE_comintern_interference_ns
-				days = 30
+			if = {
+				limit = {
+					has_idea = rj_CZE_comintern_interference_ns
+				}
+				modify_timed_idea = {
+					idea = rj_CZE_comintern_interference_ns
+					days = 30
+				}
+			}
+			else = {
+				add_timed_idea = {
+					idea = rj_CZE_comintern_interference_ns
+					days = 30
+				}
 			}
 			unlock_decision_tooltip = rj_CZE_fund_pravda
 		}
@@ -276,7 +287,7 @@ focus_tree = {
 	focus = {
 		id = rj_CZE_the_premier_and_the_castle
 		icon = GFX_goal_support_democracy
-		mutually_exclusive = { focus = rj_CZE_ask_for_comintern_help }
+		mutually_exclusive = { focus = rj_CZE_ask_for_comintern_help focus = rj_CZE_long_live_the_kral }
 		x = 12
 		y = 0
 		relative_position_id = rj_CZE_ask_for_comintern_help
@@ -292,7 +303,7 @@ focus_tree = {
 		}
 
 		available = {
-			is_subject = no
+			
 		}
 
 		bypass = {
@@ -303,6 +314,43 @@ focus_tree = {
 
 		completion_reward = {
 			
+		}
+	}
+
+	#############################
+	#### POLITICS - MONARCHY ####
+	#############################
+
+	focus = {
+		id = rj_CZE_long_live_the_kral
+		icon = GFX_focus_CZE_bohemia_crown
+		mutually_exclusive = { focus = rj_CZE_ask_for_comintern_help focus = rj_CZE_the_premier_and_the_castle }
+		x = 12
+		y = 0
+		relative_position_id = rj_CZE_the_premier_and_the_castle
+
+		cost = 5
+
+		ai_will_do = {
+			base = 100
+			modifier = {
+				factor = 0.1
+				HABSBURG_joint_trigger = yes
+			}
+		}
+
+		available = {
+			
+		}
+
+		bypass = {
+
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			promote_character = CZE_karel_kramar
 		}
 	}
 

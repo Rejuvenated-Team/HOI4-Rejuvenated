@@ -1,7 +1,8 @@
 characters = {
+	
+	### COUNTRY LEADERS ###
 
-	### The King of Bohemia
-	CZE_karl_albrecht = {
+	CZE_karl_albrecht = { ### The King of Bohemia ### 
 		name=POL_karl_albrecht
 		portraits = {
 			civilian = {
@@ -10,11 +11,12 @@ characters = {
 		}
 	}
 
-	CZE_edvard_benesh={
-		name=CZE_edvard_benesh
+	CZE_milan_hodza = {
+		name = CZE_milan_hodza
 		portraits={
 			civilian={
-				large=GFX_portrait_Edvard_Benes
+				large=GFX_portrait_CZE_milan_hodza
+				small=GFX_portrait_CZE_milan_hodza_small
 			}
 		}
 		country_leader={
@@ -22,12 +24,66 @@ characters = {
 			expire="1965.1.1.1"
 			id=-1
 			traits = {
-				skillful_diplomat
+				CZE_disoriented_minister_of_foreign_affairs agrarian_old_guard
 			}
 		}
 	}
 
-	CZE_jaroslav_krejchi={
+	CZE_edvard_benesh={
+		name = CZE_edvard_benesh
+		portraits={
+			civilian={
+				large=GFX_portrait_Edvard_Benes
+				small=GFX_idea_CZE_edvard_benes
+			}
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+			traits = {
+				CZE_2nd_prezident CZE_diplomatic_workhorse de_facto_leader
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = CZE_edvard_benesh_idea
+			can_be_fired = no
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				has_government = democratic
+				is_country_leader = no
+			}
+			visible = {
+				is_country_leader = no
+				has_government = democratic
+			}
+			traits  = {
+				CZE_diplomatic_workhorse CZE_2nd_prezident
+			}
+		}
+	}
+
+	CZE_antonin_hampl = { #Democratic faction leader during the Second Republic - party leader flavor only
+		name = CZE_antonin_hampl
+		portraits={
+			civilian={
+				large = GFX_Portrait_Europe_Generic_3
+			}
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+			traits = {
+				staunch_anti_fascist
+			}
+		}
+	}
+
+	CZE_jaroslav_krejchi={ 
 		name=CZE_jaroslav_krejchi
 		portraits={
 			civilian={
@@ -41,17 +97,33 @@ characters = {
 		}
 	}
 
-	CZE_frantishek_havlik={
-		name=CZE_frantishek_havlik
+	CZE_robert_rychtrmoc={ #Non-aligned placeholder - party leader flavor only
+		name=CZE_robert_rychtrmoc
 		portraits={
 			civilian={
-				large=GFX_portrait_CZE_frantishek_havlik
+				large = GFX_Portrait_Europe_Generic_4
 			}
 		}
 		country_leader={
 			ideology=oligarchism
-			traits={ eager_collaborator captain_of_industry }
-			expire="1942.1.1.12"
+			traits={ eager_collaborator baron_of_terror }
+			expire="1945.1.1.12"
+			id=-1
+		}
+	}
+
+	CZE_emil_hacha = { #Second Republic leader
+		name=CZE_emil_hacha
+		portraits = {
+			civilian={
+				large=GFX_portrait_CZE_emil_hacha
+				small=GFX_portrait_CZE_emil_hacha_small
+			}
+		}
+
+		country_leader={
+			ideology=oligarchism
+			expire="1965.1.1.1"
 			id=-1
 		}
 	}
@@ -71,6 +143,49 @@ characters = {
 		}
 	}
 
+	CZE_karel_schwarzenberg = {
+		name = CZE_karel_schwarzenberg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CZE_karel_schwarzenberg
+				small = GFX_idea_CZE_karel_schwarzenberg
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { }
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = CZE_karel_schwarzenberg
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				#has_completed_focus = CZE_unify_the_fascist_parties
+			}
+			visible = {
+				NOT = {
+					has_completed_focus = rj_CZE_long_live_the_kral
+					has_completed_focus = rj_CZE_increase_pravda_funding
+				}
+			}
+			traits  = {
+				fascist_demagogue
+			}
+			ai_will_do = {
+				base = 200
+				modifier = {
+					factor = 0
+					has_government = fascism
+					fascism > 0.7
+				}
+			}
+		}
+	}
+
 	CZE_klement_gottwald={
 		name=CZE_klement_gottwald
 		portraits={
@@ -81,25 +196,44 @@ characters = {
 				large=GFX_portrait_CZE_klement_gottwald
 			}
 		}
-		advisor={
-			slot = navy_chief
-			idea_token = CZE_klement_gottwald
-			allowed = {
-				original_tag = CZE
-			}
-			traits = {
-				navy_chief_reform_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+		#MU doesn't fit role
+		# advisor={ 
+		# 	slot = navy_chief
+		# 	idea_token = CZE_klement_gottwald
+		# 	allowed = {
+		# 		original_tag = CZE
+		# 	}
+		# 	traits = {
+		# 		navy_chief_reform_2
+		# 	}
+		# 	cost = 100
+		# 	ai_will_do = {
+		# 		factor = 1.000
+		# 	}
+		# }
 		
 		country_leader={
 			ideology=stalinism
+			traits = { staunch_stalinist }
 			expire="1965.1.1.1"
 			id=-1
+		}
+	}
+
+	CZE_bohumir_smeral = {
+		name=CZE_bohumir_smeral
+		portraits = {
+			civilian={
+				large=GFX_portrait_CZE_bohumir_smeral
+				small=GFX_portrait_CZE_bohumir_smeral_small
+			}
+		}
+
+		country_leader={
+			ideology=leninism
+			expire="1965.1.1.1"
+			id=-1
+			traits={ staunch_anti_fascist }
 		}
 	}
 
@@ -673,4 +807,22 @@ characters = {
 	
 
 	# Illusive Gentleman auto-generated
+
+	###################
+	### Rejuvenated ###
+	###################
+
+	CZE_karel_kramar = {
+		name = CZE_karel_kramar
+		portraits = {
+			civilian = {
+				large = GFX_rj_portrait_CZE_karel_kramar
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
 }

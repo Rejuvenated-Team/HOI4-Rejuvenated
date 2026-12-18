@@ -427,10 +427,19 @@ set_popularities = { #Based on the 1935 election, % popularities were roughly ad
 }
 
 ##RECRUITING CZECH CHARACTERS
-#Shared
+#Leaders
 recruit_character = CZE_karl_albrecht
+recruit_character = CZE_milan_hodza
+recruit_character = CZE_edvard_benesh
+#recruit_character = CZE_antonin_hampl
 recruit_character = CZE_jaroslav_krejchi
+recruit_character = CZE_robert_rychtrmoc
+recruit_character = CZE_emil_hacha
+recruit_character = CZE_albrecht_franz
+recruit_character = CZE_karel_schwarzenberg
 recruit_character = CZE_klement_gottwald
+recruit_character = CZE_bohumir_smeral
+
 recruit_character = CZE_vojtyech_luzha
 recruit_character = CZE_josef_shnejdarek
 recruit_character = CZE_richard_tesarzhik
@@ -448,12 +457,10 @@ recruit_character = CZE_stefan_osusky
 recruit_character = CZE_ferdinand_catlos
 recruit_character = CZE_jozef_tiso
 recruit_character = CZE_vojtech_tuka
-recruit_character = CZE_albrecht_franz
 recruit_character =	CZE_karel_englis
 recruit_character = CZE_andrej_hlinka
 
 #Shared characters that are instanced 
-recruit_character = CZE_edvard_benesh
 recruit_character = CZE_konrad_henlein		
 recruit_character = CZE_frantisek_moravec
 recruit_character = CZE_emil_kolben 
@@ -462,6 +469,9 @@ recruit_character = CZE_zdenek_fierlinger
 recruit_character = CZE_karel_pavala
 recruit_character = CZE_zdenko_hudecek
 
+#RJ Characters
+recruit_character = CZE_karel_kramar
+
 #No Pfot only
 if = {
 	limit = {
@@ -469,10 +479,6 @@ if = {
 			has_dlc = "Peace For Our Time"
 		}
 	}
-	recruit_character = CZE_robert_rychtrmoc
-		CZE_robert_rychtrmoc = {	#make sure the other non-aligned options dont take priority due to later position
-		 	promote_character = yes
-		}
 	recruit_character = CZE_ludvik_svoboda
 	recruit_character = CZE_gustav_husak		
 	recruit_character = CZE_karel_kuttelwascher	
@@ -482,8 +488,6 @@ if = {
 	limit = {
 		has_dlc = "Peace For Our Time"
 	}
-	recruit_character = CZE_antonin_hampl		#Demo leader during second Republic. PLACE INFRONT OF MILAN!
-	recruit_character = CZE_milan_hodza			#start date leader for DLC
 	recruit_character = CZE_bohumir_smeral		#alternate communist leader
 	recruit_character = CZE_karel_schwarzenberg	#monarchist leader
 	recruit_character = CZE_radola_gajda		#non-collaborationist fascist leader
@@ -549,25 +553,6 @@ if = {
 	# CZE_vojtech_tuka = {	#for tooltip purposes, I set a flag when he's released instead
 	# 	set_character_flag = CZE_imprisoned_flag
 	# }
-}
-
-### COUNTRY LEADER RESTACKING ### - WARNING: NEEDS TO GO AFTER CHARACTER RECRUITMENT!
-if = { #Makes sure the other options dont take priority due to later position
-	limit = {
-		has_dlc = "Peace For Our Time"
-	}
-	CZE_milan_hodza	= {	#Demo
-		promote_character = yes
-	}
-	CZE_emil_hacha	= { #Non-aligned 
-		promote_character = yes
-	}
-	CZE_radola_gajda = { #Fascist
-		promote_character = yes
-	}
-}
-CZE_andrej_hlinka = { #NEEDS TO GO BEHIND HACHA!
-	promote_character = yes
 }
 
 IF = {
