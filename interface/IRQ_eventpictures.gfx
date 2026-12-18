@@ -40,14 +40,6 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_event_ghazi_clique.png"
 	}
 	spriteType = {
-		name = "GFX_report_event_eid_fitr"
-		texturefile = "gfx/event_pictures/report_event_eid_fitr.png"
-	}
-	spriteType = {
-		name = "GFX_report_event_eid_adha"
-		texturefile = "gfx/event_pictures/report_event_eid_adha.png"
-	}
-	spriteType = {
 		name = "GFX_report_event_christmas"
 		texturefile = "gfx/event_pictures/report_event_christmas.png"
 	}
@@ -58,10 +50,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_report_event_poirot2"
 		texturefile = "gfx/event_pictures/report_event_poirot2.png"
-	}
-	spriteType = {
-		name = "GFX_report_event_arbeen"
-		texturefile = "gfx/event_pictures/report_event_arbeen.png"
 	}
 	spriteType = {
 		name = "GFX_report_event_baghdad_Conservatory"

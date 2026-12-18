@@ -56,93 +56,6 @@ country_event = {
 	id = iraq_flavour.1
 	days = 40
 }
-#Adha
-country_event = {
-	id = iraq_flavour.2
-	days = 70
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 423 
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 778 
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 1113
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 1487
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 1843
-}
-country_event = {
-	id = iraq_flavour.2
-	days = 2526
-}
-#Fitr
-country_event = {
-	id = iraq_flavour.3
-	days = 249 
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 649  
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 1004 
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 1358 
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 1713
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 2068
-}
-country_event = {
-	id = iraq_flavour.3
-	days = 2424
-}
-#Arbeen
-country_event = {
-	id = iraq_flavour.4
-	days = 152 
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 507   
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 862  
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 1217  
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 1571 
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 1925 
-}
-country_event = {
-	id = iraq_flavour.4
-	days = 2280 
-}
 country_event = {
 	id = iraq_flavour.6
 	days = 466
@@ -380,49 +293,7 @@ add_command_power = 15
 	complete_national_focus = IRQ_iraqi_armed_forces
 	complete_national_focus = IRQ_independent_airforce
 	complete_national_focus = IRQ_fighter_focus
-	#Adha
-	country_event = {
-		id = iraq_flavour.2
-		days = 167  
-	}
-	country_event = {
-		id = iraq_flavour.2
-		days = 522    
-	}
-	country_event = {
-		id = iraq_flavour.2
-		days = 1205   
-	}
-	#Fitr
-	country_event = {
-		id = iraq_flavour.3
-		days = 37 
-	}
-	country_event = {
-		id = iraq_flavour.3
-		days = 392   
-	}
-	country_event = {
-		id = iraq_flavour.3
-		days = 747  
-	}
-	country_event = {
-		id = iraq_flavour.3
-		days = 1103   
-	}
-	#Arbeen
-	country_event = {
-		id = iraq_flavour.4
-		days = 250 
-	}
-	country_event = {
-		id = iraq_flavour.4
-		days = 604  
-	}
-	country_event = {
-		id = iraq_flavour.4
-		days = 959 
-	}
+
 	country_event = {
 		id = iraq_flavour.14
 		days = 90 
