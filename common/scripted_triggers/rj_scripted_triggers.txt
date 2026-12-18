@@ -1,0 +1,48 @@
+LITTLE_ENTENTE_joint_all_focus_trigger = {
+	hidden_trigger = {
+		OR = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = CZE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = GRE
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = HUN
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ALB
+			}
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = BUL
+			}
+		}
+	}
+}

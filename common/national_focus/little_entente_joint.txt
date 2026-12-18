@@ -54,6 +54,7 @@ joint_focus = {
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		is_subject = no
 		is_in_faction = no
 	}
@@ -90,53 +91,11 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		is_in_faction = yes
 	}
 
@@ -178,6 +137,14 @@ joint_focus = {
 	}
 
 	available = {
+		hidden_trigger = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = YUG
+			}
+		}
 		is_in_faction = yes
 	}
 
@@ -217,55 +184,14 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		is_in_faction = yes
 		is_faction_leader = yes
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	bypass = {
@@ -312,6 +238,14 @@ joint_focus = {
 	}
 
 	available = {
+		hidden_trigger = {
+			if = {
+				limit = {
+					has_faction_template = faction_template_the_little_entente
+				}
+				original_tag = ROM
+			}
+		}
 		is_in_faction = yes
 		is_faction_leader = yes
 	}
@@ -370,6 +304,22 @@ joint_focus = {
 	}
 
 	available = {
+		hidden_trigger = {
+			OR = {
+				if = {
+					limit = {
+						has_faction_template = faction_template_the_little_entente
+					}
+					original_tag = ROM
+				}
+				if = {
+					limit = {
+						has_faction_template = faction_template_the_little_entente
+					}
+					original_tag = YUG
+				}
+			}
+		}
 		is_in_faction = yes
 		is_faction_leader = yes
 	}
@@ -413,53 +363,11 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 	}
 
@@ -495,53 +403,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		is_subject = no
 		NOT = {
 			is_in_faction_with = HUN
@@ -589,53 +455,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		is_subject = no
 		NOT = {
 			is_in_faction_with = BUL
@@ -685,53 +509,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 		is_subject = no
 		NOT = {
@@ -770,53 +552,11 @@ joint_focus = {
 	}
 
 	joint_trigger = {
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 	}
 
@@ -864,53 +604,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 		is_subject = no
 		NOT = {
@@ -957,53 +655,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 		is_subject = no
 		NOT = {
@@ -1049,53 +705,11 @@ joint_focus = {
 
 	joint_trigger = {
 		is_subject = no
-		OR = {
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = CZE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ROM
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = YUG
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = GRE
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = HUN
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = ALB
-			}
-			if = {
-				limit = {
-					has_faction_template = faction_template_the_little_entente
-				}
-				original_tag = BUL
-			}
-		}
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 	}
 
 	available = {
+		LITTLE_ENTENTE_joint_all_focus_trigger = yes
 		has_faction_template = faction_template_the_little_entente
 		is_subject = no
 		NOT = {

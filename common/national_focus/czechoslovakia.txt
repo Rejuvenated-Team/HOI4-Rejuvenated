@@ -4661,6 +4661,9 @@ joint_focus = {
 
 	available = {
 		is_subject = no
+		hidden_trigger = {
+			original_tag = FRA
+		}
 	}
 
 	joint_trigger = {
@@ -4715,6 +4718,9 @@ joint_focus = {
 
 	available = {
 		is_subject = no
+		hidden_trigger = {
+			original_tag = FRA
+		}
 	}
 
 	joint_trigger = {
