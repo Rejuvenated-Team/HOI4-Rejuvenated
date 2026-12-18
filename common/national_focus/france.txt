@@ -17,6 +17,8 @@
 	
 	default = no
 	shared_focus = ABDA_abdacom
+	shared_focus = rj_CZE_extend_fauchers_stay_in_czechoslovakia
+	shared_focus = rj_CZE_withdraw_faucher_from_czechoslovakia
 	focus = {
 		id = FRA_devalue_the_franc
 		icon = GFX_focus_fra_devalue_the_franc
@@ -3759,7 +3761,7 @@
 	focus = {
 		id = FRA_support_the_finns
 		icon = GFX_focus_invite_finland
-		x = 2
+		x = 3
 		y = 1
 		
 		prerequisite = {

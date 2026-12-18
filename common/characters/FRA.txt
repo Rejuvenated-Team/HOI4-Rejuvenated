@@ -2012,6 +2012,24 @@ characters={
 	### Rejuvenated ###
 	###################
 
+	FRA_louis_eugene_faucher={
+		name=FRA_louis_rivet
+		portraits={
+			army={
+				large="GFX_rj_portrait_FRA_louis_rivet_small"
+				small="GFX_rj_portrait_FRA_louis_rivet_small"
+			}
+		}
+		corps_commander = {
+			traits = { engineer_officer politically_connected }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
 	FRA_louis_rivet={
 		name=FRA_louis_rivet
 		portraits={

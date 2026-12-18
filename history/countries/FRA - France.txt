@@ -500,7 +500,12 @@ recruit_character = FRA_henri_edmond_fouche
 recruit_character = FRA_joseph_bethenod
 
 #RJ Characters
+recruit_character = FRA_louis_eugene_faucher
 recruit_character = FRA_louis_rivet
+
+FRA_louis_eugene_faucher = {
+	set_nationality = CZE
+}
 
 if = {
 	limit = {

@@ -9,6 +9,10 @@
 #Focuses
  rj_CZE_our_place_in_the_world: "Our Place In the World"
  rj_CZE_our_place_in_the_world_desc: ""
+ rj_CZE_extend_fauchers_stay_in_czechoslovakia: "Extend Faucher's Stay In [CZE.GetNonIdeologyName]"
+ rj_CZE_extend_fauchers_stay_in_czechoslovakia_desc: ""
+ rj_CZE_withdraw_faucher_from_czechoslovakia: "Withdraw Faucher's From [CZE.GetNonIdeologyName]"
+ rj_CZE_withdraw_faucher_from_czechoslovakia_desc: ""
 
  rj_CZE_ask_for_comintern_help: "Ask for Comintern Help"
  rj_CZE_ask_for_comintern_help_desc: ""

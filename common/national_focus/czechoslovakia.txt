@@ -14,6 +14,9 @@ focus_tree = {
 
 	continuous_focus_position = { x = 50 y = 1100 }
 
+	shared_focus = rj_CZE_extend_fauchers_stay_in_czechoslovakia
+	shared_focus = rj_CZE_withdraw_faucher_from_czechoslovakia
+
 	shared_focus = LITTLE_ENTENTE_strengthen_the_little_entente
 
 	shared_focus = HABSBURG_part_of_something_bigger
@@ -61,7 +64,7 @@ focus_tree = {
 	focus = {
 		id = rj_CZE_our_place_in_the_world
 		icon = GFX_focus_CZE_czechoslovakian_hegemony
-		x = 8
+		x = 10
 		y = 0
 
 		cost = 3
@@ -96,7 +99,7 @@ focus_tree = {
 		icon = GFX_focus_chi_reach_out_to_france
 		prerequisite = { focus = rj_CZE_our_place_in_the_world }
 		mutually_exclusive = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
-		x = -6
+		x = -7
 		y = 1
 		relative_position_id = rj_CZE_our_place_in_the_world
 
@@ -4526,4 +4529,165 @@ focus_tree = {
 		}
 	}
 
+}
+
+joint_focus = {
+	id = rj_CZE_extend_fauchers_stay_in_czechoslovakia
+	icon = GFX_focus_chi_reach_out_to_france
+	text_icon = FRA_focus_style
+	prerequisite = { focus = rj_CZE_trust_in_the_west focus = FRA_review_foreign_policy }
+	mutually_exclusive = { focus = rj_CZE_withdraw_faucher_from_czechoslovakia }
+	x = 0
+	y = 0
+
+	### CZE OFFSETS ###
+	offset = {
+		x = 2
+		y = 2
+		trigger = {
+			has_focus_tree = czech_focus
+		}
+	}
+
+	### FRA OFFSETS ###
+	offset = {
+		x = 35
+		y = 4
+		trigger = {
+			has_focus_tree = french_focus
+		}
+	}
+
+	offset = {
+		x = -1
+		y = 0
+		trigger = {
+			if = {
+				limit = {
+					has_focus_tree = french_focus
+				}
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+				has_completed_focus = FRA_form_the_popular_front
+			}
+			else = {
+				always = no
+			}
+		}
+	}
+	offset = {
+		x = -9
+		y = 0
+		trigger = {
+			if = {
+				limit = {
+					has_focus_tree = french_focus
+				}
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+				has_completed_focus = FRA_revive_the_national_bloc
+			}
+			else = {
+				always = no
+			}
+		}
+	}
+
+	cost = 5
+
+	ai_will_do = {
+		base = 90
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+		modifier = {
+			add = -89
+			has_focus_tree = french_focus
+		}
+	}
+
+	available = {
+		is_subject = no
+	}
+
+	joint_trigger = {
+		original_tag = FRA
+	}
+
+	bypass = {
+		FRA = {
+			has_character = FRA_louis_eugene_faucher
+		}
+	}
+
+	completion_reward_joint_originator = {
+		add_opinion_modifier = {
+			target = CZE
+			modifier = CZE_extended_fauchers_stay
+		}
+		reverse_add_opinion_modifier = {
+			target = CZE
+			modifier = CZE_extended_fauchers_stay
+		}
+	}
+
+	search_filters = {
+		FOCUS_FILTER_DIPLOMATIC
+	}
+}
+
+joint_focus = {
+	id = rj_CZE_withdraw_faucher_from_czechoslovakia
+	icon = GFX_focus_chi_reach_out_to_france
+	text_icon = FRA_focus_style
+	prerequisite = { focus = rj_CZE_trust_in_the_west focus = FRA_review_foreign_policy }
+	mutually_exclusive = { focus = rj_CZE_extend_fauchers_stay_in_czechoslovakia }
+	x = 2
+	y = 0
+	relative_position_id = rj_CZE_extend_fauchers_stay_in_czechoslovakia
+
+	cost = 5
+
+	ai_will_do = {
+		base = 90
+		modifier = {
+			factor = 0.1
+			HABSBURG_joint_trigger = yes
+		}
+		modifier = {
+			add = -89
+			has_focus_tree = french_focus
+		}
+	}
+
+	available = {
+		is_subject = no
+	}
+
+	joint_trigger = {
+		original_tag = FRA
+	}
+
+	bypass = {
+		FRA = {
+			has_character = FRA_louis_eugene_faucher
+		}
+	}
+
+	completion_reward_joint_originator = {
+		CZE = {
+			FRA_louis_eugene_faucher = {
+				set_nationality = FRA
+			}
+		}
+	}
+
+	search_filters = {
+		FOCUS_FILTER_MILITARY_CHARACTER FOCUS_FILTER_HISTORICAL
+	}
 }

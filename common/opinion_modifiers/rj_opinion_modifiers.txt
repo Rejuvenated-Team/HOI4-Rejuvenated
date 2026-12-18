@@ -41,4 +41,10 @@ opinion_modifiers = {
 		value = 250
 	}
 	
+	### CZECHOSLOVAKIA ###
+	CZE_extended_fauchers_stay = {
+		value = 20
+		decay = 1
+	}
+	
 }
