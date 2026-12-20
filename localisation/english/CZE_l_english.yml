@@ -14,11 +14,16 @@
  rj_CZE_extend_fauchers_stay_in_czechoslovakia_desc: ""
  rj_CZE_withdraw_faucher_from_czechoslovakia: "Withdraw Faucher's From [CZE.GetNonIdeologyName]"
  rj_CZE_withdraw_faucher_from_czechoslovakia_desc: ""
+ rj_CZE_ask_for_french_help: "Ally the [FRA.GetAdjective]"
+ rj_CZE_ask_for_french_help_desc: ""
 
  rj_CZE_ask_for_comintern_help: "Ask for Comintern Help"
  rj_CZE_ask_for_comintern_help_desc: ""
  rj_CZE_increase_pravda_funding: "Increase Pravda Funding"
  rj_CZE_increase_pravda_funding_desc: ""
+
+ rj_CZE_the_premier_and_the_castle: "The Premier And the Castle"
+ rj_CZE_the_premier_and_the_castle_desc: ""
 
  rj_CZE_long_live_the_kral: "Long Live the Král"
  rj_CZE_long_live_the_kral_desc: ""

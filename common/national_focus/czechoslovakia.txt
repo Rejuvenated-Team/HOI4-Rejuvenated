@@ -96,7 +96,7 @@ focus_tree = {
 	focus = {
 		id = rj_CZE_trust_in_the_west
 		text = CZE_trust_in_the_west
-		icon = GFX_focus_chi_reach_out_to_france
+		icon = GFX_focus_ARG_join_the_allies
 		prerequisite = { focus = rj_CZE_our_place_in_the_world }
 		mutually_exclusive = { focus = LITTLE_ENTENTE_strengthen_the_little_entente }
 		x = -7
@@ -189,6 +189,93 @@ focus_tree = {
 				}
 			}
 
+		}
+	}
+
+	focus = {
+		id = rj_CZE_bonus_research_slot_2
+		text = CZE_bonus_research_slot_2
+		icon = GFX_focus_generic_university_2
+		prerequisite = { focus = rj_CZE_extend_fauchers_stay_in_czechoslovakia }
+		x = 0
+		y = 1
+		relative_position_id = rj_CZE_extend_fauchers_stay_in_czechoslovakia
+
+		cost = 10
+
+		allow_branch = {
+			has_focus_tree = czech_focus
+		}
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0.1
+				HABSBURG_joint_trigger = yes
+			}
+		}
+
+		available = {
+			num_of_factories > 34
+		}
+
+		bypass = {
+
+		}
+
+		available_if_capitulated = yes
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_research_slot = 1
+			#TODO Rework as tech sharing
+		}
+	}
+
+	focus = {
+		id = rj_CZE_ask_for_french_help
+		icon = GFX_focus_chi_reach_out_to_france
+		prerequisite = { focus = rj_CZE_bonus_research_slot_2 }
+		x = 0
+		y = 1
+		relative_position_id = rj_CZE_bonus_research_slot_2
+
+		cost = 10
+
+		allow_branch = {
+			has_focus_tree = czech_focus
+		}
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0.1
+				HABSBURG_joint_trigger = yes
+			}
+		}
+
+		available = {
+			NOT = {
+				has_war_with = FRA
+			}
+		}
+
+		bypass = {
+			is_in_faction_with = FRA
+		}
+
+		available_if_capitulated = yes
+
+		search_filters = { FOCUS_FILTER_DIPLOMATIC }
+
+		completion_reward = {
+			FRA = {
+				country_event = {
+					id = generic.2
+					hours = 3
+				}
+			}
 		}
 	}
 
@@ -4581,7 +4668,7 @@ focus_tree = {
 
 joint_focus = {
 	id = rj_CZE_extend_fauchers_stay_in_czechoslovakia
-	icon = GFX_focus_chi_reach_out_to_france
+	icon = GFX_focus_PLACEHOLDER
 	text_icon = FRA_focus_style
 	prerequisite = { focus = rj_CZE_trust_in_the_west focus = FRA_review_foreign_policy }
 	mutually_exclusive = { focus = rj_CZE_withdraw_faucher_from_czechoslovakia }
@@ -4694,7 +4781,7 @@ joint_focus = {
 
 joint_focus = {
 	id = rj_CZE_withdraw_faucher_from_czechoslovakia
-	icon = GFX_focus_chi_reach_out_to_france
+	icon = GFX_focus_PLACEHOLDER
 	text_icon = FRA_focus_style
 	prerequisite = { focus = rj_CZE_trust_in_the_west focus = FRA_review_foreign_policy }
 	mutually_exclusive = { focus = rj_CZE_extend_fauchers_stay_in_czechoslovakia }
