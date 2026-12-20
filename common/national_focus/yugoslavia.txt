@@ -31,7 +31,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_CZE_coalition_building
-		x = 12
+		x = 6
 		y = 0
 		cost = 5
 		ai_will_do = {
@@ -69,7 +69,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 15
+		x = 12
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -92,8 +92,8 @@ focus_tree = {
 
 		}
 
-		icon = GFX_focus_PLACEHOLDER
-		x = -7
+		icon = GFX_goal_RUS_oppression
+		x = -5
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -162,75 +162,6 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = YUG_forgive_hungary
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_continue_balkan_friendship }
-		mutually_exclusive = { focus = YUG_reaffirm_the_treaty_of_trianon }
-		available = {
-
-		}
-
-		bypass = {
-
-		}
-
-		icon = GFX_focus_generic_befriend_hungary
-		x = -5
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-
-		}
-	}
-	focus = {
-		id = YUG_reaffirm_the_treaty_of_trianon
-		relative_position_id = YUG_continue_balkan_friendship
-		prerequisite = { focus = YUG_continue_balkan_friendship }
-		mutually_exclusive = { focus = YUG_forgive_hungary }
-		available = {
-			HUN = {
-				custom_trigger_tooltip = {
-					tooltip = HUN_has_removed_treaty_of_trianon_tt
-					NOT = {
-						OR = {
-							has_idea = HUN_treaty_of_triannon
-							has_idea = HUN_treaty_of_triannon_2
-							has_idea = HUN_treaty_of_triannon_3
-							has_idea = HUN_treaty_of_triannon_aat
-							has_idea = HUN_treaty_of_triannon_wuw
-							has_idea = HUN_treaty_of_triannon_aat_wuw
-						}
-					}
-				}
-			}
-		}
-
-		bypass = {
-			HUN = {
-				is_subject_of = YUG
-			}
-		}
-
-		icon = GFX_goal_generic_forceful_treaty
-		x = -3
-		y = 1
-		cost = 5
-		ai_will_do = {
-			factor = 1
-		}
-		
-		completion_reward = {
-			create_wargoal = {
-				type = puppet_wargoal_focus
-				target = HUN
-			}
-		}
-	}
-	focus = {
 		id = YUG_extend_the_alliances_with_france
 		relative_position_id = YUG_the_three_man_regency
 		prerequisite = { focus = YUG_the_three_man_regency }
@@ -244,7 +175,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_chi_reach_out_to_france
-		x = 9
+		x = 8
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -269,7 +200,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_ger_break_anglo_french_colonial_hegemony
-		x = 11
+		x = 10
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -294,7 +225,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 26
+		x = 24
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -346,7 +277,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_chi_mission_to_germany
-		x = -2
+		x = -4
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -563,7 +494,7 @@ focus_tree = {
 	}
 	focus = {
 		id = YUG_giving_in_to_the_lions_demands
-		relative_position_id = YUG_distance_from_the_little_entente
+		relative_position_id = YUG_sign_the_tripartite_pact
 		prerequisite = { focus = YUG_sign_the_tripartite_pact focus = YUG_support_italian_migration }
 		available = {
 
@@ -574,8 +505,8 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = -2
-		y = 5
+		x = 2
+		y = 1
 		cost = 10
 		ai_will_do = {
 			factor = 1
@@ -599,7 +530,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 7
+		x = 4
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -936,8 +867,8 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 42
-		y = 6
+		x = 36
+		y = 5
 		cost = 5
 		ai_will_do = {
 			factor = 1
@@ -1319,7 +1250,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 3
+		x = 2
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -1596,7 +1527,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = -3
+		x = -2
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -1871,7 +1802,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_generic_monarchy_1
-		x = -5
+		x = -4
 		y = 1
 		cost = 10
 		ai_will_do = {
@@ -2087,7 +2018,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 5
+		x = 4
 		y = 1
 		cost = 5
 		ai_will_do = {
@@ -2307,7 +2238,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = -2
+		x = -1
 		y = 2
 		cost = 5
 		ai_will_do = {
@@ -2332,7 +2263,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 2
+		x = 1
 		y = 2
 		cost = 5
 		ai_will_do = {
@@ -2356,7 +2287,7 @@ focus_tree = {
 		}
 
 		icon = GFX_focus_PLACEHOLDER
-		x = 6
+		x = 5
 		y = 1
 		cost = 5
 		ai_will_do = {

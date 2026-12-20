@@ -19,7 +19,7 @@ joint_focus = {
 
 	### YUG OFFSETS ###
 	offset = {
-		x = 27
+		x = 18
 		y = 2
 		trigger = {
 			has_focus_tree = yugoslavian_focus
@@ -398,6 +398,24 @@ joint_focus = {
 		modifier = {
 			factor = 0.1
 			HABSBURG_joint_trigger = yes
+		}
+		modifier = {
+			add = 50
+			HUN = {
+				custom_trigger_tooltip = {
+					tooltip = HUN_has_removed_treaty_of_trianon_tt
+					NOT = {
+						OR = {
+							has_idea = HUN_treaty_of_triannon
+							has_idea = HUN_treaty_of_triannon_2
+							has_idea = HUN_treaty_of_triannon_3
+							has_idea = HUN_treaty_of_triannon_aat
+							has_idea = HUN_treaty_of_triannon_wuw
+							has_idea = HUN_treaty_of_triannon_aat_wuw
+						}
+					}
+				}
+			}
 		}
 	}
 

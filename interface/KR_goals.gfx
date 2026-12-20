@@ -145,4 +145,9 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/kr/align_russia.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_goal_RUS_oppression"
+		texturefile = "gfx/interface/goals/kr/RUS_oppression.dds"
+	}
+
 }
