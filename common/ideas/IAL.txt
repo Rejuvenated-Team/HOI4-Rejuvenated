@@ -1,0 +1,254 @@
+ideas = {
+    country = {
+        ial_modernisation_campaigns = {
+            picture = ARG_civilian_economy_boost
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                production_speed_infrastructure_factor = 0.10
+                production_speed_rail_way_factor = 0.10
+                production_speed_supply_node_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_arms_factory_factor = 0.10
+                political_power_cost = 0.20
+            }
+        }
+
+        ial_modernisation_campaignsfocus1 = {
+            picture = ARG_civilian_economy_boost
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                production_speed_infrastructure_factor = 0.10
+                production_speed_rail_way_factor = 0.10
+                production_speed_supply_node_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_arms_factory_factor = 0.10
+                research_speed_factor = 0.15
+                political_power_cost = 0.20
+            }
+        }
+
+        ial_modernisation_campaignsfocus2 = {
+            picture = ARG_civilian_economy_boost
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                production_speed_infrastructure_factor = 0.10
+                production_speed_rail_way_factor = 0.10
+                production_speed_supply_node_factor = 0.10
+                production_speed_industrial_complex_factor = 0.10
+                production_speed_arms_factory_factor = 0.10
+                research_speed_factor = 0.15
+                fascism_drift = 0.05
+                political_power_cost = 0.20
+            }
+        }
+
+        ial_italian_exploitation_and_looting = {
+            picture = generic_manpower_bonus
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+            modifier = {
+                weekly_stability_factor = -0.05
+                weekly_war_support_factor = -0.05
+                extra_trade_to_overlord_factor = 0.35
+                cic_to_overlord_factor = 0.35
+                mic_to_overlord_factor = 0.35
+            }
+        }
+
+        ial_king_of_the_desert = {
+            picture = HABSBURG_cavalry
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                terrain_penalty_reduction = 0.10
+            }
+        }
+
+        IAL_compensation_for_workers = {
+            picture = NOR_printing_money
+
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                political_power_cost = 0.30
+                compliance_gain = 0.05
+                resistance_growth = -0.05
+            }
+        }
+
+        IAL_improving_agricultural_situation = {
+            picture = LIT_invested_in_farms
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                political_power_cost = 0.10
+                stability_weekly_factor = 0.05
+            }
+
+            remove_effect = {
+                add_ideas = IAL_great_agriculture
+            }
+        }
+
+        IAL_great_agriculture = {
+            picture = LIT_invested_in_farms
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                political_power_gain = 0.10
+                stability_weekly_factor = 0.05
+                attrition = -0.05
+                army_org = 0.05
+                army_morale = 0.05
+            }
+        }
+
+        ial_enslaved_locals = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.15
+            }
+        }
+
+        ial_enslaved_locals1 = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.25
+            }
+        }
+
+        ial_enslaved_locals2 = {
+            picture = generic_spy_coup
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                industrial_capacity_factory = 0.25
+                resistance_growth = -0.1
+                compliance_growth = -0.1
+            }
+        }
+        ial_a_libyan_railway_gun = {
+            picture = RJ_idea_NZL_schofield_tank
+
+			removal_cost = -1
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+            modifier = {
+                railway_gun_bombardment_factor = 0.3
+            }
+        }
+    }
+}

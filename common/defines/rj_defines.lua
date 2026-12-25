@@ -29,6 +29,9 @@ NDefines.NPolitics.ARMY_LEADER_MAX_COST = 50 -- max cost BEFORE modifiers
 NDefines.NPolitics.NAVY_LEADER_MAX_COST = 50 -- max cost BEFORE modifiers
 NDefines.NPolitics.BASE_POLITICAL_POWER_INCREASE = 2.25
 
+-- NRailwayGun
+NDefines.NRailwayGun.ATTACK_TO_BOMBARDMENT_MODIFIER_FACTOR = 1.1
+
 -- NMilitary
 NDefines.NMilitary.MAX_ARMY_EXPERIENCE = 1000 --Max army experience a country can store
 NDefines.NMilitary.MAX_NAVY_EXPERIENCE = 1000 --Max navy experience a country can store
@@ -54,7 +57,6 @@ NDefines.NMilitary.ARMY_EXP_BASE_LEVEL = 5
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_CHANGE_COST = 2
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_GROUP_COST = 10
 NDefines.NMilitary.BASE_DIVISION_SUPPORT_SLOT_COST = 5
-NDefines.NMilitary.ATTACK_TO_BOMBARDMENT_MODIFIER_FACTOR = 1.1
 -- NDefines.NAir.AIR_WING_XP_LEVELS = { 20, 40, 60, 80, 100, 140, 180, 220, 260, 300, 380, 460, 640, 620, 700, 740, 780, 820, 860, 900 }
 
 -- NAir
