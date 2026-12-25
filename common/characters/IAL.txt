@@ -15,7 +15,7 @@ characters = {
 			id = -1
 			traits = {
 				exiled_idealogue
-				aviation_hero
+				renowned_aviator
 			}
 		}
 	}

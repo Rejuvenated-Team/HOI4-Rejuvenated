@@ -1,6 +1,9 @@
 leader_traits = {
 	renowned_aviator = {
 		random = no
+		research_bonus = {
+    	air_equipment = 0.15
+		}
 		air_range_factor = 0.10
 		air_superiority_efficiency = 0.10
 		experience_gain_air = 0.40
