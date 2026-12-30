@@ -29,6 +29,9 @@ NDefines.NPolitics.ARMY_LEADER_MAX_COST = 50 -- max cost BEFORE modifiers
 NDefines.NPolitics.NAVY_LEADER_MAX_COST = 50 -- max cost BEFORE modifiers
 NDefines.NPolitics.BASE_POLITICAL_POWER_INCREASE = 2.25
 
+-- NRailwayGun
+NDefines.NRailwayGun.ATTACK_TO_BOMBARDMENT_MODIFIER_FACTOR = 1.1
+
 -- NMilitary
 NDefines.NMilitary.MAX_ARMY_EXPERIENCE = 1000 --Max army experience a country can store
 NDefines.NMilitary.MAX_NAVY_EXPERIENCE = 1000 --Max navy experience a country can store
