@@ -36,28 +36,28 @@ units = {
         location = 1149 #Tripoli
         division_template = "Divisione dei Difensori dell'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
     division = {
         name = "2a Divisione di Fanteria dell'Africa italiana"
         location = 1149 #Tripoli
         division_template = "Divisione dei Difensori dell'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
     division = {
         name = "3a Divisione di Fanteria dell'Africa italiana"
         location = 1149 #Tripoli
         division_template = "Divisione dei Difensori dell'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
     division ={
         name = "4a Divisione di Fanteria dell'Africa italiana"
         location = 11954 #Bengasi
         division_template = "Divisione dei Difensori dell'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
     ### Cavalry ###
     division = {
@@ -65,13 +65,13 @@ units = {
         location = 1130 #Tobruk
         division_template = "Cavalleria dei Grandi Soldati d'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
     division = {
         name = "2a Divisione di Cavalleria dell'Africa italiana"
         location = 1130 #Tobruk
         division_template = "Cavalleria dei Grandi Soldati d'Africa"
         start_experience_factor = 0.5
-        start_equipment_factor = 0.5
+        start_equipment_factor = 1
     }
 }
